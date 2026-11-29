@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-11-28
+updated: 2026-11-29
 type: page
 lang: en
 ---
@@ -27,25 +27,19 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-11-28T16:13:44Z
-- **Finished**: 2026-11-28T16:19:47Z
+- **Started**: 2026-11-29T00:37:36Z
+- **Finished**: 2026-11-29T00:43:38Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 1
-- **New candidate identifiers**: 1
+- **New paper metadata**: 0
+- **New candidate identifiers**: 0
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 17
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46163981825)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46207261818)
 
 ### Recorded gaps
 
 - github_candidates: Stage exceeded 220 seconds; last verified records retained.
-
-## New to the bibliography
-
-These are newly discovered bibliographic records. Relevance and findings still require editorial review.
-
-- [FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing](https://awesomecua.com/resources/arxiv-2602-01664/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -59,7 +53,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-11-28T16:15:14Z · 32 / 32 query windows succeeded · 1,504 distinct identifiers · 1 new candidates.
+2026-11-29T00:38:59Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -76,7 +70,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | iOS<br>iOS iPhone GUI agent benchmark | 80 | 0 | 80 | success |
 | HarmonyOS<br>HarmonyOS mobile GUI agent | 80 | 0 | 80 | success |
 | Screen understanding<br>GUI screen understanding interface element detection | 80 | 0 | 80 | success |
-| Visual grounding<br>screenshot visual grounding click localization agent | 63 | 0 | 80 | success |
+| Visual grounding<br>screenshot visual grounding click localization agent | 80 | 0 | 80 | success |
 | Browser interaction<br>visual web navigation browser agent | 80 | 0 | 80 | success |
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | success |
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | success |
@@ -93,7 +87,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
-| Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 1 | 80 | success |
+| Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | success |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | success |
 | Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | success |
 | Chinese language discovery<br>图形界面 智能体 手机 电脑操作 | 10 | 0 | 80 | success |

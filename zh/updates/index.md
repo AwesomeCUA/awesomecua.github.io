@@ -1,7 +1,7 @@
 ---
 title: "扫描动态 | AwesomeCUA"
 url: https://awesomecua.com/zh/updates/
-updated: 2026-11-28
+updated: 2026-11-29
 type: page
 lang: zh-CN
 ---
@@ -27,25 +27,19 @@ lang: zh-CN
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-11-28T16:13:44Z
-- **结束**: 2026-11-28T16:19:47Z
+- **开始**: 2026-11-29T00:37:36Z
+- **结束**: 2026-11-29T00:43:38Z
 - **成功获取的发现文档**: 103 / 103
-- **新增论文元数据**: 1
-- **新增候选标识**: 1
+- **新增论文元数据**: 0
+- **新增候选标识**: 0
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 17
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/46163981825)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/46207261818)
 
 ### 记录的缺口
 
 - github_candidates: Stage exceeded 220 seconds; last verified records retained.
-
-## 新加入书目的记录
-
-以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
-
-- [FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing](https://awesomecua.com/resources/arxiv-2602-01664/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -59,7 +53,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-11-28T16:15:14Z · 32 / 32 个查询窗口成功 · 1,504 个不重复标识 · 1 个新候选。
+2026-11-29T00:38:59Z · 32 / 32 个查询窗口成功 · 1,516 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -76,7 +70,7 @@ lang: zh-CN
 | iOS<br>iOS iPhone GUI agent benchmark | 80 | 0 | 80 | 成功 |
 | HarmonyOS<br>HarmonyOS mobile GUI agent | 80 | 0 | 80 | 成功 |
 | Screen understanding<br>GUI screen understanding interface element detection | 80 | 0 | 80 | 成功 |
-| Visual grounding<br>screenshot visual grounding click localization agent | 63 | 0 | 80 | 成功 |
+| Visual grounding<br>screenshot visual grounding click localization agent | 80 | 0 | 80 | 成功 |
 | Browser interaction<br>visual web navigation browser agent | 80 | 0 | 80 | 成功 |
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | 成功 |
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | 成功 |
@@ -93,7 +87,7 @@ lang: zh-CN
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | 成功 |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | 成功 |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | 成功 |
-| Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 1 | 80 | 成功 |
+| Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | 成功 |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | 成功 |
 | Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | 成功 |
 | Chinese language discovery<br>图形界面 智能体 手机 电脑操作 | 10 | 0 | 80 | 成功 |
