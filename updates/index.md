@@ -27,19 +27,19 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-11-29T00:37:36Z
-- **Finished**: 2026-11-29T00:43:38Z
+- **Started**: 2026-11-29T08:16:48Z
+- **Finished**: 2026-11-29T08:22:36Z
 - **Discovery documents fetched**: 103 / 103
 - **New paper metadata**: 0
 - **New candidate identifiers**: 0
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 17
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46207261818)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46241817379)
 
 ### Recorded gaps
 
-- github_candidates: Stage exceeded 220 seconds; last verified records retained.
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -53,7 +53,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-11-29T00:38:59Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
+2026-11-29T08:18:22Z · 32 / 32 query windows succeeded · 1,496 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -62,7 +62,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | General computer use<br>computer use agents | 80 | 0 | 80 | success |
 | Grounding evaluation<br>GUI grounding benchmark | 80 | 0 | 80 | success |
 | Mobile learning<br>mobile GUI agent reinforcement learning | 80 | 0 | 80 | success |
-| Web data and evaluation<br>web agent dataset benchmark | 80 | 0 | 80 | success |
+| Web data and evaluation<br>web agent dataset benchmark | 55 | 0 | 80 | success |
 | Safety and security<br>computer use agent safety | 80 | 0 | 80 | success |
 | Memory and planning<br>GUI agent memory planning | 80 | 0 | 80 | success |
 | Desktop platforms<br>desktop computer use agent Windows macOS Linux | 80 | 0 | 80 | success |
