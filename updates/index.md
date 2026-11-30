@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-11-29
+updated: 2026-11-30
 type: page
 lang: en
 ---
@@ -27,19 +27,20 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-11-29T16:14:08Z
-- **Finished**: 2026-11-29T16:18:20Z
+- **Started**: 2026-11-30T00:37:54Z
+- **Finished**: 2026-11-30T00:41:47Z
 - **Discovery documents fetched**: 103 / 103
 - **New paper metadata**: 0
 - **New candidate identifiers**: 0
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 17
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46282815795)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46330020901)
 
 ### Recorded gaps
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
+- 1 GitHub candidate requests have no accepted metadata response.
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -53,7 +54,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-11-29T16:15:34Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
+2026-11-30T00:38:51Z · 32 / 32 query windows succeeded · 1,517 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 

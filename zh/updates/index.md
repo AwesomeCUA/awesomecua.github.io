@@ -1,7 +1,7 @@
 ---
 title: "扫描动态 | AwesomeCUA"
 url: https://awesomecua.com/zh/updates/
-updated: 2026-11-29
+updated: 2026-11-30
 type: page
 lang: zh-CN
 ---
@@ -27,19 +27,20 @@ lang: zh-CN
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-11-29T16:14:08Z
-- **结束**: 2026-11-29T16:18:20Z
+- **开始**: 2026-11-30T00:37:54Z
+- **结束**: 2026-11-30T00:41:47Z
 - **成功获取的发现文档**: 103 / 103
 - **新增论文元数据**: 0
 - **新增候选标识**: 0
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 17
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/46282815795)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/46330020901)
 
 ### 记录的缺口
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
+- 1 GitHub candidate requests have no accepted metadata response.
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -53,7 +54,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-11-29T16:15:34Z · 32 / 32 个查询窗口成功 · 1,516 个不重复标识 · 0 个新候选。
+2026-11-30T00:38:51Z · 32 / 32 个查询窗口成功 · 1,517 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
