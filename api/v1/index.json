@@ -1,6 +1,6 @@
 {
  "version": "1.0.0",
- "generated_at": "2026-11-30T08:27:14Z",
+ "generated_at": "2026-11-30T16:19:31Z",
  "catalog_sha256": "18ee9cb2412734a339c16be9bbcdd12b5bcec128d05a777114d776783ec09100",
  "license": "Catalog annotations and these files: MIT. Linked resources, papers, data and weights keep their own terms.",
  "documentation": "https://awesomecua.com/api/",
@@ -42,9 +42,9 @@
    "csv": "https://awesomecua.com/api/v1/resources.csv",
    "count": 3629,
    "json_bytes": 2680620,
-   "json_sha256": "1d675191b5e3c004de2c2590a9e42ac23e619820d034f722b6edd59f59e9c738",
+   "json_sha256": "f8663ef5889837e934bceb8771ba18558686d478fc5a25483aca29c1cd2e5158",
    "csv_bytes": 1621244,
-   "csv_sha256": "b3dccd4049f8dccd8ef3f4f47dcd633d0300c2f46cba8127c7dea9c1b8fc2c8b"
+   "csv_sha256": "4b33a721b3e8fd0e4e4fdcccb61379c00f7a98412bcfe2348470a1185fa120ba"
   },
   {
    "name": "papers",
@@ -53,9 +53,9 @@
    "csv": "https://awesomecua.com/api/v1/papers.csv",
    "count": 1718,
    "json_bytes": 1687898,
-   "json_sha256": "b8d51642329ac8f3b3853d17b1dca49f7caeb60c3cb6905a29082990a5e2807e",
+   "json_sha256": "f3a68925482bc0c5fa9585126d7222aa4183008e60c6e32316cc620aaf07d147",
    "csv_bytes": 1156398,
-   "csv_sha256": "e777d460f3cac02dbf6038635165f46da65fc6082f4a92acd768ce2f7a455ff7"
+   "csv_sha256": "cf12fae76fb21648945145a44ef98dbf7791ef1f0536d7fd49d735ac446c10e8"
   },
   {
    "name": "categories",
@@ -64,9 +64,9 @@
    "csv": "https://awesomecua.com/api/v1/categories.csv",
    "count": 47,
    "json_bytes": 16159,
-   "json_sha256": "0648d0585d9f8eb5796109a28b5be0a6fbb4701b93e4837acaf694d87561d973",
+   "json_sha256": "9cb3bcf81c018e95a68bbd15c9dea66e55634d6180422f6f8f8bfebd5924a126",
    "csv_bytes": 10965,
-   "csv_sha256": "e62dde4b78964f7b8e69776327930241646cb38a6f2c1bc16c96e2cc2e78ed30"
+   "csv_sha256": "57c148847913835dec985e0550f066d334e28e552f56d1ba03f12add082e14d9"
   },
   {
    "name": "changes",
@@ -75,9 +75,9 @@
    "csv": "https://awesomecua.com/api/v1/changes.csv",
    "count": 4600,
    "json_bytes": 1634287,
-   "json_sha256": "67d95006811b3bff1da16bfbc138441d1943488cf58307502a24f6655d5bc1fa",
+   "json_sha256": "d8eceea51567bcf3ad98a16f982bc5b96441dc29184a1ca2d125ee8dc7ba56b1",
    "csv_bytes": 1308982,
-   "csv_sha256": "6aee1f0b93e6132a70861203ec90d7dcf2097bb845b8bbfff84cc5ad16c0dabb"
+   "csv_sha256": "541412b9c7bad64512c04f81bdfd627fc5e36137057c93bbdddebe02ddce9350"
   },
   {
    "name": "candidates",
@@ -86,9 +86,9 @@
    "csv": "https://awesomecua.com/api/v1/candidates.csv",
    "count": 1503,
    "json_bytes": 744288,
-   "json_sha256": "baa2cc4831d6e736f45f7143b09727a35995344827340561c937bbfea1a6eef6",
+   "json_sha256": "ab4e1597c17ecd878da8c5394488f10c4db50255158e2ffa0aa13721a508d894",
    "csv_bytes": 550109,
-   "csv_sha256": "5e37a4aef2875d99b371047ddb966a6de83d3065d5e0f582372da467f9d4c716"
+   "csv_sha256": "3c55a90b1a2030a44962da6fe419515db623d5cb213d8c8f2de742dbf795b019"
   }
  ],
  "bulk_downloads": {

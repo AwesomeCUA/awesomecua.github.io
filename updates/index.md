@@ -27,31 +27,20 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-11-30T08:21:32Z
-- **Finished**: 2026-11-30T08:27:14Z
+- **Started**: 2026-11-30T16:16:13Z
+- **Finished**: 2026-11-30T16:19:31Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 7
-- **New candidate identifiers**: 7
+- **New paper metadata**: 0
+- **New candidate identifiers**: 0
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 17
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46380947958)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46459813487)
 
 ### Recorded gaps
 
-- github_candidates: Stage exceeded 220 seconds; last verified records retained.
-
-## New to the bibliography
-
-These are newly discovered bibliographic records. Relevance and findings still require editorial review.
-
-- [GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects](https://awesomecua.com/resources/arxiv-2611-35635/) · metadata verified
-- [VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents](https://awesomecua.com/resources/arxiv-2611-35691/) · metadata verified
-- [GUI-JEV: Grounded Action Selection for Fast GUI Automation](https://awesomecua.com/resources/arxiv-2611-35786/) · metadata verified
-- [SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents](https://awesomecua.com/resources/arxiv-2611-36290/) · metadata verified
-- [Harness Tax for GUI Agents](https://awesomecua.com/resources/arxiv-2611-36377/) · metadata verified
-- [MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds](https://awesomecua.com/resources/arxiv-2611-36484/) · metadata verified
-- [Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen](https://awesomecua.com/resources/arxiv-2611-36988/) · metadata verified
+- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
+- 1 GitHub candidate requests have no accepted metadata response.
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -65,7 +54,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-11-30T08:22:43Z · 32 / 32 query windows succeeded · 1,517 distinct identifiers · 2 new candidates.
+2026-11-30T16:17:05Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -83,7 +72,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | HarmonyOS<br>HarmonyOS mobile GUI agent | 80 | 0 | 80 | success |
 | Screen understanding<br>GUI screen understanding interface element detection | 80 | 0 | 80 | success |
 | Visual grounding<br>screenshot visual grounding click localization agent | 80 | 0 | 80 | success |
-| Browser interaction<br>visual web navigation browser agent | 80 | 1 | 80 | success |
+| Browser interaction<br>visual web navigation browser agent | 80 | 0 | 80 | success |
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | success |
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | success |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | success |
@@ -91,7 +80,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 1 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |

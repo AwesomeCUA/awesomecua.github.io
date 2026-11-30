@@ -45,14 +45,14 @@ Reviewed records: 5,347 · Catalog records awaiting review: 1,284 · Updated: 20
 
 ### Sources and review status: 8 files
 
-- [Coverage ledger](https://awesomecua.com/downloads/coverage.json) · JSON · 1 report · 491.1 KiB · SHA-256: 0d7c32838e1e4de8f0fe2291d6d99e792537982b53a69e5bff4b40807bdd9810
+- [Coverage ledger](https://awesomecua.com/downloads/coverage.json) · JSON · 1 report · 491.1 KiB · SHA-256: d9d3a43a67e8167109a49377961ee502316976e69c7eab1100929504f7bd43aa
 - [Where the scans look](https://awesomecua.com/downloads/sources.json) · JSON · 104 discovery documents · 61.5 KiB · SHA-256: 9d35eecbcec89f6b35e956a78c7b72bd287c0ff9862a2882584c54b017762d94
 - [Scope decisions](https://awesomecua.com/downloads/exclusions.json) · JSON · 1,308 decisions · 1.8 MiB · SHA-256: d41bcb9cd09d8524c7d6279d3d4ccd39915ce9174cbffd33dfffb2086118dabd
 - [Raw arXiv harvest](https://awesomecua.com/downloads/arxiv-archive.jsonl) · JSONL · 4,257 arXiv records · 8.5 MiB · SHA-256: 7fc1610b1b831e6e7c638ca71c11c85afd479a6d4eb9fd158fb62c586dc7e0d2
 - [Published editions of papers](https://awesomecua.com/downloads/publications.jsonl) · JSONL · 127 publication editions · 271.1 KiB · SHA-256: 81da93605d65100e2839d47eaa4d7b0eb41ff6cf0edfe8db105cc22c8e8687bf
 - [Former repository names](https://awesomecua.com/downloads/repository-aliases.json) · JSON · 61 former repository names · 73.1 KiB · SHA-256: bd464331fc4967dc6054cb595d4a1b6d6055266d565a74f595c7d1ed5b2c5452
 - [GitHub candidate repositories](https://awesomecua.com/downloads/github-candidates.jsonl) · JSONL · 10,252 repositories · 27.0 MiB · SHA-256: acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3
-- [Candidate observation manifest](https://awesomecua.com/downloads/github-candidates-manifest.json) · JSON · 1 report · 389.9 KiB · SHA-256: b996752d75c715a2866720a126e20180fa9c34e07a476857cf1b53b860051251
+- [Candidate observation manifest](https://awesomecua.com/downloads/github-candidates-manifest.json) · JSON · 1 report · 391.5 KiB · SHA-256: 129c16ed66d76581a7e5c1ad31f36cf08bb0331e67efc57b484c5e5b0c9dd36e
 
 ### File schemas: 7 files
 
