@@ -1,7 +1,7 @@
 ---
 title: "CUDABench: Benchmarking LLMs for Text-to-CUDA… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-02236/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

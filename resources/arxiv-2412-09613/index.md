@@ -1,7 +1,7 @@
 ---
 title: "PVC: Progressive Visual Token Compression for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-09613/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

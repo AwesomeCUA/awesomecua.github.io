@@ -1,7 +1,7 @@
 ---
 title: "Kosmos-2: Grounding Multimodal Large Language… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2306-14824/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Qwen Technical Report | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2309-16609/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Towards Energy-Proportional Computing Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1501-02724/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

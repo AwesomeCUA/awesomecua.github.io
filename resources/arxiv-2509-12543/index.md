@@ -1,7 +1,7 @@
 ---
 title: "Human + AI for Accelerating Ad Localization… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-12543/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Learning to Inject: Automated Prompt… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2602-05746/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

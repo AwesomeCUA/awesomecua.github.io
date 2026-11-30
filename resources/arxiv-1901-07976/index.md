@@ -1,7 +1,7 @@
 ---
 title: "Ordinal Probit Functional Outcome Regression… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1901-07976/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "OODRobustBench: a Benchmark and Large-Scale… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-12793/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

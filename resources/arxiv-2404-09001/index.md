@@ -1,7 +1,7 @@
 ---
 title: "Smart Help: Strategic Opponent Modeling for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-09001/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

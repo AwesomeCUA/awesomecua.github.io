@@ -1,7 +1,7 @@
 ---
 title: "Sparse implicitization by interpolation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1411-2846/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

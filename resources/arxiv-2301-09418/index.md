@@ -1,7 +1,7 @@
 ---
 title: "Near-Landauer-Bound Quantum Computing Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2301-09418/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

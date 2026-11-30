@@ -1,7 +1,7 @@
 ---
 title: "What are computer-use agents? | AwesomeCUA"
 url: https://awesomecua.com/guides/what-are-computer-use-agents/
-updated: 2026-11-28
+updated: 2026-11-30
 type: guide
 lang: en
 ---

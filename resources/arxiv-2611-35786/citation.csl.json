@@ -1,0 +1,97 @@
+{
+  "id": "arxiv:2611.35786",
+  "citation-key": "arxiv_2611_35786",
+  "type": "article",
+  "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+  "URL": "https://arxiv.org/abs/2611.35786v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.35786",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.35786",
+    "identifiers": {
+      "arxiv": "2611.35786"
+    },
+    "first_published_at": "2026-11-26",
+    "record_updated_at": "2026-11-26",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "cd8cb656cc3c2e596dd52c9be92b91c06af14ba38d7da21dd28939c0f524fd96",
+      "submitted_at": "2026-11-26T09:03:56Z",
+      "updated_at": "2026-11-26T09:03:56Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.35786v1"
+    }
+  },
+  "note": "First published: 2026-11-26; Recorded arXiv version: v1; Recorded version updated: 2026-11-26T09:03:56Z.",
+  "author": [
+    {
+      "literal": "Shuai Dong"
+    },
+    {
+      "literal": "Ziyue Wang"
+    },
+    {
+      "literal": "Ji Zhao"
+    },
+    {
+      "literal": "Yongfu Zhu"
+    },
+    {
+      "literal": "Wenzheng Chang"
+    },
+    {
+      "literal": "Caoyuan Ma"
+    },
+    {
+      "literal": "Haiyuan Wan"
+    },
+    {
+      "literal": "Taiqiang Wu"
+    },
+    {
+      "literal": "Xuehui Wang"
+    },
+    {
+      "literal": "Kanghui Tian"
+    },
+    {
+      "literal": "Xiangnan Wu"
+    },
+    {
+      "literal": "Congcong Wang"
+    },
+    {
+      "literal": "Kaiwen Tuo"
+    },
+    {
+      "literal": "Hongrui Wu"
+    },
+    {
+      "literal": "Siyuan Wang"
+    },
+    {
+      "literal": "Wenqi Shao"
+    },
+    {
+      "literal": "Zhongyu Wei"
+    },
+    {
+      "literal": "Jiaqi Wang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        26
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.35786",
+  "genre": "preprint",
+  "version": "1"
+}

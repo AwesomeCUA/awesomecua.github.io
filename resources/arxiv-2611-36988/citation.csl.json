@@ -1,0 +1,88 @@
+{
+  "id": "arxiv:2611.36988",
+  "citation-key": "arxiv_2611_36988",
+  "type": "article",
+  "title": "Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen",
+  "URL": "https://arxiv.org/abs/2611.36988v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.36988",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.36988",
+    "identifiers": {
+      "arxiv": "2611.36988"
+    },
+    "first_published_at": "2026-11-27",
+    "record_updated_at": "2026-11-27",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "6bc7edf374b079a94c1f71ca2e1336276c53a745e69b86aceb530650a1dd24a7",
+      "submitted_at": "2026-11-27T06:51:51Z",
+      "updated_at": "2026-11-27T06:51:51Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.36988v1"
+    }
+  },
+  "note": "First published: 2026-11-27; Recorded arXiv version: v1; Recorded version updated: 2026-11-27T06:51:51Z.",
+  "author": [
+    {
+      "literal": "Tao Yu"
+    },
+    {
+      "literal": "Xinyu Zhang"
+    },
+    {
+      "literal": "Kwangyang Chia"
+    },
+    {
+      "literal": "Zhiwen Huang"
+    },
+    {
+      "literal": "Xiaoneng Xiang"
+    },
+    {
+      "literal": "Yangkai Ding"
+    },
+    {
+      "literal": "Ruifeng Shi"
+    },
+    {
+      "literal": "Zheng Wang"
+    },
+    {
+      "literal": "Bingzheng Gan"
+    },
+    {
+      "literal": "Lan Hu"
+    },
+    {
+      "literal": "Tuo Xu"
+    },
+    {
+      "literal": "Hongbo Wang"
+    },
+    {
+      "literal": "Qi Ye"
+    },
+    {
+      "literal": "Xuefeng Jin"
+    },
+    {
+      "literal": "Zhangchun Zhao"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        27
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.36988",
+  "genre": "preprint",
+  "version": "1"
+}

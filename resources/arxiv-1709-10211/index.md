@@ -1,7 +1,7 @@
 ---
 title: "Reservoir Computing using Stochastic p-Bits | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1709-10211/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

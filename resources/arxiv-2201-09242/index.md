@@ -1,7 +1,7 @@
 ---
 title: "Task Scheduling in Cloud Computing Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2201-09242/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

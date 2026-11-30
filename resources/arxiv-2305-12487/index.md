@@ -1,7 +1,7 @@
 ---
 title: "Augmenting Autotelic Agents with Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-12487/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

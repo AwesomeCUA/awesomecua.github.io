@@ -1,7 +1,7 @@
 ---
 title: "Hierarchical Memory for High-Efficiency… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-22925/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

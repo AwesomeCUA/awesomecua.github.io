@@ -1,7 +1,7 @@
 ---
 title: "Grounding Task Assistance with Multimodal… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-01578/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

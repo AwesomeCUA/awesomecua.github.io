@@ -1,7 +1,7 @@
 ---
 title: "Delay-aware and Energy-Efficient Computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2103-07811/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Design optimization for high-performance… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2304-12474/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

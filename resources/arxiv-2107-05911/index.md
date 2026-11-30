@@ -1,7 +1,7 @@
 ---
 title: "Model Transferability With Responsive… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2107-05911/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

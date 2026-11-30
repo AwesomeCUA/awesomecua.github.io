@@ -1,7 +1,7 @@
 ---
 title: "DiSCO: Defending text-to-image generation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-17067/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

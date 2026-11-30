@@ -1,7 +1,7 @@
 ---
 title: "Quantifying performance bottlenecks of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1410-5010/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

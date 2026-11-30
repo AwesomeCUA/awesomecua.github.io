@@ -1,7 +1,7 @@
 ---
 title: "A Study on Multimodal and Interactive… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2003-00431/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

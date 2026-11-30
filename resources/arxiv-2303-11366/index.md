@@ -1,7 +1,7 @@
 ---
 title: "Reflexion: Language Agents with Verbal… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2303-11366/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

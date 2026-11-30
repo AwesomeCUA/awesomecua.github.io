@@ -1,7 +1,7 @@
 ---
 title: "Feasibility study of quantum computing using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2112-04034/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

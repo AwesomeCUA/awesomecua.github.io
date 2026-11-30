@@ -1,7 +1,7 @@
 ---
 title: "NAVER: A Neuro-Symbolic Compositional… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-00372/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

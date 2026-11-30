@@ -1,7 +1,7 @@
 ---
 title: "Dynamic-VLM: Simple Dynamic Visual Token… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-09530/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

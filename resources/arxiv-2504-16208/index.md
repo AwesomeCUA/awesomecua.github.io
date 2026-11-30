@@ -1,7 +1,7 @@
 ---
 title: "High-throughput screening of 2D materials… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2504-16208/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

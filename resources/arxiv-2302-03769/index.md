@@ -1,7 +1,7 @@
 ---
 title: "Computational capability for physical… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2302-03769/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

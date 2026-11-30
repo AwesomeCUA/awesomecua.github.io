@@ -1,7 +1,7 @@
 ---
 title: "ToolChain*: Efficient Action Space Navigation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-13227/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---

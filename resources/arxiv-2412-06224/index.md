@@ -1,7 +1,7 @@
 ---
 title: "Uni-NaVid: A Video-based… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-06224/
-updated: 2026-11-28
+updated: 2026-11-30
 type: page
 lang: en
 ---
