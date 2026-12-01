@@ -1,0 +1,151 @@
+{
+  "id": "arxiv:2611.38972",
+  "citation-key": "arxiv_2611_38972",
+  "type": "article",
+  "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+  "URL": "https://arxiv.org/abs/2611.38972v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.38972",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.38972",
+    "identifiers": {
+      "arxiv": "2611.38972"
+    },
+    "first_published_at": "2026-11-28",
+    "record_updated_at": "2026-11-28",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "64708e4e0a979d85c57328dcaf13587e29b19b8f715e973fdb39147fc4849d49",
+      "submitted_at": "2026-11-28T16:49:12Z",
+      "updated_at": "2026-11-28T16:49:12Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.38972v1"
+    }
+  },
+  "note": "First published: 2026-11-28; Recorded arXiv version: v1; Recorded version updated: 2026-11-28T16:49:12Z.",
+  "author": [
+    {
+      "literal": "Yu Liu"
+    },
+    {
+      "literal": "Yuedong Tan"
+    },
+    {
+      "literal": "Zhilin Liu"
+    },
+    {
+      "literal": "Zhiwei Yang"
+    },
+    {
+      "literal": "Zheyuan Deng"
+    },
+    {
+      "literal": "Hanqi Feng"
+    },
+    {
+      "literal": "Wenxiao Zhang"
+    },
+    {
+      "literal": "Kunyu Peng"
+    },
+    {
+      "literal": "Radu Timofte"
+    },
+    {
+      "literal": "Youxing LI"
+    },
+    {
+      "literal": "Zixiang Peng"
+    },
+    {
+      "literal": "Di Wen"
+    },
+    {
+      "literal": "Junwei Zheng"
+    },
+    {
+      "literal": "Ruiping Liu"
+    },
+    {
+      "literal": "Yufan Chen"
+    },
+    {
+      "literal": "Guobin Zhao"
+    },
+    {
+      "literal": "Minheng Wu"
+    },
+    {
+      "literal": "Wenhao Guo"
+    },
+    {
+      "literal": "Zhiyuan Ma"
+    },
+    {
+      "literal": "Weitong Kong"
+    },
+    {
+      "literal": "Ruodi Zhang"
+    },
+    {
+      "literal": "Haiwen Sun"
+    },
+    {
+      "literal": "Jiazhen Meng"
+    },
+    {
+      "literal": "Qingshuo Lyu"
+    },
+    {
+      "literal": "Yanjing Li"
+    },
+    {
+      "literal": "Tingli Qian"
+    },
+    {
+      "literal": "Xuan Qi"
+    },
+    {
+      "literal": "Chenhao Zhang"
+    },
+    {
+      "literal": "Xiuwen Xi"
+    },
+    {
+      "literal": "Shaojie Zhang"
+    },
+    {
+      "literal": "Pei Fu"
+    },
+    {
+      "literal": "Jin B. Hong"
+    },
+    {
+      "literal": "Yanbing Liu"
+    },
+    {
+      "literal": "Jian Luan"
+    },
+    {
+      "literal": "Barnabas Poczos"
+    },
+    {
+      "literal": "Li Erran Li"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        28
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.38972",
+  "genre": "preprint",
+  "version": "1"
+}

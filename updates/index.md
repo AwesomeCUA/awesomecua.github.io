@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,296
+- **Records awaiting review**: 1,300
 - **Discovered candidates**: 198
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,34 +27,28 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-01T08:25:19Z
-- **Finished**: 2026-12-01T08:30:32Z
+- **Started**: 2026-12-01T16:22:07Z
+- **Finished**: 2026-12-01T16:27:54Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 10
-- **New candidate identifiers**: 10
+- **New paper metadata**: 4
+- **New candidate identifiers**: 4
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 18
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46606688673)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46690196668)
 
 ### Recorded gaps
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
 
 ## New to the bibliography
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes](https://awesomecua.com/resources/arxiv-2611-36206/) · metadata verified
-- [Visual Authority Drift: How GUI Choice Architecture Induces Authorization Failures in Agents](https://awesomecua.com/resources/arxiv-2611-38080/) · metadata verified
-- [Mining and Simulating Engineer Workflows for Agentic CAD Modeling](https://awesomecua.com/resources/arxiv-2611-38444/) · metadata verified
-- [GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations](https://awesomecua.com/resources/arxiv-2611-38462/) · metadata verified
-- [Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models](https://awesomecua.com/resources/arxiv-2611-38866/) · metadata verified
-- [Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks](https://awesomecua.com/resources/arxiv-2611-39246/) · metadata verified
-- [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](https://awesomecua.com/resources/arxiv-2611-39728/) · metadata verified
-- [SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes](https://awesomecua.com/resources/arxiv-2611-40692/) · metadata verified
-- [TutorialGUI: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning](https://awesomecua.com/resources/arxiv-2611-41263/) · metadata verified
-- [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://awesomecua.com/resources/arxiv-2611-41659/) · metadata verified
+- [SWE-MILE: Asynchronous Potential-Induced Milestone Credit Assignment for Long-Horizon Software Engineering Agents](https://awesomecua.com/resources/arxiv-2609-32631/) · metadata verified
+- [Beyond Task Success: A Tool-Use Agent Efficiency Benchmark](https://awesomecua.com/resources/arxiv-2611-38972/) · metadata verified
+- [AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly](https://awesomecua.com/resources/arxiv-2611-40798/) · metadata verified
+- [Adversarial Procedural Modeling: Learning Programs for Building Interiors](https://awesomecua.com/resources/arxiv-2611-40922/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -68,7 +62,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-01T08:26:22Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 3 new candidates.
+2026-12-01T16:23:22Z · 32 / 32 query windows succeeded · 1,517 distinct identifiers · 4 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -88,13 +82,13 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Visual grounding<br>screenshot visual grounding click localization agent | 80 | 0 | 80 | success |
 | Browser interaction<br>visual web navigation browser agent | 80 | 0 | 80 | success |
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | success |
-| Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | success |
+| Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 1 | 80 | success |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | success |
 | Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | success |
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
-| Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 3 | 80 | success |
+| Task verification<br>computer use benchmark task evaluation state verification | 80 | 1 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 2 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |

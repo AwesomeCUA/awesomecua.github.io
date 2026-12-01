@@ -8,9 +8,9 @@ lang: en
 
 # Coverage and verification ledger
 
-5,347 curated resources and 1,296 records with verified bibliographic metadata awaiting review.
+5,347 curated resources and 1,300 records with verified bibliographic metadata awaiting review.
 
-Evidence snapshot: 2026-12-01T08:26:23Z. Resource types can refer to different parts of the same project.
+Evidence snapshot: 2026-12-01T16:23:22Z. Resource types can refer to different parts of the same project.
 
 ## Discovery-source coverage
 
@@ -91,7 +91,7 @@ Evidence snapshot: 2026-12-01T08:26:23Z. Resource types can refer to different p
 | [WebArena and VisualWebArena leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ) | 83 | 46 | 43 | 4 | 26 | 6 | 1 |
 | [AndroidLab leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1Zv6mBfd4Ibt8mke24K6zAFrXe4AvEFaBLW3hpJqSgjw) | 6 | 5 | 5 | 0 | 1 | 0 | 0 |
 | [arXiv abstract-phrase query: GUI, computer-use and web agents (all dates)](https://arxiv.org) | 1178 | 1165 | 1045 | 13 | 0 | 0 | 0 |
-| [Hub model search "gui" (by likes)](https://huggingface.co/models?search=gui) | 28 | 27 | 27 | 0 | 0 | 1 | 0 |
+| [Hub model search "gui" (by likes)](https://huggingface.co/models?search=gui) | 27 | 26 | 26 | 0 | 0 | 1 | 0 |
 | [Hub model search "computer-use" (by likes)](https://huggingface.co/models?search=computer-use) | 2 | 2 | 2 | 0 | 0 | 0 | 0 |
 | [Hub dataset search "gui" (by likes)](https://huggingface.co/datasets?search=gui) | 18 | 15 | 15 | 0 | 0 | 3 | 0 |
 | [Hub dataset search "computer-use" (by likes)](https://huggingface.co/datasets?search=computer-use) | 4 | 3 | 3 | 0 | 1 | 0 | 0 |
@@ -123,7 +123,7 @@ Evidence snapshot: 2026-12-01T08:26:23Z. Resource types can refer to different p
 
 ## Explicit scope exclusions
 
-1308 records are excluded after individual scope review. The original 4,269-record arXiv metadata archive is retained. [Inspect decisions and source evidence](https://awesomecua.com/downloads/exclusions.json) · [Download the raw archive](https://awesomecua.com/downloads/arxiv-archive.jsonl).
+1308 records are excluded after individual scope review. The original 4,273-record arXiv metadata archive is retained. [Inspect decisions and source evidence](https://awesomecua.com/downloads/exclusions.json) · [Download the raw archive](https://awesomecua.com/downloads/arxiv-archive.jsonl).
 
 A changed or unconfirmed exclusion returns to review.
 
