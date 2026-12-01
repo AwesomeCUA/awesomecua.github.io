@@ -27,26 +27,19 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-01T00:45:22Z
-- **Finished**: 2026-12-01T00:49:19Z
+- **Started**: 2026-12-01T00:55:57Z
+- **Finished**: 2026-12-01T01:00:54Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 2
-- **New candidate identifiers**: 2
+- **New paper metadata**: 0
+- **New candidate identifiers**: 0
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 18
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46547746153)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46548254951)
 
 ### Recorded gaps
 
 - github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
-
-## New to the bibliography
-
-These are newly discovered bibliographic records. Relevance and findings still require editorial review.
-
-- [Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing](https://awesomecua.com/resources/arxiv-2611-35506/) · metadata verified
-- [Specializing LLM Agents for Natural Language GUI Test Execution](https://awesomecua.com/resources/arxiv-2611-35800/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -60,7 +53,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-01T00:46:28Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
+2026-12-01T00:56:57Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
