@@ -1,0 +1,76 @@
+{
+  "id": "arxiv:2611.36206",
+  "citation-key": "arxiv_2611_36206",
+  "type": "article",
+  "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+  "URL": "https://arxiv.org/abs/2611.36206v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.36206",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.36206",
+    "identifiers": {
+      "arxiv": "2611.36206"
+    },
+    "first_published_at": "2026-11-26",
+    "record_updated_at": "2026-11-26",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "447663d2e770d0b704a667d5dd2d92c413531606fc7705982fd674a29766462e",
+      "submitted_at": "2026-11-26T15:03:36Z",
+      "updated_at": "2026-11-26T15:03:36Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.36206v1"
+    }
+  },
+  "note": "First published: 2026-11-26; Recorded arXiv version: v1; Recorded version updated: 2026-11-26T15:03:36Z.",
+  "author": [
+    {
+      "literal": "Ruibing Wang"
+    },
+    {
+      "literal": "Congyue Zhou"
+    },
+    {
+      "literal": "Zhen Fang"
+    },
+    {
+      "literal": "Xinge Peng"
+    },
+    {
+      "literal": "Yongxuan Lv"
+    },
+    {
+      "literal": "Haodong Li"
+    },
+    {
+      "literal": "Guohui Zhang"
+    },
+    {
+      "literal": "Xiaoxiao Ma"
+    },
+    {
+      "literal": "Lin Chen"
+    },
+    {
+      "literal": "Jie Huang"
+    },
+    {
+      "literal": "Feng Zhao"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        26
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.36206",
+  "genre": "preprint",
+  "version": "1"
+}

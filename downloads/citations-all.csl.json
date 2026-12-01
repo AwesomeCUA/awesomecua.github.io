@@ -213209,6 +213209,82 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2611.36206v1",
+    "archive": "arXiv",
+    "archive_location": "2611.36206",
+    "author": [
+      {
+        "literal": "Ruibing Wang"
+      },
+      {
+        "literal": "Congyue Zhou"
+      },
+      {
+        "literal": "Zhen Fang"
+      },
+      {
+        "literal": "Xinge Peng"
+      },
+      {
+        "literal": "Yongxuan Lv"
+      },
+      {
+        "literal": "Haodong Li"
+      },
+      {
+        "literal": "Guohui Zhang"
+      },
+      {
+        "literal": "Xiaoxiao Ma"
+      },
+      {
+        "literal": "Lin Chen"
+      },
+      {
+        "literal": "Jie Huang"
+      },
+      {
+        "literal": "Feng Zhao"
+      }
+    ],
+    "citation-key": "arxiv_2611_36206",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "447663d2e770d0b704a667d5dd2d92c413531606fc7705982fd674a29766462e",
+        "submitted_at": "2026-11-26T15:03:36Z",
+        "updated_at": "2026-11-26T15:03:36Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.36206v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.36206",
+      "catalog_id": "arxiv:2611.36206",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-26",
+      "identifiers": {
+        "arxiv": "2611.36206"
+      },
+      "record_updated_at": "2026-11-26"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.36206",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          26
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-26; Recorded arXiv version: v1; Recorded version updated: 2026-11-26T15:03:36Z.",
+    "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2611.36290v1",
     "archive": "arXiv",
     "archive_location": "2611.36290",
@@ -213542,6 +213618,555 @@
     },
     "note": "First published: 2026-11-27; Recorded arXiv version: v1; Recorded version updated: 2026-11-27T06:51:51Z.",
     "title": "Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.38080v1",
+    "archive": "arXiv",
+    "archive_location": "2611.38080",
+    "author": [
+      {
+        "literal": "Hanrui Wang"
+      },
+      {
+        "literal": "Yu Luo"
+      },
+      {
+        "literal": "Xuejian Li"
+      },
+      {
+        "literal": "Xingbo Dong"
+      },
+      {
+        "literal": "Zhe Jin"
+      },
+      {
+        "literal": "Isao Echizen"
+      }
+    ],
+    "citation-key": "arxiv_2611_38080",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "8966fae3c563b9ca7e666c6051f19fc1b465602e7accbc7a49c805b1ec9e060a",
+        "submitted_at": "2026-11-26T13:14:23Z",
+        "updated_at": "2026-11-26T13:14:23Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.38080v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.38080",
+      "catalog_id": "arxiv:2611.38080",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-26",
+      "identifiers": {
+        "arxiv": "2611.38080"
+      },
+      "record_updated_at": "2026-11-26"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.38080",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          26
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-26; Recorded arXiv version: v1; Recorded version updated: 2026-11-26T13:14:23Z.",
+    "title": "Visual Authority Drift: How GUI Choice Architecture Induces Authorization Failures in Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.38444v1",
+    "archive": "arXiv",
+    "archive_location": "2611.38444",
+    "author": [
+      {
+        "literal": "Sunqi Fan"
+      },
+      {
+        "literal": "Runqi Yin"
+      },
+      {
+        "literal": "Lingshan Chen"
+      },
+      {
+        "literal": "Zhiguang Liu"
+      },
+      {
+        "literal": "Yongming Rao"
+      },
+      {
+        "literal": "Qunce Xu"
+      },
+      {
+        "literal": "Shi-Min Hu"
+      }
+    ],
+    "citation-key": "arxiv_2611_38444",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "84bb05b079859a388c8cf0549ef4a9438397b468bf91e50fba99d0c0977ddcd9",
+        "submitted_at": "2026-11-28T02:28:47Z",
+        "updated_at": "2026-11-28T02:28:47Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.38444v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.38444",
+      "catalog_id": "arxiv:2611.38444",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-28",
+      "identifiers": {
+        "arxiv": "2611.38444"
+      },
+      "record_updated_at": "2026-11-28"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.38444",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-28; Recorded arXiv version: v1; Recorded version updated: 2026-11-28T02:28:47Z.",
+    "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.38462v1",
+    "archive": "arXiv",
+    "archive_location": "2611.38462",
+    "author": [
+      {
+        "literal": "Haiyu Huang"
+      },
+      {
+        "literal": "Jinyang Liu"
+      },
+      {
+        "literal": "Zhihan Jiang"
+      },
+      {
+        "literal": "Xiao He"
+      },
+      {
+        "literal": "Jiewei Lyu"
+      },
+      {
+        "literal": "Yichen Li"
+      },
+      {
+        "literal": "Yulun Wu"
+      },
+      {
+        "literal": "Tieying Zhang"
+      },
+      {
+        "literal": "Michael R. Lyu"
+      }
+    ],
+    "citation-key": "arxiv_2611_38462",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "010461310af62605c419ad0b162ea83aeaaa7d53b4f1c696010085d45d3dfd87",
+        "submitted_at": "2026-11-28T02:57:32Z",
+        "updated_at": "2026-11-28T02:57:32Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.38462v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.38462",
+      "catalog_id": "arxiv:2611.38462",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-28",
+      "identifiers": {
+        "arxiv": "2611.38462"
+      },
+      "record_updated_at": "2026-11-28"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.38462",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-28; Recorded arXiv version: v1; Recorded version updated: 2026-11-28T02:57:32Z.",
+    "title": "GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.38866v1",
+    "archive": "arXiv",
+    "archive_location": "2611.38866",
+    "author": [
+      {
+        "literal": "Geewook Kim"
+      }
+    ],
+    "citation-key": "arxiv_2611_38866",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "1c037624720dd646a9684ef5109ae6c0685026c690229817bc747f413b4a9041",
+        "submitted_at": "2026-11-28T14:35:34Z",
+        "updated_at": "2026-11-28T14:35:34Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.38866v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.38866",
+      "catalog_id": "arxiv:2611.38866",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-28",
+      "identifiers": {
+        "arxiv": "2611.38866"
+      },
+      "record_updated_at": "2026-11-28"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.38866",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-28; Recorded arXiv version: v1; Recorded version updated: 2026-11-28T14:35:34Z.",
+    "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.39246v1",
+    "archive": "arXiv",
+    "archive_location": "2611.39246",
+    "author": [
+      {
+        "literal": "Yash Maheshwari"
+      },
+      {
+        "literal": "Kaustubh D. Dhole"
+      },
+      {
+        "literal": "Suhana Bedi"
+      },
+      {
+        "literal": "Nigam H. Shah"
+      }
+    ],
+    "citation-key": "arxiv_2611_39246",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "98cd5ff78bc6267cd8c15742504076d8562efa1080528633e1741bdbea6c798d",
+        "submitted_at": "2026-11-29T02:22:09Z",
+        "updated_at": "2026-11-29T02:22:09Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.39246v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.39246",
+      "catalog_id": "arxiv:2611.39246",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-29",
+      "identifiers": {
+        "arxiv": "2611.39246"
+      },
+      "record_updated_at": "2026-11-29"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.39246",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-29; Recorded arXiv version: v1; Recorded version updated: 2026-11-29T02:22:09Z.",
+    "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.39728v1",
+    "archive": "arXiv",
+    "archive_location": "2611.39728",
+    "author": [
+      {
+        "literal": "Richard Abrich"
+      }
+    ],
+    "citation-key": "arxiv_2611_39728",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "59839e9e0c3f332becb71b35afc6dbebc21e9f5a24c3dc11d0eacf33208136a7",
+        "submitted_at": "2026-11-29T14:48:58Z",
+        "updated_at": "2026-11-29T14:48:58Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.39728v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.39728",
+      "catalog_id": "arxiv:2611.39728",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-29",
+      "identifiers": {
+        "arxiv": "2611.39728"
+      },
+      "record_updated_at": "2026-11-29"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.39728",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-29; Recorded arXiv version: v1; Recorded version updated: 2026-11-29T14:48:58Z.",
+    "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.40692v1",
+    "archive": "arXiv",
+    "archive_location": "2611.40692",
+    "author": [
+      {
+        "literal": "Yuning Zhang"
+      },
+      {
+        "literal": "Haotian Chen"
+      },
+      {
+        "literal": "Yangmiao Zhang"
+      },
+      {
+        "literal": "Tiexin Li"
+      },
+      {
+        "literal": "Yuanbin Zhu"
+      },
+      {
+        "literal": "Xiaosong Gao"
+      },
+      {
+        "literal": "Binxuan Hu"
+      },
+      {
+        "literal": "Linxi Yu"
+      },
+      {
+        "literal": "Weikai Huang"
+      },
+      {
+        "literal": "Xinke Li"
+      }
+    ],
+    "citation-key": "arxiv_2611_40692",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "fdc81f72392836e08adc0e7326a3bfc99718812dab737cc0ab5aee83042e85ae",
+        "submitted_at": "2026-11-30T08:39:45Z",
+        "updated_at": "2026-11-30T08:39:45Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.40692v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.40692",
+      "catalog_id": "arxiv:2611.40692",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2611.40692"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.40692",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T08:39:45Z.",
+    "title": "SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.41263v1",
+    "archive": "arXiv",
+    "archive_location": "2611.41263",
+    "author": [
+      {
+        "literal": "Shuxuan Fu"
+      },
+      {
+        "literal": "Qi Yao"
+      },
+      {
+        "literal": "Gaorong Liang"
+      },
+      {
+        "literal": "Jianqiang Huang"
+      },
+      {
+        "literal": "Baisheng Lai"
+      }
+    ],
+    "citation-key": "arxiv_2611_41263",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "15e0a03d636a0dfa6370d3094533c754c82077b17ac235668e63894299c8b2d2",
+        "submitted_at": "2026-11-30T14:20:16Z",
+        "updated_at": "2026-11-30T14:20:16Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.41263v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.41263",
+      "catalog_id": "arxiv:2611.41263",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2611.41263"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.41263",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T14:20:16Z.",
+    "title": "TutorialGUI: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.41659v1",
+    "archive": "arXiv",
+    "archive_location": "2611.41659",
+    "author": [
+      {
+        "literal": "Chenhao Dang"
+      },
+      {
+        "literal": "Jiahe Song"
+      },
+      {
+        "literal": "Tonghan Wang"
+      },
+      {
+        "literal": "Xiaoce Wang"
+      },
+      {
+        "literal": "Li Meng"
+      },
+      {
+        "literal": "Chuang Wang"
+      },
+      {
+        "literal": "Hengrui Kang"
+      },
+      {
+        "literal": "Zhutao Lv"
+      },
+      {
+        "literal": "Junyan Ye"
+      },
+      {
+        "literal": "Conghui He"
+      },
+      {
+        "literal": "Weijia Li"
+      }
+    ],
+    "citation-key": "arxiv_2611_41659",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "43043575e81ea2b2c4677a70326750ad74fe4e6b56ee5252da7f1a8ecd0c66ec",
+        "submitted_at": "2026-11-30T17:14:17Z",
+        "updated_at": "2026-11-30T17:14:17Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.41659v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.41659",
+      "catalog_id": "arxiv:2611.41659",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2611.41659"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.41659",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T17:14:17Z.",
+    "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
     "type": "article",
     "version": "1"
   },

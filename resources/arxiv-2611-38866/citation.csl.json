@@ -1,0 +1,46 @@
+{
+  "id": "arxiv:2611.38866",
+  "citation-key": "arxiv_2611_38866",
+  "type": "article",
+  "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+  "URL": "https://arxiv.org/abs/2611.38866v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.38866",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.38866",
+    "identifiers": {
+      "arxiv": "2611.38866"
+    },
+    "first_published_at": "2026-11-28",
+    "record_updated_at": "2026-11-28",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "1c037624720dd646a9684ef5109ae6c0685026c690229817bc747f413b4a9041",
+      "submitted_at": "2026-11-28T14:35:34Z",
+      "updated_at": "2026-11-28T14:35:34Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.38866v1"
+    }
+  },
+  "note": "First published: 2026-11-28; Recorded arXiv version: v1; Recorded version updated: 2026-11-28T14:35:34Z.",
+  "author": [
+    {
+      "literal": "Geewook Kim"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        28
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.38866",
+  "genre": "preprint",
+  "version": "1"
+}

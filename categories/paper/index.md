@@ -8,7 +8,7 @@ lang: en
 
 # Computer-use agent research papers
 
-> 1,681 reviewed papers and 37 surveys, listed newest publication first across the research-library pages below. Snapshot 2026-12-01T00:46:29Z.
+> 1,681 reviewed papers and 37 surveys, listed newest publication first across the research-library pages below. Snapshot 2026-12-01T08:26:23Z.
 
 HTML page: https://awesomecua.com/categories/paper/ · Library: https://awesomecua.com/papers/ · API: https://awesomecua.com/api/v1/papers.json
 

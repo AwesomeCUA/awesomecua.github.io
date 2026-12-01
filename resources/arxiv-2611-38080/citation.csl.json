@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2611.38080",
+  "citation-key": "arxiv_2611_38080",
+  "type": "article",
+  "title": "Visual Authority Drift: How GUI Choice Architecture Induces Authorization Failures in Agents",
+  "URL": "https://arxiv.org/abs/2611.38080v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.38080",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.38080",
+    "identifiers": {
+      "arxiv": "2611.38080"
+    },
+    "first_published_at": "2026-11-26",
+    "record_updated_at": "2026-11-26",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "8966fae3c563b9ca7e666c6051f19fc1b465602e7accbc7a49c805b1ec9e060a",
+      "submitted_at": "2026-11-26T13:14:23Z",
+      "updated_at": "2026-11-26T13:14:23Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.38080v1"
+    }
+  },
+  "note": "First published: 2026-11-26; Recorded arXiv version: v1; Recorded version updated: 2026-11-26T13:14:23Z.",
+  "author": [
+    {
+      "literal": "Hanrui Wang"
+    },
+    {
+      "literal": "Yu Luo"
+    },
+    {
+      "literal": "Xuejian Li"
+    },
+    {
+      "literal": "Xingbo Dong"
+    },
+    {
+      "literal": "Zhe Jin"
+    },
+    {
+      "literal": "Isao Echizen"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        26
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.38080",
+  "genre": "preprint",
+  "version": "1"
+}
