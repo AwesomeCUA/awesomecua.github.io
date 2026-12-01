@@ -212853,6 +212853,67 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2611.35506v1",
+    "archive": "arXiv",
+    "archive_location": "2611.35506",
+    "author": [
+      {
+        "literal": "Kaiquan Chen"
+      },
+      {
+        "literal": "Hang Dong"
+      },
+      {
+        "literal": "Bo Qiao"
+      },
+      {
+        "literal": "Si Qin"
+      },
+      {
+        "literal": "Qingwei Lin"
+      },
+      {
+        "literal": "Saravan Rajmohan"
+      }
+    ],
+    "citation-key": "arxiv_2611_35506",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "14901d49896fe643339b4554b3f3772771c827efbe2612b4bb0a29adc2f9291c",
+        "submitted_at": "2026-11-26T04:05:36Z",
+        "updated_at": "2026-11-26T04:05:36Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.35506v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.35506",
+      "catalog_id": "arxiv:2611.35506",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-26",
+      "identifiers": {
+        "arxiv": "2611.35506"
+      },
+      "record_updated_at": "2026-11-26"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.35506",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          26
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-26; Recorded arXiv version: v1; Recorded version updated: 2026-11-26T04:05:36Z.",
+    "title": "Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2611.35635v1",
     "archive": "arXiv",
     "archive_location": "2611.35635",
@@ -213077,6 +213138,73 @@
     },
     "note": "First published: 2026-11-26; Recorded arXiv version: v1; Recorded version updated: 2026-11-26T09:03:56Z.",
     "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.35800v1",
+    "archive": "arXiv",
+    "archive_location": "2611.35800",
+    "author": [
+      {
+        "literal": "Ange Bardet"
+      },
+      {
+        "literal": "Moncef Zermache"
+      },
+      {
+        "literal": "Alexis Thomas"
+      },
+      {
+        "literal": "Arthur Gonzalez"
+      },
+      {
+        "literal": "Damien Nortier"
+      },
+      {
+        "literal": "Tom Millerat"
+      },
+      {
+        "literal": "Sébastien Salva"
+      },
+      {
+        "literal": "Redha Taguelmimt"
+      }
+    ],
+    "citation-key": "arxiv_2611_35800",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "cfab41f564ff7481db69dba8c66ef0dfa1226e7904142861bcf80a262dbbc7ab",
+        "submitted_at": "2026-11-26T09:21:43Z",
+        "updated_at": "2026-11-26T09:21:43Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.35800v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.35800",
+      "catalog_id": "arxiv:2611.35800",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-26",
+      "identifiers": {
+        "arxiv": "2611.35800"
+      },
+      "record_updated_at": "2026-11-26"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.35800",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          26
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-26; Recorded arXiv version: v1; Recorded version updated: 2026-11-26T09:21:43Z.",
+    "title": "Specializing LLM Agents for Natural Language GUI Test Execution",
     "type": "article",
     "version": "1"
   },

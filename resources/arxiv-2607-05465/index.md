@@ -1,7 +1,7 @@
 ---
 title: "CanvasAgent: Enabling Complex Image Creation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-05465/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

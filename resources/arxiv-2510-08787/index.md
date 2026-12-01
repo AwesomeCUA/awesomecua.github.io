@@ -1,7 +1,7 @@
 ---
 title: "Geometry-aware Policy Imitation | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-08787/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

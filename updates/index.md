@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---
@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,284
+- **Records awaiting review**: 1,286
 - **Discovered candidates**: 198
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,20 +27,26 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-11-30T16:16:13Z
-- **Finished**: 2026-11-30T16:19:31Z
+- **Started**: 2026-12-01T00:45:22Z
+- **Finished**: 2026-12-01T00:49:19Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 0
-- **New candidate identifiers**: 0
+- **New paper metadata**: 2
+- **New candidate identifiers**: 2
 - **Reviewed papers at scan completion**: 1718
-- **Pending metadata changes**: 17
+- **Pending metadata changes**: 18
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46459813487)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46547746153)
 
 ### Recorded gaps
 
-- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
-- 1 GitHub candidate requests have no accepted metadata response.
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+
+## New to the bibliography
+
+These are newly discovered bibliographic records. Relevance and findings still require editorial review.
+
+- [Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing](https://awesomecua.com/resources/arxiv-2611-35506/) · metadata verified
+- [Specializing LLM Agents for Natural Language GUI Test Execution](https://awesomecua.com/resources/arxiv-2611-35800/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -54,7 +60,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-11-30T16:17:05Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
+2026-12-01T00:46:28Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 

@@ -1,8 +1,8 @@
 {
   "active_catalog_context": {
-    "records": 6631,
+    "records": 6633,
     "role": "Comparison context only; not the observation source, selection, or approval.",
-    "sha256": "18ee9cb2412734a339c16be9bbcdd12b5bcec128d05a777114d776783ec09100"
+    "sha256": "bc2579257f3bfdc8fe5baae3b63a5533b68b58fec9315827689df1b7c170b2b9"
   },
   "checkpoint_state_sha256": "2a329d7dd51f10c8aa199043f87854978a65a19b5e2437df8f4f79a63e6829c9",
   "count": {

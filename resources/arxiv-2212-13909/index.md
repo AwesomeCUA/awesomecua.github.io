@@ -1,7 +1,7 @@
 ---
 title: "Framework for understanding quantum computing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2212-13909/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

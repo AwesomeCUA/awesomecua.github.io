@@ -1,7 +1,7 @@
 ---
 title: "Backdoor Learning on Sequence to Sequence… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-02424/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

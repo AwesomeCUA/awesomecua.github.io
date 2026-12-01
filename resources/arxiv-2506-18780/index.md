@@ -1,7 +1,7 @@
 ---
 title: "Design high-confidence computers using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-18780/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

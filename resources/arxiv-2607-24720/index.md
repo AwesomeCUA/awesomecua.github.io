@@ -1,7 +1,7 @@
 ---
 title: "The Physics of Multi-Turn Long-Horizon… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-24720/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

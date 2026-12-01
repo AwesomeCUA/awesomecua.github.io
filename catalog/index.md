@@ -1,14 +1,14 @@
 ---
 title: "Computer-use agent resource directory | AwesomeCUA"
 url: https://awesomecua.com/catalog/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---
 
 # AwesomeCUA resource directory
 
-> 5,347 curated computer-use agent resources: 1,718 papers and surveys and 3,629 other resources. 1,284 metadata-only bibliography records await relevance review and are not counted.
+> 5,347 curated computer-use agent resources: 1,718 papers and surveys and 3,629 other resources. 1,286 metadata-only bibliography records await relevance review and are not counted.
 
 HTML page: https://awesomecua.com/catalog/ · Catalog index: https://awesomecua.com/llms.txt
 

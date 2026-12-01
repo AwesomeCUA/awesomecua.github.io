@@ -1,7 +1,7 @@
 ---
 title: "Experimental quantum mechanics in the class… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1805-06275/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

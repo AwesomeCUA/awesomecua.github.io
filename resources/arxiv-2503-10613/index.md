@@ -1,7 +1,7 @@
 ---
 title: "CoSTA$\\ast$: Cost-Sensitive Toolpath Agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-10613/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

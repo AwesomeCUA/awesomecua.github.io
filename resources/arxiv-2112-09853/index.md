@@ -1,7 +1,7 @@
 ---
 title: "Scalable randomized benchmarking of quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2112-09853/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

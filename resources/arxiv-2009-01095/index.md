@@ -1,7 +1,7 @@
 ---
 title: "Efficient encoding of the weighted MAX k-CUT… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2009-01095/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

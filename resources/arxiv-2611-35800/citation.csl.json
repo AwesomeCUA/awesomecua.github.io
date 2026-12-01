@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2611.35800",
+  "citation-key": "arxiv_2611_35800",
+  "type": "article",
+  "title": "Specializing LLM Agents for Natural Language GUI Test Execution",
+  "URL": "https://arxiv.org/abs/2611.35800v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.35800",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.35800",
+    "identifiers": {
+      "arxiv": "2611.35800"
+    },
+    "first_published_at": "2026-11-26",
+    "record_updated_at": "2026-11-26",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "cfab41f564ff7481db69dba8c66ef0dfa1226e7904142861bcf80a262dbbc7ab",
+      "submitted_at": "2026-11-26T09:21:43Z",
+      "updated_at": "2026-11-26T09:21:43Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.35800v1"
+    }
+  },
+  "note": "First published: 2026-11-26; Recorded arXiv version: v1; Recorded version updated: 2026-11-26T09:21:43Z.",
+  "author": [
+    {
+      "literal": "Ange Bardet"
+    },
+    {
+      "literal": "Moncef Zermache"
+    },
+    {
+      "literal": "Alexis Thomas"
+    },
+    {
+      "literal": "Arthur Gonzalez"
+    },
+    {
+      "literal": "Damien Nortier"
+    },
+    {
+      "literal": "Tom Millerat"
+    },
+    {
+      "literal": "Sébastien Salva"
+    },
+    {
+      "literal": "Redha Taguelmimt"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        26
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.35800",
+  "genre": "preprint",
+  "version": "1"
+}

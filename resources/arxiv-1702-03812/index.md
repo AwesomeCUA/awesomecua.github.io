@@ -1,7 +1,7 @@
 ---
 title: "Reservoir Computing Using Non-Uniform Binary… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1702-03812/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---

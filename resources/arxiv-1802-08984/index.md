@@ -1,7 +1,7 @@
 ---
 title: "Secure Serverless Computing Using Dynamic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1802-08984/
-updated: 2026-11-30
+updated: 2026-12-01
 type: page
 lang: en
 ---
