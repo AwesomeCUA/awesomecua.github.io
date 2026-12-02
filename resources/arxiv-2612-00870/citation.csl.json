@@ -1,0 +1,64 @@
+{
+  "id": "arxiv:2612.00870",
+  "citation-key": "arxiv_2612_00870",
+  "type": "article",
+  "title": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+  "URL": "https://arxiv.org/abs/2612.00870v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.00870",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.00870",
+    "identifiers": {
+      "arxiv": "2612.00870"
+    },
+    "first_published_at": "2026-12-01",
+    "record_updated_at": "2026-12-01",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "7fdc783b309fdc6f3595d24a57487dfd8f80fda7bba0cf253e8bc5bc4de8ce8b",
+      "submitted_at": "2026-12-01T03:54:34Z",
+      "updated_at": "2026-12-01T03:54:34Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.00870v1"
+    }
+  },
+  "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T03:54:34Z.",
+  "author": [
+    {
+      "literal": "Le Zhou"
+    },
+    {
+      "literal": "Xichong Zhang"
+    },
+    {
+      "literal": "Zirui Tang"
+    },
+    {
+      "literal": "Linyun Liu"
+    },
+    {
+      "literal": "Zhiyu Li"
+    },
+    {
+      "literal": "Xuanhe Zhou"
+    },
+    {
+      "literal": "Fan Wu"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.00870",
+  "genre": "preprint",
+  "version": "1"
+}

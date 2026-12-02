@@ -1,0 +1,49 @@
+{
+  "id": "arxiv:2611.40425",
+  "citation-key": "arxiv_2611_40425",
+  "type": "article",
+  "title": "High-Fidelity $CZ$ gate via Measurement-Based Quantum Computation Using Spin-1 $XXZ$ Chains",
+  "URL": "https://arxiv.org/abs/2611.40425v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.40425",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.40425",
+    "identifiers": {
+      "arxiv": "2611.40425"
+    },
+    "first_published_at": "2026-11-30",
+    "record_updated_at": "2026-11-30",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "dfadcfe6b25cf86f4f053bbd1b32c33b33a16ac67a5c770acd461a6601bb9c77",
+      "submitted_at": "2026-11-30T04:39:43Z",
+      "updated_at": "2026-11-30T04:39:43Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.40425v1"
+    }
+  },
+  "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T04:39:43Z.",
+  "author": [
+    {
+      "literal": "Hiroki Ohta"
+    },
+    {
+      "literal": "Shunji Tsuchiya"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        30
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.40425",
+  "genre": "preprint",
+  "version": "1"
+}

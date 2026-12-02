@@ -1,7 +1,7 @@
 ---
 title: "Cost-Effective Realization of n-Bit Toffoli… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-13104/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

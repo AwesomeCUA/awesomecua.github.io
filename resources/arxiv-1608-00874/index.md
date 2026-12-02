@@ -1,7 +1,7 @@
 ---
 title: "Modelling and computation using NCoRM… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1608-00874/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Efficient ANN-SNN Conversion with Error… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-01968/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "HAICOSYSTEM: An Ecosystem for Sandboxing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2409-16427/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

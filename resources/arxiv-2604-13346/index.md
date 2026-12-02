@@ -1,7 +1,7 @@
 ---
 title: "AgentSPEX: An Agent SPecification and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-13346/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

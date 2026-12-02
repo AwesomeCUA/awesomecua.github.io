@@ -1,7 +1,7 @@
 ---
 title: "How to simulate a quantum computer using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-0805-0029/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

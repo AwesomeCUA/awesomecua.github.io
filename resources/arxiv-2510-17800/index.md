@@ -1,7 +1,7 @@
 ---
 title: "Glyph: Scaling Context Windows via… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-17800/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

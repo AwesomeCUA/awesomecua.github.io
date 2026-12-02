@@ -1,7 +1,7 @@
 ---
 title: "YORO -- Lightweight End to End Visual Grounding | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2211-07912/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

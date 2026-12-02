@@ -1,7 +1,7 @@
 ---
 title: "FDABench: A Benchmark for Data Agents on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-02473/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

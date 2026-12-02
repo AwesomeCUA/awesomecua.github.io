@@ -1,7 +1,7 @@
 ---
 title: "Video-MME-v2: Towards the Next Stage in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-05015/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Analog Computing Using Graphene-based Metalines | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1509-01226/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "An Empirical Study on Prompt Compression for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-00019/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Trial and Error: Exploration-Based Trajectory… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-02502/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

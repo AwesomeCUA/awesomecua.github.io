@@ -1,0 +1,166 @@
+{
+  "id": "arxiv:2611.41434",
+  "citation-key": "arxiv_2611_41434",
+  "type": "article",
+  "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+  "URL": "https://arxiv.org/abs/2611.41434v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.41434",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.41434",
+    "identifiers": {
+      "arxiv": "2611.41434"
+    },
+    "first_published_at": "2026-11-30",
+    "record_updated_at": "2026-11-30",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "5b4d543b0233acff664cd80dade8e2844a4dde983aab2b28872b3ad8fd498254",
+      "submitted_at": "2026-11-30T15:43:10Z",
+      "updated_at": "2026-11-30T15:43:10Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.41434v1"
+    }
+  },
+  "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T15:43:10Z.",
+  "author": [
+    {
+      "literal": "Dongrui Liu"
+    },
+    {
+      "literal": "Qingyu Liu"
+    },
+    {
+      "literal": "Tianyi Zhou"
+    },
+    {
+      "literal": "Donghang Duan"
+    },
+    {
+      "literal": "Yilian Shi"
+    },
+    {
+      "literal": "Qinghua Mao"
+    },
+    {
+      "literal": "Yu Li"
+    },
+    {
+      "literal": "Xinhao Li"
+    },
+    {
+      "literal": "Haoyu Wang"
+    },
+    {
+      "literal": "Dadi Guo"
+    },
+    {
+      "literal": "Zhonghao Yang"
+    },
+    {
+      "literal": "Jiachen Ma"
+    },
+    {
+      "literal": "Peng Huang"
+    },
+    {
+      "literal": "Xingbang He"
+    },
+    {
+      "literal": "Ruiyang Qin"
+    },
+    {
+      "literal": "Peng Wang"
+    },
+    {
+      "literal": "Leitao Yuan"
+    },
+    {
+      "literal": "Yuejin Xie"
+    },
+    {
+      "literal": "Jinchen He"
+    },
+    {
+      "literal": "Ning Wu"
+    },
+    {
+      "literal": "Junfeng Fang"
+    },
+    {
+      "literal": "Yueming Lyu"
+    },
+    {
+      "literal": "Wen Shen"
+    },
+    {
+      "literal": "Wenjie Wang"
+    },
+    {
+      "literal": "Le Yang"
+    },
+    {
+      "literal": "Qiaosheng Zhang"
+    },
+    {
+      "literal": "Xiang Wang"
+    },
+    {
+      "literal": "Bo Zhang"
+    },
+    {
+      "literal": "Mingjie Li"
+    },
+    {
+      "literal": "Yinpeng Dong"
+    },
+    {
+      "literal": "Zhuosheng Zhang"
+    },
+    {
+      "literal": "Zhongjie Ba"
+    },
+    {
+      "literal": "Shangding Gu"
+    },
+    {
+      "literal": "Jie Zhang"
+    },
+    {
+      "literal": "Na Zou"
+    },
+    {
+      "literal": "Tianhang Zheng"
+    },
+    {
+      "literal": "Quanshi Zhang"
+    },
+    {
+      "literal": "Xingjun Ma"
+    },
+    {
+      "literal": "Hui Xue"
+    },
+    {
+      "literal": "Xiangnan He"
+    },
+    {
+      "literal": "Xia Hu"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        30
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.41434",
+  "genre": "preprint",
+  "version": "1"
+}

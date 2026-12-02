@@ -1,7 +1,7 @@
 ---
 title: "PIPer: On-Device Environment Setup via Online… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-25455/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

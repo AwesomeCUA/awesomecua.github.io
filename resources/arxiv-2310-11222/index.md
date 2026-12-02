@@ -1,7 +1,7 @@
 ---
 title: "Fast Node Vector Distance Computations using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-11222/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

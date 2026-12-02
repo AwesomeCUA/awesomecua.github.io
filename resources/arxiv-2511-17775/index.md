@@ -1,7 +1,7 @@
 ---
 title: "Episodic Memory in Agentic Frameworks… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-17775/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "HINTBench: Horizon-agent Intrinsic Non-attack… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-13954/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

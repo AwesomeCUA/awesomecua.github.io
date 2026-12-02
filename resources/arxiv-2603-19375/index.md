@@ -1,7 +1,7 @@
 ---
 title: "Automated Membership Inference Attacks… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-19375/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

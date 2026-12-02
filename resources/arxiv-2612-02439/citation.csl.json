@@ -1,0 +1,52 @@
+{
+  "id": "arxiv:2612.02439",
+  "citation-key": "arxiv_2612_02439",
+  "type": "article",
+  "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+  "URL": "https://arxiv.org/abs/2612.02439v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.02439",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.02439",
+    "identifiers": {
+      "arxiv": "2612.02439"
+    },
+    "first_published_at": "2026-12-01",
+    "record_updated_at": "2026-12-01",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "b76c3e6436f009af383494f6ca5bb522de8980df6fb2233ea7ddf4740be42640",
+      "submitted_at": "2026-12-01T18:59:02Z",
+      "updated_at": "2026-12-01T18:59:02Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.02439v1"
+    }
+  },
+  "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T18:59:02Z.",
+  "author": [
+    {
+      "literal": "Guian Fang"
+    },
+    {
+      "literal": "Mengsha Liu"
+    },
+    {
+      "literal": "Mike Zheng Shou"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.02439",
+  "genre": "preprint",
+  "version": "1"
+}

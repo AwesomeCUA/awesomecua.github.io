@@ -1,7 +1,7 @@
 ---
 title: "Unsupervised Discovery of Long-Term… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-14945/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

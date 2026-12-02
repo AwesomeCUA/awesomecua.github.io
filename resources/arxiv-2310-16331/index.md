@@ -1,7 +1,7 @@
 ---
 title: "Brain-Inspired Reservoir Computing Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-16331/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

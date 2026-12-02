@@ -1,7 +1,7 @@
 ---
 title: "Agents-K1: Towards Agent-native Knowledge… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-13669/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

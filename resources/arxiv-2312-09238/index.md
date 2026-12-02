@@ -1,7 +1,7 @@
 ---
 title: "Auto MC-Reward: Automated Dense Reward Design… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2312-09238/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

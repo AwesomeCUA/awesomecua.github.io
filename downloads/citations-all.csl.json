@@ -214127,6 +214127,64 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2611.39550v1",
+    "archive": "arXiv",
+    "archive_location": "2611.39550",
+    "author": [
+      {
+        "literal": "Taiyi Wang"
+      },
+      {
+        "literal": "Sian Gooding"
+      },
+      {
+        "literal": "Florian Hartmann"
+      },
+      {
+        "literal": "Oriana Riva"
+      },
+      {
+        "literal": "Edward Grefenstette"
+      }
+    ],
+    "citation-key": "arxiv_2611_39550",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "b314082bb677e0c48be853002b522b3695878c8f98692fc51e65d01232ef6ec3",
+        "submitted_at": "2026-11-29T11:09:18Z",
+        "updated_at": "2026-11-29T11:09:18Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.39550v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.39550",
+      "catalog_id": "arxiv:2611.39550",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-29",
+      "identifiers": {
+        "arxiv": "2611.39550"
+      },
+      "record_updated_at": "2026-11-29"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.39550",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-29; Recorded arXiv version: v1; Recorded version updated: 2026-11-29T11:09:18Z.",
+    "title": "A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2611.39728v1",
     "archive": "arXiv",
     "archive_location": "2611.39728",
@@ -214169,6 +214227,55 @@
     },
     "note": "First published: 2026-11-29; Recorded arXiv version: v1; Recorded version updated: 2026-11-29T14:48:58Z.",
     "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.40425v1",
+    "archive": "arXiv",
+    "archive_location": "2611.40425",
+    "author": [
+      {
+        "literal": "Hiroki Ohta"
+      },
+      {
+        "literal": "Shunji Tsuchiya"
+      }
+    ],
+    "citation-key": "arxiv_2611_40425",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "dfadcfe6b25cf86f4f053bbd1b32c33b33a16ac67a5c770acd461a6601bb9c77",
+        "submitted_at": "2026-11-30T04:39:43Z",
+        "updated_at": "2026-11-30T04:39:43Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.40425v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.40425",
+      "catalog_id": "arxiv:2611.40425",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2611.40425"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.40425",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T04:39:43Z.",
+    "title": "High-Fidelity $CZ$ gate via Measurement-Based Quantum Computation Using Spin-1 $XXZ$ Chains",
     "type": "article",
     "version": "1"
   },
@@ -214426,6 +214533,379 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2611.41383v1",
+    "archive": "arXiv",
+    "archive_location": "2611.41383",
+    "author": [
+      {
+        "literal": "Owais Aijaz"
+      },
+      {
+        "literal": "Nikhil Ranjan"
+      },
+      {
+        "literal": "Ahmer Tabassum"
+      },
+      {
+        "literal": "Amish Gupta"
+      },
+      {
+        "literal": "Abhyuday Prasad"
+      },
+      {
+        "literal": "Siddhant Kharbanda"
+      },
+      {
+        "literal": "Aryan Seth"
+      },
+      {
+        "literal": "Atmadeep Banerjee"
+      },
+      {
+        "literal": "Rahul Chhabra"
+      }
+    ],
+    "citation-key": "arxiv_2611_41383",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "2ae29cf7b555c65955d4f6921f2ccef6894d401ef6158c208150b19b2cf875fe",
+        "submitted_at": "2026-11-30T15:19:49Z",
+        "updated_at": "2026-11-30T15:19:49Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.41383v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.41383",
+      "catalog_id": "arxiv:2611.41383",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2611.41383"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.41383",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T15:19:49Z.",
+    "title": "PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.41393v1",
+    "archive": "arXiv",
+    "archive_location": "2611.41393",
+    "author": [
+      {
+        "literal": "Mengzhuo Chen"
+      },
+      {
+        "literal": "Zhe Liu"
+      },
+      {
+        "literal": "Chunyang Chen"
+      },
+      {
+        "literal": "Junjie Wang"
+      },
+      {
+        "literal": "Yuekai Huang"
+      },
+      {
+        "literal": "Boyu Wu"
+      },
+      {
+        "literal": "Jun Hu"
+      },
+      {
+        "literal": "Qing Wang"
+      }
+    ],
+    "citation-key": "arxiv_2611_41393",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "5c9b0087c93a5301fbea524a0a6f64922c82b334007ec502a7a1f843e0f5eb4d",
+        "submitted_at": "2026-11-30T15:22:49Z",
+        "updated_at": "2026-11-30T15:22:49Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.41393v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.41393",
+      "catalog_id": "arxiv:2611.41393",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2611.41393"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.41393",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T15:22:49Z.",
+    "title": "From Suspicious Signals to Crashes: Guiding Bug-Driven GUI Testing via Code-Inspired Tracing",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.41434v1",
+    "archive": "arXiv",
+    "archive_location": "2611.41434",
+    "author": [
+      {
+        "literal": "Dongrui Liu"
+      },
+      {
+        "literal": "Qingyu Liu"
+      },
+      {
+        "literal": "Tianyi Zhou"
+      },
+      {
+        "literal": "Donghang Duan"
+      },
+      {
+        "literal": "Yilian Shi"
+      },
+      {
+        "literal": "Qinghua Mao"
+      },
+      {
+        "literal": "Yu Li"
+      },
+      {
+        "literal": "Xinhao Li"
+      },
+      {
+        "literal": "Haoyu Wang"
+      },
+      {
+        "literal": "Dadi Guo"
+      },
+      {
+        "literal": "Zhonghao Yang"
+      },
+      {
+        "literal": "Jiachen Ma"
+      },
+      {
+        "literal": "Peng Huang"
+      },
+      {
+        "literal": "Xingbang He"
+      },
+      {
+        "literal": "Ruiyang Qin"
+      },
+      {
+        "literal": "Peng Wang"
+      },
+      {
+        "literal": "Leitao Yuan"
+      },
+      {
+        "literal": "Yuejin Xie"
+      },
+      {
+        "literal": "Jinchen He"
+      },
+      {
+        "literal": "Ning Wu"
+      },
+      {
+        "literal": "Junfeng Fang"
+      },
+      {
+        "literal": "Yueming Lyu"
+      },
+      {
+        "literal": "Wen Shen"
+      },
+      {
+        "literal": "Wenjie Wang"
+      },
+      {
+        "literal": "Le Yang"
+      },
+      {
+        "literal": "Qiaosheng Zhang"
+      },
+      {
+        "literal": "Xiang Wang"
+      },
+      {
+        "literal": "Bo Zhang"
+      },
+      {
+        "literal": "Mingjie Li"
+      },
+      {
+        "literal": "Yinpeng Dong"
+      },
+      {
+        "literal": "Zhuosheng Zhang"
+      },
+      {
+        "literal": "Zhongjie Ba"
+      },
+      {
+        "literal": "Shangding Gu"
+      },
+      {
+        "literal": "Jie Zhang"
+      },
+      {
+        "literal": "Na Zou"
+      },
+      {
+        "literal": "Tianhang Zheng"
+      },
+      {
+        "literal": "Quanshi Zhang"
+      },
+      {
+        "literal": "Xingjun Ma"
+      },
+      {
+        "literal": "Hui Xue"
+      },
+      {
+        "literal": "Xiangnan He"
+      },
+      {
+        "literal": "Xia Hu"
+      }
+    ],
+    "citation-key": "arxiv_2611_41434",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "5b4d543b0233acff664cd80dade8e2844a4dde983aab2b28872b3ad8fd498254",
+        "submitted_at": "2026-11-30T15:43:10Z",
+        "updated_at": "2026-11-30T15:43:10Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.41434v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.41434",
+      "catalog_id": "arxiv:2611.41434",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2611.41434"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.41434",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T15:43:10Z.",
+    "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.41444v1",
+    "archive": "arXiv",
+    "archive_location": "2611.41444",
+    "author": [
+      {
+        "literal": "Mengzhuo Chen"
+      },
+      {
+        "literal": "Zhe Liu"
+      },
+      {
+        "literal": "Chunyang Chen"
+      },
+      {
+        "literal": "Junjie Wang"
+      },
+      {
+        "literal": "Yangguang Xue"
+      },
+      {
+        "literal": "Boyu Wu"
+      },
+      {
+        "literal": "Yuekai Huang"
+      },
+      {
+        "literal": "Libin Wu"
+      },
+      {
+        "literal": "Qing Wang"
+      }
+    ],
+    "citation-key": "arxiv_2611_41444",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "3c88f40f15b239866f63434359fdfdab7407d80d4ff993268db602c7a2afb52b",
+        "submitted_at": "2026-11-30T15:46:05Z",
+        "updated_at": "2026-11-30T15:46:05Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.41444v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.41444",
+      "catalog_id": "arxiv:2611.41444",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2611.41444"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.41444",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T15:46:05Z.",
+    "title": "Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2611.41659v1",
     "archive": "arXiv",
     "archive_location": "2611.41659",
@@ -214498,6 +214978,509 @@
     },
     "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T17:14:17Z.",
     "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.00491v1",
+    "archive": "arXiv",
+    "archive_location": "2612.00491",
+    "author": [
+      {
+        "literal": "Farhad Nouri"
+      },
+      {
+        "literal": "Niloufar Alipour Talemi"
+      },
+      {
+        "literal": "Fatemeh Afghah"
+      },
+      {
+        "literal": "Joseph Camp"
+      },
+      {
+        "literal": "Hossein Kashiani"
+      }
+    ],
+    "citation-key": "arxiv_2612_00491",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "05cd46dcf82dd6280f87c3e6ce7cf1b5847a766462aa83e793e7114a05fcc19d",
+        "submitted_at": "2026-11-30T22:49:51Z",
+        "updated_at": "2026-11-30T22:49:51Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.00491v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.00491",
+      "catalog_id": "arxiv:2612.00491",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2612.00491"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.00491",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T22:49:51Z.",
+    "title": "ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.00870v1",
+    "archive": "arXiv",
+    "archive_location": "2612.00870",
+    "author": [
+      {
+        "literal": "Le Zhou"
+      },
+      {
+        "literal": "Xichong Zhang"
+      },
+      {
+        "literal": "Zirui Tang"
+      },
+      {
+        "literal": "Linyun Liu"
+      },
+      {
+        "literal": "Zhiyu Li"
+      },
+      {
+        "literal": "Xuanhe Zhou"
+      },
+      {
+        "literal": "Fan Wu"
+      }
+    ],
+    "citation-key": "arxiv_2612_00870",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "7fdc783b309fdc6f3595d24a57487dfd8f80fda7bba0cf253e8bc5bc4de8ce8b",
+        "submitted_at": "2026-12-01T03:54:34Z",
+        "updated_at": "2026-12-01T03:54:34Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.00870v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.00870",
+      "catalog_id": "arxiv:2612.00870",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-01",
+      "identifiers": {
+        "arxiv": "2612.00870"
+      },
+      "record_updated_at": "2026-12-01"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.00870",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T03:54:34Z.",
+    "title": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.00985v1",
+    "archive": "arXiv",
+    "archive_location": "2612.00985",
+    "author": [
+      {
+        "literal": "Henry Yuan"
+      }
+    ],
+    "citation-key": "arxiv_2612_00985",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "c92a4106e928b5d1dc5050fd5078cabd6fb825a67c7028ef7105eb03340d9398",
+        "submitted_at": "2026-12-01T05:10:05Z",
+        "updated_at": "2026-12-01T05:10:05Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.00985v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.00985",
+      "catalog_id": "arxiv:2612.00985",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-01",
+      "identifiers": {
+        "arxiv": "2612.00985"
+      },
+      "record_updated_at": "2026-12-01"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.00985",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T05:10:05Z.",
+    "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.01122v1",
+    "archive": "arXiv",
+    "archive_location": "2612.01122",
+    "author": [
+      {
+        "literal": "Yuxin Chen"
+      },
+      {
+        "literal": "Zhengzhou Cai"
+      },
+      {
+        "literal": "Yi Zhang"
+      },
+      {
+        "literal": "Ziang Ye"
+      },
+      {
+        "literal": "Yaorui Shi"
+      },
+      {
+        "literal": "Mayongyi Jin"
+      },
+      {
+        "literal": "Yaqi Huo"
+      },
+      {
+        "literal": "Fan Wu"
+      },
+      {
+        "literal": "An Wang"
+      },
+      {
+        "literal": "Hansi Yang"
+      },
+      {
+        "literal": "Xi Su"
+      },
+      {
+        "literal": "Yueqing Sun"
+      },
+      {
+        "literal": "Xierui Song"
+      },
+      {
+        "literal": "Xiang Wang"
+      },
+      {
+        "literal": "An Zhang"
+      },
+      {
+        "literal": "Tat-Seng Chua"
+      }
+    ],
+    "citation-key": "arxiv_2612_01122",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "ce4f2b3840c86b82107486f5db36eb44a2b8db8f06ba053e917209623406266b",
+        "submitted_at": "2026-12-01T06:53:42Z",
+        "updated_at": "2026-12-01T06:53:42Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.01122v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.01122",
+      "catalog_id": "arxiv:2612.01122",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-01",
+      "identifiers": {
+        "arxiv": "2612.01122"
+      },
+      "record_updated_at": "2026-12-01"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.01122",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T06:53:42Z.",
+    "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.01720v1",
+    "archive": "arXiv",
+    "archive_location": "2612.01720",
+    "author": [
+      {
+        "literal": "Avshalom Manevich"
+      },
+      {
+        "literal": "Emrick Sinitambirivoutin"
+      }
+    ],
+    "citation-key": "arxiv_2612_01720",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "ba23993def2c8212f708ad09021c148b02e139f3c3e3527a7bbc29cc7e072a21",
+        "submitted_at": "2026-12-01T12:56:41Z",
+        "updated_at": "2026-12-01T12:56:41Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.01720v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.01720",
+      "catalog_id": "arxiv:2612.01720",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-01",
+      "identifiers": {
+        "arxiv": "2612.01720"
+      },
+      "record_updated_at": "2026-12-01"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.01720",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T12:56:41Z.",
+    "title": "PéPITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.02298v1",
+    "archive": "arXiv",
+    "archive_location": "2612.02298",
+    "author": [
+      {
+        "literal": "Chenting Xu"
+      },
+      {
+        "literal": "Chuang Peng"
+      },
+      {
+        "literal": "Zilin Guo"
+      },
+      {
+        "literal": "Qiang Lin"
+      },
+      {
+        "literal": "Yichen Liu"
+      },
+      {
+        "literal": "Tiankuo Yao"
+      },
+      {
+        "literal": "Mingqian Li"
+      },
+      {
+        "literal": "Zheng Ma"
+      },
+      {
+        "literal": "Zehuan Wu"
+      },
+      {
+        "literal": "Lewei Lu"
+      },
+      {
+        "literal": "Dan Xu"
+      }
+    ],
+    "citation-key": "arxiv_2612_02298",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "751dd640fed19156be11fe672adf233704dedc6bf905b2c9f286fccd4496893a",
+        "submitted_at": "2026-12-01T17:43:32Z",
+        "updated_at": "2026-12-01T17:43:32Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.02298v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.02298",
+      "catalog_id": "arxiv:2612.02298",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-01",
+      "identifiers": {
+        "arxiv": "2612.02298"
+      },
+      "record_updated_at": "2026-12-01"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.02298",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T17:43:32Z.",
+    "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.02439v1",
+    "archive": "arXiv",
+    "archive_location": "2612.02439",
+    "author": [
+      {
+        "literal": "Guian Fang"
+      },
+      {
+        "literal": "Mengsha Liu"
+      },
+      {
+        "literal": "Mike Zheng Shou"
+      }
+    ],
+    "citation-key": "arxiv_2612_02439",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "b76c3e6436f009af383494f6ca5bb522de8980df6fb2233ea7ddf4740be42640",
+        "submitted_at": "2026-12-01T18:59:02Z",
+        "updated_at": "2026-12-01T18:59:02Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.02439v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.02439",
+      "catalog_id": "arxiv:2612.02439",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-01",
+      "identifiers": {
+        "arxiv": "2612.02439"
+      },
+      "record_updated_at": "2026-12-01"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.02439",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T18:59:02Z.",
+    "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.02456v1",
+    "archive": "arXiv",
+    "archive_location": "2612.02456",
+    "author": [
+      {
+        "literal": "John Lau"
+      },
+      {
+        "literal": "Ziheng Tan"
+      },
+      {
+        "literal": "Chenyu Lu"
+      },
+      {
+        "literal": "Sing Wing Shu"
+      },
+      {
+        "literal": "Ben Fei"
+      },
+      {
+        "literal": "Qiushi Sun"
+      },
+      {
+        "literal": "Hao Zhu"
+      },
+      {
+        "literal": "Qifeng Chen"
+      }
+    ],
+    "citation-key": "arxiv_2612_02456",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "0fc109227abfa8a0177bc681c5682f58944227a27769d140d5cda43016f9d51d",
+        "submitted_at": "2026-12-01T18:59:57Z",
+        "updated_at": "2026-12-01T18:59:57Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.02456v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.02456",
+      "catalog_id": "arxiv:2612.02456",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-01",
+      "identifiers": {
+        "arxiv": "2612.02456"
+      },
+      "record_updated_at": "2026-12-01"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.02456",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T18:59:57Z.",
+    "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
     "type": "article",
     "version": "1"
   },

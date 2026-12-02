@@ -1,7 +1,7 @@
 ---
 title: "ThunderAgent: A Simple, Fast and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2602-13692/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---

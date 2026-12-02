@@ -1,7 +1,7 @@
 ---
 title: "See2Think: Do Multimodal Models Really Use… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-26769/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---
