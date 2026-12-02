@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-12-01
+updated: 2026-12-02
 type: page
 lang: en
 ---
@@ -27,28 +27,22 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-01T16:22:07Z
-- **Finished**: 2026-12-01T16:27:54Z
-- **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 4
-- **New candidate identifiers**: 4
+- **Started**: 2026-12-02T00:43:39Z
+- **Finished**: 2026-12-02T00:47:48Z
+- **Discovery documents fetched**: 101 / 103
+- **New paper metadata**: 0
+- **New candidate identifiers**: 0
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 18
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46690196668)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46781283699)
 
 ### Recorded gaps
 
-- github_candidates: Stage exceeded 220 seconds; last verified records retained.
-
-## New to the bibliography
-
-These are newly discovered bibliographic records. Relevance and findings still require editorial review.
-
-- [SWE-MILE: Asynchronous Potential-Induced Milestone Credit Assignment for Long-Horizon Software Engineering Agents](https://awesomecua.com/resources/arxiv-2609-32631/) · metadata verified
-- [Beyond Task Success: A Tool-Use Agent Efficiency Benchmark](https://awesomecua.com/resources/arxiv-2611-38972/) · metadata verified
-- [AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly](https://awesomecua.com/resources/arxiv-2611-40798/) · metadata verified
-- [Adversarial Procedural Modeling: Learning Programs for Building Interiors](https://awesomecua.com/resources/arxiv-2611-40922/) · metadata verified
+- recent_arxiv: failed
+- HTTP Error 403: Forbidden
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- Discovery sources failed: arxiv-abstract-phrases, survey-bibliography-backfill
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -62,7 +56,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-01T16:23:22Z · 32 / 32 query windows succeeded · 1,517 distinct identifiers · 4 new candidates.
+2026-12-02T00:44:32Z · 32 / 32 query windows succeeded · 1,517 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -82,13 +76,13 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Visual grounding<br>screenshot visual grounding click localization agent | 80 | 0 | 80 | success |
 | Browser interaction<br>visual web navigation browser agent | 80 | 0 | 80 | success |
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | success |
-| Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 1 | 80 | success |
+| Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | success |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | success |
 | Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | success |
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
-| Task verification<br>computer use benchmark task evaluation state verification | 80 | 1 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 2 | 80 | success |
+| Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |

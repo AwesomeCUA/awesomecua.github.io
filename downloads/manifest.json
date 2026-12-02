@@ -400,8 +400,8 @@
         "unit": "reports"
       },
       "scope": "provenance",
-      "bytes": 502871,
-      "sha256": "702838d5cc39b2cf1c86c83a467e0d9fdabe4215e1105f8297b1f86a1d042e30"
+      "bytes": 502612,
+      "sha256": "96179d41ff8f82d83ccb4a7210a1c070ef8af7fd01de3b9a730f50d42ddff324"
     },
     {
       "id": "sources",
