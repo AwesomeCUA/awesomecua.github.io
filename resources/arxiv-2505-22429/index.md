@@ -1,7 +1,7 @@
 ---
 title: "Zero-Shot 3D Visual Grounding from… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-22429/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Nova3D: Code-Native Generation of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-22738/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

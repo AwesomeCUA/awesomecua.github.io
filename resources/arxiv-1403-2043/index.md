@@ -1,7 +1,7 @@
 ---
 title: "Implementation of an efficient RBAC in Cloud… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1403-2043/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

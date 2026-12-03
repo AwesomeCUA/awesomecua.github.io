@@ -1,7 +1,7 @@
 ---
 title: "Salamandra Technical Report | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-08489/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

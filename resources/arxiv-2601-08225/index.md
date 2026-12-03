@@ -1,7 +1,7 @@
 ---
 title: "User-Oriented Multi-Turn Dialogue Generation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-08225/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

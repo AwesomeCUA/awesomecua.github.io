@@ -1,7 +1,7 @@
 ---
 title: "Speaking the Language of Teamwork: LLM-Guided… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-03723/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "A-MEM: Agentic Memory for LLM Agents | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-12110/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "SCX Router: Streaming Zero-Shot Model… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-02292/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

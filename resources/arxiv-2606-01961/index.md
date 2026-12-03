@@ -1,7 +1,7 @@
 ---
 title: "AutoMedBench: Towards Medical AutoResearch… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-01961/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

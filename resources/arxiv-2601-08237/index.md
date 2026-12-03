@@ -1,7 +1,7 @@
 ---
 title: "The End of Reward Engineering: How LLMs Are… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-08237/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

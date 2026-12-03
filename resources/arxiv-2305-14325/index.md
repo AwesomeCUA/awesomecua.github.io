@@ -1,7 +1,7 @@
 ---
 title: "Improving Factuality and Reasoning in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-14325/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

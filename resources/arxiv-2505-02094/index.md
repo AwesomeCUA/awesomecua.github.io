@@ -1,7 +1,7 @@
 ---
 title: "SkillMimic-V2: Learning Robust and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-02094/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

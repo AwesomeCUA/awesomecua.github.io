@@ -1,7 +1,7 @@
 ---
 title: "NetArena: Dynamic Benchmarks for AI Agents in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-03231/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

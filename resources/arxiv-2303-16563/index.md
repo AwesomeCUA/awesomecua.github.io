@@ -1,7 +1,7 @@
 ---
 title: "Skill Reinforcement Learning and Planning for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2303-16563/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

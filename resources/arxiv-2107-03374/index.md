@@ -1,7 +1,7 @@
 ---
 title: "Evaluating Large Language Models Trained on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2107-03374/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

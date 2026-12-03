@@ -1,7 +1,7 @@
 ---
 title: "Choosing How to Remember: Adaptive Memory… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2602-14038/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

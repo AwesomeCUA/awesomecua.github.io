@@ -1,7 +1,7 @@
 ---
 title: "The Collaboration Gap: Exploration and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-02687/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Topological Quantum Computing Using Nanowire… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1910-11075/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

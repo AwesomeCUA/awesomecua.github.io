@@ -1,7 +1,7 @@
 ---
 title: "Motion Tracks: A Unified Representation for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2501-06994/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Can GPT-O1 Kill All Bugs? An Evaluation of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2409-10033/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

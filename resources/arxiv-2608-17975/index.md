@@ -1,7 +1,7 @@
 ---
 title: "aDSL: Agentic 3D Creation via Joint… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-17975/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

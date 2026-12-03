@@ -1,7 +1,7 @@
 ---
 title: "PlotEdit: Natural Language-Driven Accessible… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2501-11233/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

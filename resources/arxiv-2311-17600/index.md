@@ -1,7 +1,7 @@
 ---
 title: "MM-SafetyBench: A Benchmark for Safety… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-17600/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

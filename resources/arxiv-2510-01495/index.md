@@ -1,7 +1,7 @@
 ---
 title: "Improving Runtime Performance of Tensor… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-01495/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

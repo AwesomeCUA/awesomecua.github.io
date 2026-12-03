@@ -1,7 +1,7 @@
 ---
 title: "PhyAgentOS: A Self-Evolving Operating System… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-16636/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "High photon-loss threshold quantum computing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2308-04192/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

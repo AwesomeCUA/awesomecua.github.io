@@ -1,7 +1,7 @@
 ---
 title: "D&A: Resource Optimisation in Personalised… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-00068/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

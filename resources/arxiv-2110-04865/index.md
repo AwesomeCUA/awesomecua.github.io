@@ -1,7 +1,7 @@
 ---
 title: "Parallel Minimum Spanning Forest Computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2110-04865/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

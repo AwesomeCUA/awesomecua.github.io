@@ -1,7 +1,7 @@
 ---
 title: "Guardrails as Infrastructure: Policy-First… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-18059/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

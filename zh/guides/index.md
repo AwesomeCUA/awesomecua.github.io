@@ -1,7 +1,7 @@
 ---
 title: "计算机使用智能体指南 | AwesomeCUA"
 url: https://awesomecua.com/zh/guides/
-updated: 2026-12-02
+updated: 2026-12-03
 type: guide
 lang: zh-CN
 ---

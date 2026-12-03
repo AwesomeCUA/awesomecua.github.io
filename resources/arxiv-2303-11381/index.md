@@ -1,7 +1,7 @@
 ---
 title: "MM-REACT: Prompting ChatGPT for Multimodal… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2303-11381/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

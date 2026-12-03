@@ -1,7 +1,7 @@
 ---
 title: "Highly photon loss tolerant quantum computing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2011-04209/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

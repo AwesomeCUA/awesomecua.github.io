@@ -1,7 +1,7 @@
 ---
 title: "Human2Robot: Learning Robot Actions from… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-16587/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

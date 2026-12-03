@@ -1,7 +1,7 @@
 ---
 title: "Toolformer: Language Models Can Teach… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2302-04761/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

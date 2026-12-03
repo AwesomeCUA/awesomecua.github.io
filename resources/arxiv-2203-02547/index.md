@@ -1,7 +1,7 @@
 ---
 title: "Homomorphically Encrypted Computation using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2203-02547/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

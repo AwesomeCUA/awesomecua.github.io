@@ -1,7 +1,7 @@
 ---
 title: "AgentOhana: Design Unified Data and Training… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-15506/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

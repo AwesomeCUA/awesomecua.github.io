@@ -1,7 +1,7 @@
 ---
 title: "Reservoir Computing using High Order… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2004-04114/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

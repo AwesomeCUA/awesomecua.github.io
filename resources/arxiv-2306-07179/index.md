@@ -1,7 +1,7 @@
 ---
 title: "Benchmarking Neural Network Training Algorithms | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2306-07179/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

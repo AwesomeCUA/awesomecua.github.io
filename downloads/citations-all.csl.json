@@ -214231,6 +214231,73 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2611.40408v1",
+    "archive": "arXiv",
+    "archive_location": "2611.40408",
+    "author": [
+      {
+        "literal": "Yuyang Hu"
+      },
+      {
+        "literal": "Yashu Liu"
+      },
+      {
+        "literal": "Tong Zhao"
+      },
+      {
+        "literal": "Xuanyu Zhou"
+      },
+      {
+        "literal": "Hongjin Qian"
+      },
+      {
+        "literal": "Jiajie Jin"
+      },
+      {
+        "literal": "Ling Huang"
+      },
+      {
+        "literal": "Zhicheng Dou"
+      }
+    ],
+    "citation-key": "arxiv_2611_40408",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "6646e4a4000ef468da4f255730cccfac07e84adb43b7f6b581f4ab5eff0b08ea",
+        "submitted_at": "2026-11-30T04:23:32Z",
+        "updated_at": "2026-11-30T04:23:32Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.40408v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.40408",
+      "catalog_id": "arxiv:2611.40408",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2611.40408"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.40408",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T04:23:32Z.",
+    "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2611.40425v1",
     "archive": "arXiv",
     "archive_location": "2611.40425",
@@ -214978,6 +215045,79 @@
     },
     "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T17:14:17Z.",
     "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.41879v1",
+    "archive": "arXiv",
+    "archive_location": "2611.41879",
+    "author": [
+      {
+        "literal": "Dong Chen"
+      },
+      {
+        "literal": "Shuai Ge"
+      },
+      {
+        "literal": "Yu Fu"
+      },
+      {
+        "literal": "Xiangyu Ren"
+      },
+      {
+        "literal": "Zhihao Zhang"
+      },
+      {
+        "literal": "Hao Wang"
+      },
+      {
+        "literal": "Changshuo Wang"
+      },
+      {
+        "literal": "Jiayi Ji"
+      },
+      {
+        "literal": "Henghui Ding"
+      },
+      {
+        "literal": "Shuting He"
+      }
+    ],
+    "citation-key": "arxiv_2611_41879",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "cb476ab332b947706c1f03a2514377e3ba080c67fd8497bf9212f2d4254e7410",
+        "submitted_at": "2026-11-30T18:51:01Z",
+        "updated_at": "2026-11-30T18:51:01Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.41879v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.41879",
+      "catalog_id": "arxiv:2611.41879",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-30",
+      "identifiers": {
+        "arxiv": "2611.41879"
+      },
+      "record_updated_at": "2026-11-30"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.41879",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-30; Recorded arXiv version: v1; Recorded version updated: 2026-11-30T18:51:01Z.",
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
     "type": "article",
     "version": "1"
   },

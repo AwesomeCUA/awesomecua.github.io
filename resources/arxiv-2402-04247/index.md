@@ -1,7 +1,7 @@
 ---
 title: "Risks of AI Scientists: Prioritizing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-04247/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

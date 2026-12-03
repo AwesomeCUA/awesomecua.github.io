@@ -1,7 +1,7 @@
 ---
 title: "A generic new platform for topological… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-0907-2239/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

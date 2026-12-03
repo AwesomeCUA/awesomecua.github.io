@@ -1,7 +1,7 @@
 ---
 title: "Instructions as Backdoors: Backdoor… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-14710/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

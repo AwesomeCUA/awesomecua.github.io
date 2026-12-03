@@ -1,7 +1,7 @@
 ---
 title: "Rethinking Visual Token Compression for Video… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-35394/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

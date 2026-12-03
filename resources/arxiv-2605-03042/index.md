@@ -1,7 +1,7 @@
 ---
 title: "ARIS: Autonomous Research via Adversarial… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-03042/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

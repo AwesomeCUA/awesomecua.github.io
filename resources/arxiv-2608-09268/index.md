@@ -1,7 +1,7 @@
 ---
 title: "Can Coding Agents Solve Repository-Level… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-09268/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

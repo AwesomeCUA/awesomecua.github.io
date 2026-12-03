@@ -1,7 +1,7 @@
 ---
 title: "Molmo2: Open Weights and Data for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-10611/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

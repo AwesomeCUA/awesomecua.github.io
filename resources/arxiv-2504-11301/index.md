@@ -1,7 +1,7 @@
 ---
 title: "Learning to Be A Doctor: Searching for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2504-11301/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

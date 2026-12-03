@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---
@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,314
+- **Records awaiting review**: 1,316
 - **Discovered candidates**: 200
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,38 +27,26 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-02T16:21:01Z
-- **Finished**: 2026-12-02T16:26:38Z
+- **Started**: 2026-12-03T00:45:24Z
+- **Finished**: 2026-12-03T00:50:45Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 14
-- **New candidate identifiers**: 8
+- **New paper metadata**: 2
+- **New candidate identifiers**: 2
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 21
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/46924675027)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47005830351)
 
 ### Recorded gaps
 
-- github_candidates: Stage exceeded 220 seconds; last verified records retained.
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
 
 ## New to the bibliography
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents](https://awesomecua.com/resources/arxiv-2611-39550/) · metadata verified
-- [High-Fidelity $CZ$ gate via Measurement-Based Quantum Computation Using Spin-1 $XXZ$ Chains](https://awesomecua.com/resources/arxiv-2611-40425/) · metadata verified
-- [PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks](https://awesomecua.com/resources/arxiv-2611-41383/) · metadata verified
-- [From Suspicious Signals to Crashes: Guiding Bug-Driven GUI Testing via Code-Inspired Tracing](https://awesomecua.com/resources/arxiv-2611-41393/) · metadata verified
-- [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://awesomecua.com/resources/arxiv-2611-41434/) · metadata verified
-- [Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory](https://awesomecua.com/resources/arxiv-2611-41444/) · metadata verified
-- [ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift](https://awesomecua.com/resources/arxiv-2612-00491/) · metadata verified
-- [HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation](https://awesomecua.com/resources/arxiv-2612-00870/) · metadata verified
-- [Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://awesomecua.com/resources/arxiv-2612-00985/) · metadata verified
-- [HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?](https://awesomecua.com/resources/arxiv-2612-01122/) · metadata verified
-- [PéPITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding](https://awesomecua.com/resources/arxiv-2612-01720/) · metadata verified
-- [WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents](https://awesomecua.com/resources/arxiv-2612-02298/) · metadata verified
-- [Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors](https://awesomecua.com/resources/arxiv-2612-02439/) · metadata verified
-- [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](https://awesomecua.com/resources/arxiv-2612-02456/) · metadata verified
+- [Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](https://awesomecua.com/resources/arxiv-2611-40408/) · metadata verified
+- [Vision in the Era of Agents: Toward Recursive Self-Improvement](https://awesomecua.com/resources/arxiv-2611-41879/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -72,7 +60,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-02T16:22:10Z · 32 / 32 query windows succeeded · 1,518 distinct identifiers · 2 new candidates.
+2026-12-03T00:46:32Z · 32 / 32 query windows succeeded · 1,519 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -86,13 +74,13 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Memory and planning<br>GUI agent memory planning | 80 | 0 | 80 | success |
 | Desktop platforms<br>desktop computer use agent Windows macOS Linux | 80 | 0 | 80 | success |
 | Android<br>Android smartphone GUI agent automation | 80 | 0 | 80 | success |
-| iOS<br>iOS iPhone GUI agent benchmark | 80 | 1 | 80 | success |
+| iOS<br>iOS iPhone GUI agent benchmark | 80 | 0 | 80 | success |
 | HarmonyOS<br>HarmonyOS mobile GUI agent | 80 | 0 | 80 | success |
 | Screen understanding<br>GUI screen understanding interface element detection | 80 | 0 | 80 | success |
 | Visual grounding<br>screenshot visual grounding click localization agent | 80 | 0 | 80 | success |
 | Browser interaction<br>visual web navigation browser agent | 80 | 0 | 80 | success |
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | success |
-| Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 1 | 80 | success |
+| Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | success |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | success |
 | Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | success |
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |

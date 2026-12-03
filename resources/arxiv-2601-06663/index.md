@@ -1,7 +1,7 @@
 ---
 title: "SafePro: Evaluating the Safety of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-06663/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

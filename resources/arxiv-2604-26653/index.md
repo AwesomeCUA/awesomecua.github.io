@@ -1,7 +1,7 @@
 ---
 title: "AgentSim: A Platform for Verifiable… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-26653/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

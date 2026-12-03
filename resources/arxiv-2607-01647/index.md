@@ -1,7 +1,7 @@
 ---
 title: "AgenticDataBench: A Comprehensive Benchmark… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-01647/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

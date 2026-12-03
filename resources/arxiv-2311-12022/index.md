@@ -1,7 +1,7 @@
 ---
 title: "GPQA: A Graduate-Level Google-Proof Q&A… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-12022/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

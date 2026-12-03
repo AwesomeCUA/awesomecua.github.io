@@ -1,7 +1,7 @@
 ---
 title: "A quantum algorithm for solving open system… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2210-12138/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Proceedings 36th International Conference on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2009-09158/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

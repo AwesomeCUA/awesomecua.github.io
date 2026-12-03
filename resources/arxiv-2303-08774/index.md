@@ -1,7 +1,7 @@
 ---
 title: "GPT-4 Technical Report | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2303-08774/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

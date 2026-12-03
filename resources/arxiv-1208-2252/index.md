@@ -1,7 +1,7 @@
 ---
 title: "Towards All Optical, Universal Quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1208-2252/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

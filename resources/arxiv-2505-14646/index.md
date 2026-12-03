@@ -1,7 +1,7 @@
 ---
 title: "CAD-Coder: An Open-Source Vision-Language… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-14646/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

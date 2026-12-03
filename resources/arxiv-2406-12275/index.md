@@ -1,7 +1,7 @@
 ---
 title: "VoCo-LLaMA: Towards Vision Compression with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2406-12275/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

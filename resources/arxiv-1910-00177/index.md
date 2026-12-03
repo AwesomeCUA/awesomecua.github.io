@@ -1,7 +1,7 @@
 ---
 title: "Advantage-Weighted Regression: Simple and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1910-00177/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

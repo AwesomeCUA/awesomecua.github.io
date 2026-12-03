@@ -1,7 +1,7 @@
 ---
 title: "Time Division Multiplexing Ising Computer… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2202-10634/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

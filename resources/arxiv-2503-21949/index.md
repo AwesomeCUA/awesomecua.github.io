@@ -1,7 +1,7 @@
 ---
 title: "Reward Design for Reinforcement Learning Agents | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-21949/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

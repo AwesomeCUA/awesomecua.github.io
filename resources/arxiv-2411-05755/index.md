@@ -1,7 +1,7 @@
 ---
 title: "End-to-End Navigation with Vision Language… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2411-05755/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---

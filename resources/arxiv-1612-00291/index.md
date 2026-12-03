@@ -1,7 +1,7 @@
 ---
 title: "Aggressive Quadrotor Flight through Narrow… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1612-00291/
-updated: 2026-12-02
+updated: 2026-12-03
 type: page
 lang: en
 ---
