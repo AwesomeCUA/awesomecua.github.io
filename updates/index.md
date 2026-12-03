@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,320
+- **Records awaiting review**: 1,322
 - **Discovered candidates**: 200
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,28 +27,26 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-03T08:24:42Z
-- **Finished**: 2026-12-03T08:29:59Z
+- **Started**: 2026-12-03T16:21:31Z
+- **Finished**: 2026-12-03T16:27:35Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 4
-- **New candidate identifiers**: 4
+- **New paper metadata**: 2
+- **New candidate identifiers**: 2
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 21
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47066223293)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47149534361)
 
 ### Recorded gaps
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
 
 ## New to the bibliography
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [Separating Configuration from Adaptation: Verifiable Semantic-to-Executable Search for Financial Web Agents](https://awesomecua.com/resources/arxiv-2612-02480/) · metadata verified
-- [Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents](https://awesomecua.com/resources/arxiv-2612-02758/) · metadata verified
-- [SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention](https://awesomecua.com/resources/arxiv-2612-02762/) · metadata verified
-- [Grounded Policy Learning for Computer Use Agents](https://awesomecua.com/resources/arxiv-2612-04357/) · metadata verified
+- [Optimizing Agent Planning for Security and Autonomy](https://awesomecua.com/resources/arxiv-2602-11416/) · metadata verified
+- [ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments](https://awesomecua.com/resources/arxiv-2612-02599/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -62,7 +60,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-03T08:25:45Z · 32 / 32 query windows succeeded · 1,519 distinct identifiers · 0 new candidates.
+2026-12-03T16:23:11Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 2 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -88,11 +86,11 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 1 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
-| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
+| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 1 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
