@@ -45,7 +45,7 @@ Reviewed records: 5,347 · Catalog records awaiting review: 1,316 · Updated: 20
 
 ### Sources and review status: 8 files
 
-- [Coverage ledger](https://awesomecua.com/downloads/coverage.json) · JSON · 1 report · 491.1 KiB · SHA-256: 9fe7d229ba514ebc5033360de0a5df54074905d3bfda0879185b290bf91a6283
+- [Coverage ledger](https://awesomecua.com/downloads/coverage.json) · JSON · 1 report · 491.1 KiB · SHA-256: 31dbfb453818ae993c8d616ed6f60ab1898b990baebaac3cfe3413867a0a0fba
 - [Where the scans look](https://awesomecua.com/downloads/sources.json) · JSON · 104 discovery documents · 61.5 KiB · SHA-256: 9d35eecbcec89f6b35e956a78c7b72bd287c0ff9862a2882584c54b017762d94
 - [Scope decisions](https://awesomecua.com/downloads/exclusions.json) · JSON · 1,308 decisions · 1.8 MiB · SHA-256: d41bcb9cd09d8524c7d6279d3d4ccd39915ce9174cbffd33dfffb2086118dabd
 - [Raw arXiv harvest](https://awesomecua.com/downloads/arxiv-archive.jsonl) · JSONL · 4,289 arXiv records · 8.5 MiB · SHA-256: 929fea73a8f1ec2d455d25f226df30c3d12d49804abc1f2ecf41ddaae0881c03
