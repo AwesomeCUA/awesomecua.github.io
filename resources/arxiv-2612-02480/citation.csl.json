@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2612.02480",
+  "citation-key": "arxiv_2612_02480",
+  "type": "article",
+  "title": "Separating Configuration from Adaptation: Verifiable Semantic-to-Executable Search for Financial Web Agents",
+  "URL": "https://arxiv.org/abs/2612.02480v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.02480",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.02480",
+    "identifiers": {
+      "arxiv": "2612.02480"
+    },
+    "first_published_at": "2026-11-24",
+    "record_updated_at": "2026-11-24",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "a50088f63f1f885ea6b46aea152b59fe22090a433c378784a6e8f4fbe4f68d6f",
+      "submitted_at": "2026-11-24T02:38:35Z",
+      "updated_at": "2026-11-24T02:38:35Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.02480v1"
+    }
+  },
+  "note": "First published: 2026-11-24; Recorded arXiv version: v1; Recorded version updated: 2026-11-24T02:38:35Z.",
+  "author": [
+    {
+      "literal": "Chenxi Wang"
+    },
+    {
+      "literal": "Ye Tao"
+    },
+    {
+      "literal": "Juncheng Su"
+    },
+    {
+      "literal": "Guojun Xiong"
+    },
+    {
+      "literal": "Yan Liu"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        24
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.02480",
+  "genre": "preprint",
+  "version": "1"
+}

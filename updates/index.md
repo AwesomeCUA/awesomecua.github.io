@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,316
+- **Records awaiting review**: 1,320
 - **Discovered candidates**: 200
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,19 +27,28 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-03T00:57:02Z
-- **Finished**: 2026-12-03T01:02:08Z
+- **Started**: 2026-12-03T08:24:42Z
+- **Finished**: 2026-12-03T08:29:59Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 0
-- **New candidate identifiers**: 0
+- **New paper metadata**: 4
+- **New candidate identifiers**: 4
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 21
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47005935019)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47066223293)
 
 ### Recorded gaps
 
 - github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+
+## New to the bibliography
+
+These are newly discovered bibliographic records. Relevance and findings still require editorial review.
+
+- [Separating Configuration from Adaptation: Verifiable Semantic-to-Executable Search for Financial Web Agents](https://awesomecua.com/resources/arxiv-2612-02480/) · metadata verified
+- [Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents](https://awesomecua.com/resources/arxiv-2612-02758/) · metadata verified
+- [SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention](https://awesomecua.com/resources/arxiv-2612-02762/) · metadata verified
+- [Grounded Policy Learning for Computer Use Agents](https://awesomecua.com/resources/arxiv-2612-04357/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -53,7 +62,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-03T00:57:59Z · 32 / 32 query windows succeeded · 1,519 distinct identifiers · 0 new candidates.
+2026-12-03T08:25:45Z · 32 / 32 query windows succeeded · 1,519 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
