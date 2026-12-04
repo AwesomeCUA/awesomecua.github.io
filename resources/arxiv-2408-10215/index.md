@@ -1,7 +1,7 @@
 ---
 title: "Comprehensive Overview of Reward Engineering… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2408-10215/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

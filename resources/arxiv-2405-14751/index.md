@@ -1,7 +1,7 @@
 ---
 title: "AGILE: A Novel Reinforcement Learning… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2405-14751/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

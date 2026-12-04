@@ -1,7 +1,7 @@
 ---
 title: "Malware Detection on General-Purpose… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1705-01977/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

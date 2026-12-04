@@ -1,7 +1,7 @@
 ---
 title: "Mastering Atari, Go, Chess and Shogi by… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1911-08265/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

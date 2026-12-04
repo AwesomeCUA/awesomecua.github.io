@@ -1,7 +1,7 @@
 ---
 title: "From Words to Structured Visuals: A Benchmark… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2411-11916/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

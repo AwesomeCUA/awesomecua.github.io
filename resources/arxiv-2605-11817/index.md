@@ -1,7 +1,7 @@
 ---
 title: "See What Matters: Differentiable Grid Sample… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-11817/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

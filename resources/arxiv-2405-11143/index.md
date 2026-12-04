@@ -1,7 +1,7 @@
 ---
 title: "OpenRLHF: An Easy-to-use, Scalable and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2405-11143/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

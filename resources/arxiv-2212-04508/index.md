@@ -1,7 +1,7 @@
 ---
 title: "Compiler Optimization for Quantum Computing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2212-04508/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

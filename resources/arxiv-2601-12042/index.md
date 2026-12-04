@@ -1,7 +1,7 @@
 ---
 title: "Less Is More -- Until It Breaks: Security… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-12042/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

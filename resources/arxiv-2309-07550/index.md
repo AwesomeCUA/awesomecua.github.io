@@ -1,7 +1,7 @@
 ---
 title: "Naturalistic Robot Arm Trajectory Generation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2309-07550/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

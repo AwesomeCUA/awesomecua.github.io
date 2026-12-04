@@ -1,7 +1,7 @@
 ---
 title: "A Simple and Better Baseline for Visual… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-10587/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

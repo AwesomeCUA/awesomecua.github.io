@@ -1,7 +1,7 @@
 ---
 title: "AutoGen: Enabling Next-Gen LLM Applications… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2308-08155/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Universal adversarial perturbations | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1610-08401/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

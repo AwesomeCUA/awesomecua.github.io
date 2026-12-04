@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "6804d468c4d78295df98acb586729e5c64c4315f1a621ea0cf13d3b47eb93552",
+  "catalog_sha256": "73cb9e3f683e7661900e10af53d9c5d0ae913528211c8183a541d106902bdc56",
   "source_repository": "https://github.com/reacher-z/Awesome-CUA",
   "source_catalog": "/downloads/catalog.jsonl",
   "publication_build_info": "/data/build-info.json",
@@ -22,12 +22,12 @@
       "format": "JSONL",
       "media_type": "application/x-ndjson",
       "count": {
-        "value": 6669,
+        "value": 6675,
         "unit": "resources"
       },
       "scope": "active",
-      "bytes": 15785308,
-      "sha256": "6804d468c4d78295df98acb586729e5c64c4315f1a621ea0cf13d3b47eb93552"
+      "bytes": 15797147,
+      "sha256": "73cb9e3f683e7661900e10af53d9c5d0ae913528211c8183a541d106902bdc56"
     },
     {
       "id": "catalog-json",
@@ -44,12 +44,12 @@
       "format": "JSON",
       "media_type": "application/json",
       "count": {
-        "value": 6669,
+        "value": 6675,
         "unit": "resources"
       },
       "scope": "active",
-      "bytes": 15104458,
-      "sha256": "0e925fcf4acc441049f253c92bed6809a01e026f93498a970f99062c84ea843b"
+      "bytes": 15115777,
+      "sha256": "4ba6afecaf05723c4f93203aa6353bf17cd29b57e1a6d16f8e3790c26dcfe194"
     },
     {
       "id": "catalog-sqlite",
@@ -66,12 +66,12 @@
       "format": "SQLite",
       "media_type": "application/vnd.sqlite3",
       "count": {
-        "value": 6669,
+        "value": 6675,
         "unit": "resources"
       },
       "scope": "active",
-      "bytes": 31133696,
-      "sha256": "9883233aadf15e925beca4cc900cad88eb2d80416a76c045957c0fe6635e5aa3"
+      "bytes": 31154176,
+      "sha256": "e953db5d88b5e480d025a10ff522f9e4a08ae6cc7c126f3a25735854acff093b"
     },
     {
       "id": "rag-reviewed",
@@ -110,12 +110,12 @@
       "format": "JSONL",
       "media_type": "application/x-ndjson",
       "count": {
-        "value": 6669,
+        "value": 6675,
         "unit": "documents"
       },
       "scope": "active",
-      "bytes": 22695052,
-      "sha256": "13309f4826447a60a682a5c5176ec7759f1f663334066a0cfef30cfa82f5255c"
+      "bytes": 22714130,
+      "sha256": "8d305b401eb5efd838ec1810b9346cce04a314069eb6488159334ba6b9ca33d9"
     },
     {
       "id": "rag-manifest",
@@ -137,7 +137,7 @@
       },
       "scope": "provenance",
       "bytes": 958,
-      "sha256": "3d6ea4b746a14bf9c5c8d3732431b2fd12dcae4ffebbb7ba97737883ff657585"
+      "sha256": "ad84ffce4d838aeaf61e6ef4d2e87a611b0823b62f385b839c64c1c0392a5242"
     },
     {
       "id": "citations-bib",
@@ -198,12 +198,12 @@
       "format": "BibTeX",
       "media_type": "application/x-bibtex",
       "count": {
-        "value": 3040,
+        "value": 3046,
         "unit": "citations"
       },
       "scope": "active",
-      "bytes": 2291851,
-      "sha256": "4133fb0561e8a79d2debf21c1903708f9ab02ae2f0a79754f7e2356ba1e77543"
+      "bytes": 2295942,
+      "sha256": "d4063f2ddb0db58567de36f85ba7a6463142b57c699f94e983970d9b8ba5b62e"
     },
     {
       "id": "citations-all-csl-json",
@@ -220,12 +220,12 @@
       "format": "CSL JSON",
       "media_type": "application/vnd.citationstyles.csl+json",
       "count": {
-        "value": 3040,
+        "value": 3046,
         "unit": "citations"
       },
       "scope": "active",
-      "bytes": 5800027,
-      "sha256": "9369e907219730d674eeffd64f36b14111adeb13baff34869b24e3db37866db1"
+      "bytes": 5810696,
+      "sha256": "ef3c71137e0c2b7818d72c9c375936f0401c468e8d1e3974c1e7eee925b213cf"
     },
     {
       "id": "publication-citations-bib",
@@ -291,7 +291,7 @@
       },
       "scope": "provenance",
       "bytes": 3596,
-      "sha256": "6089fbd71d6739264edcf9f653109875017769c8dbdc1108ddb5015813782ddb"
+      "sha256": "9d4a82e1aa3b301cde87c692f979a348b36c5b64a2a7bc8042101d256ec640fb"
     },
     {
       "id": "topics",
@@ -313,7 +313,7 @@
       },
       "scope": "reviewed",
       "bytes": 643677,
-      "sha256": "07f1c7f6ca6b0bc299e247f3b13ec6c1889ea562a59df07ac7280aac93747495"
+      "sha256": "98e8dcc0230e5a0ff1d07dfc46dd46a234c3cb557c4da9ddc6454487e64e5675"
     },
     {
       "id": "benchmarks-profiles",
@@ -400,8 +400,8 @@
         "unit": "reports"
       },
       "scope": "provenance",
-      "bytes": 502604,
-      "sha256": "8ed36acc87b24921ad942af8622aa46510013b5d77f7a5ada0525ca36863bf54"
+      "bytes": 502872,
+      "sha256": "4296c965075d6e15ad1c54f32c589328d421eac9e0c364e1166f022c83d707ec"
     },
     {
       "id": "sources",
@@ -462,12 +462,12 @@
       "format": "JSONL",
       "media_type": "application/x-ndjson",
       "count": {
-        "value": 4295,
+        "value": 4301,
         "unit": "papers"
       },
       "scope": "archive",
-      "bytes": 8935323,
-      "sha256": "a640afa029d285811f296ae6f3bd1b421424ab38034bf7979d34b579993503b0"
+      "bytes": 8946982,
+      "sha256": "85fe26c87ac46d880e3e8fee92730b4dcb8a253e0a0a6c2a8c9f30780d2e2cc9"
     },
     {
       "id": "publications",
@@ -555,7 +555,7 @@
       },
       "scope": "candidate-observations",
       "bytes": 400936,
-      "sha256": "f8dda257ae6773dd7fc692b5e1d0a2d60c16e576a3ff0e090c148dd6e797b089"
+      "sha256": "3a2939baaebec942ee535b7d04d3f6acdbcf525f1727174824ae60f52cc0b592"
     },
     {
       "id": "resource-schema-json",

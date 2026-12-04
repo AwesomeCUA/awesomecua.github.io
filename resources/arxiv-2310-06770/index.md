@@ -1,7 +1,7 @@
 ---
 title: "SWE-bench: Can Language Models Resolve… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-06770/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

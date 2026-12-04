@@ -1,7 +1,7 @@
 ---
 title: "StepBench: Diagnosing Real-World Procedural… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-26679/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

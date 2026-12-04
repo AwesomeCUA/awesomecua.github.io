@@ -1,7 +1,7 @@
 ---
 title: "Symbol-LLM: Towards Foundational… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-09278/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

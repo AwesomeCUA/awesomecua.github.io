@@ -1,7 +1,7 @@
 ---
 title: "ApET: Approximation-Error Guided Token… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2602-19870/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

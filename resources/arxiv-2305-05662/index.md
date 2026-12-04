@@ -1,7 +1,7 @@
 ---
 title: "InternGPT: Solving Vision-Centric Tasks by… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-05662/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

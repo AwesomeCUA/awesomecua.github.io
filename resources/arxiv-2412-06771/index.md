@@ -1,7 +1,7 @@
 ---
 title: "Proactive Agents for Multi-Turn Text-to-Image… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-06771/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

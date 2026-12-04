@@ -1,7 +1,7 @@
 ---
 title: "Seeing More, Saying More: Lightweight… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-00969/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

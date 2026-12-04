@@ -1,7 +1,7 @@
 ---
 title: "Experimenting quantum phenomena on NISQ… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2111-02896/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

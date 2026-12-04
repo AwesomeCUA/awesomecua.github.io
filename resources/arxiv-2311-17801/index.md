@@ -1,7 +1,7 @@
 ---
 title: "Towards Efficient Hyperdimensional Computing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-17801/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

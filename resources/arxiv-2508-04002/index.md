@@ -1,7 +1,7 @@
 ---
 title: "CAD-Judge: Toward Efficient Morphological… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2508-04002/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

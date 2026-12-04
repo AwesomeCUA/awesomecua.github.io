@@ -1,7 +1,7 @@
 ---
 title: "Adaptive Multi-Agent Response Refinement in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-08319/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

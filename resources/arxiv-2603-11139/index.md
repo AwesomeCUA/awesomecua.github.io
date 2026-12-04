@@ -1,7 +1,7 @@
 ---
 title: "H2LooP Spark Preview: Continual Pretraining… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-11139/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

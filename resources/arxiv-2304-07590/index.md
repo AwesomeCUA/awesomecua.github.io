@@ -1,7 +1,7 @@
 ---
 title: "Self-collaboration Code Generation via ChatGPT | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2304-07590/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

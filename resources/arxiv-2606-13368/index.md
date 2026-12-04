@@ -1,7 +1,7 @@
 ---
 title: "IterCAD: An Iterative Multimodal Agent for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-13368/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

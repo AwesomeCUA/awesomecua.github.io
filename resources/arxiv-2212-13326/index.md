@@ -1,7 +1,7 @@
 ---
 title: "Behavioral Cloning via Search in Video… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2212-13326/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Big Data Computing Using Cloud-Based… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1712-05233/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

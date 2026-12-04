@@ -1,7 +1,7 @@
 ---
 title: "Pre-allocation Strategies of Computational… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1206-0419/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

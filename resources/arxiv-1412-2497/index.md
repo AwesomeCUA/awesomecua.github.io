@@ -1,7 +1,7 @@
 ---
 title: "Homonym Population Protocols, or Providing a… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1412-2497/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

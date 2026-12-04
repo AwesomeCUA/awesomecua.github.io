@@ -1,7 +1,7 @@
 ---
 title: "The Declaratron, semantic specification for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1307-3088/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

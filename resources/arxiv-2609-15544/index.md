@@ -1,7 +1,7 @@
 ---
 title: "Specifying Reward Functions for RL Without… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-15544/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

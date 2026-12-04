@@ -1,7 +1,7 @@
 ---
 title: "Continual Learning for Sequential… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-27634/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

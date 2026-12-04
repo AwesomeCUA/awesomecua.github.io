@@ -1,7 +1,7 @@
 ---
 title: "ReCross: Efficient Embedding Reduction Scheme… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-10627/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

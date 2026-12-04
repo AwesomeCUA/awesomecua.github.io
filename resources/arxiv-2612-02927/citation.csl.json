@@ -1,0 +1,55 @@
+{
+  "id": "arxiv:2612.02927",
+  "citation-key": "arxiv_2612_02927",
+  "type": "article",
+  "title": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
+  "URL": "https://arxiv.org/abs/2612.02927v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.02927",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.02927",
+    "identifiers": {
+      "arxiv": "2612.02927"
+    },
+    "first_published_at": "2026-12-02",
+    "record_updated_at": "2026-12-02",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "73dc63efb6e561e85d7e061280e65985ab761032242c169810fe1fd304d3a40c",
+      "submitted_at": "2026-12-02T00:26:04Z",
+      "updated_at": "2026-12-02T00:26:04Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.02927v1"
+    }
+  },
+  "note": "First published: 2026-12-02; Recorded arXiv version: v1; Recorded version updated: 2026-12-02T00:26:04Z.",
+  "author": [
+    {
+      "literal": "Yuchen Wang"
+    },
+    {
+      "literal": "Xiaoying Xing"
+    },
+    {
+      "literal": "Tianyu Liu"
+    },
+    {
+      "literal": "Kunyu Shi"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        2
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.02927",
+  "genre": "preprint",
+  "version": "1"
+}

@@ -1,7 +1,7 @@
 ---
 title: "Exploring Cross-Scenario Generality of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-04315/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

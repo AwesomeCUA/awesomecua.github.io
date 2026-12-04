@@ -1,7 +1,7 @@
 ---
 title: "Neutral-atom quantum computation using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-04359/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

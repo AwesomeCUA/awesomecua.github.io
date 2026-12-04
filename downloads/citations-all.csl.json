@@ -215915,6 +215915,125 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.02927v1",
+    "archive": "arXiv",
+    "archive_location": "2612.02927",
+    "author": [
+      {
+        "literal": "Yuchen Wang"
+      },
+      {
+        "literal": "Xiaoying Xing"
+      },
+      {
+        "literal": "Tianyu Liu"
+      },
+      {
+        "literal": "Kunyu Shi"
+      }
+    ],
+    "citation-key": "arxiv_2612_02927",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "73dc63efb6e561e85d7e061280e65985ab761032242c169810fe1fd304d3a40c",
+        "submitted_at": "2026-12-02T00:26:04Z",
+        "updated_at": "2026-12-02T00:26:04Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.02927v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.02927",
+      "catalog_id": "arxiv:2612.02927",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-02",
+      "identifiers": {
+        "arxiv": "2612.02927"
+      },
+      "record_updated_at": "2026-12-02"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.02927",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-02; Recorded arXiv version: v1; Recorded version updated: 2026-12-02T00:26:04Z.",
+    "title": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.04126v1",
+    "archive": "arXiv",
+    "archive_location": "2612.04126",
+    "author": [
+      {
+        "literal": "Mengzhuo Chen"
+      },
+      {
+        "literal": "Zhe Liu"
+      },
+      {
+        "literal": "Chunyang Chen"
+      },
+      {
+        "literal": "Junjie Wang"
+      },
+      {
+        "literal": "Boyu Wu"
+      },
+      {
+        "literal": "Jun Hu"
+      },
+      {
+        "literal": "Qing Wang"
+      }
+    ],
+    "citation-key": "arxiv_2612_04126",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "1fd893686033d46da33cf02408f8201a84bcf36fb688bb661722c11d2946863c",
+        "submitted_at": "2026-12-02T16:35:06Z",
+        "updated_at": "2026-12-02T16:35:06Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.04126v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.04126",
+      "catalog_id": "arxiv:2612.04126",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-02",
+      "identifiers": {
+        "arxiv": "2612.04126"
+      },
+      "record_updated_at": "2026-12-02"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.04126",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-02; Recorded arXiv version: v1; Recorded version updated: 2026-12-02T16:35:06Z.",
+    "title": "Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2612.04357v1",
     "archive": "arXiv",
     "archive_location": "2612.04357",
@@ -215966,6 +216085,283 @@
     },
     "note": "First published: 2026-12-02; Recorded arXiv version: v1; Recorded version updated: 2026-12-02T18:59:45Z.",
     "title": "Grounded Policy Learning for Computer Use Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.05094v1",
+    "archive": "arXiv",
+    "archive_location": "2612.05094",
+    "author": [
+      {
+        "literal": "Zihang Li"
+      },
+      {
+        "literal": "Kean Shi"
+      },
+      {
+        "literal": "Baobao Chang"
+      }
+    ],
+    "citation-key": "arxiv_2612_05094",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "358ecdb2c1cbf3844a1ad9a4498237bd8f805b39245be921bb86bbc98532a79f",
+        "submitted_at": "2026-12-03T06:48:58Z",
+        "updated_at": "2026-12-03T06:48:58Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.05094v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.05094",
+      "catalog_id": "arxiv:2612.05094",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-03",
+      "identifiers": {
+        "arxiv": "2612.05094"
+      },
+      "record_updated_at": "2026-12-03"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.05094",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-03; Recorded arXiv version: v1; Recorded version updated: 2026-12-03T06:48:58Z.",
+    "title": "FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.05190v1",
+    "archive": "arXiv",
+    "archive_location": "2612.05190",
+    "author": [
+      {
+        "literal": "Zhifang Zhang"
+      },
+      {
+        "literal": "Weitong Chen"
+      },
+      {
+        "literal": "Olaf Maennel"
+      },
+      {
+        "literal": "Wei Emma Zhang"
+      },
+      {
+        "literal": "Hao Chen"
+      },
+      {
+        "literal": "Lei Feng"
+      },
+      {
+        "literal": "Miao Xu"
+      }
+    ],
+    "citation-key": "arxiv_2612_05190",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "feef6d5b80d79f9f9def0ca08f444c4cc38c42540710bcad536ec496c70e52b7",
+        "submitted_at": "2026-12-03T08:01:15Z",
+        "updated_at": "2026-12-03T08:01:15Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.05190v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.05190",
+      "catalog_id": "arxiv:2612.05190",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-03",
+      "identifiers": {
+        "arxiv": "2612.05190"
+      },
+      "record_updated_at": "2026-12-03"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.05190",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-03; Recorded arXiv version: v1; Recorded version updated: 2026-12-03T08:01:15Z.",
+    "title": "Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.05569v1",
+    "archive": "arXiv",
+    "archive_location": "2612.05569",
+    "author": [
+      {
+        "literal": "Run Liu"
+      },
+      {
+        "literal": "Jiaxin Guo"
+      },
+      {
+        "literal": "Zhongwang Lun"
+      },
+      {
+        "literal": "Haosen Dong"
+      },
+      {
+        "literal": "Xuyi Yang"
+      },
+      {
+        "literal": "Chenxu Zhang"
+      },
+      {
+        "literal": "KaiKai Wang"
+      },
+      {
+        "literal": "Chen Yao"
+      },
+      {
+        "literal": "Xiaobin Hu"
+      }
+    ],
+    "citation-key": "arxiv_2612_05569",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "2e717667e67a0fd6e9ee91950c62bb869beb90983ce873e812b465cef2a1bb3e",
+        "submitted_at": "2026-12-03T12:21:09Z",
+        "updated_at": "2026-12-03T12:21:09Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.05569v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.05569",
+      "catalog_id": "arxiv:2612.05569",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-03",
+      "identifiers": {
+        "arxiv": "2612.05569"
+      },
+      "record_updated_at": "2026-12-03"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.05569",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-03; Recorded arXiv version: v1; Recorded version updated: 2026-12-03T12:21:09Z.",
+    "title": "See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.06285v1",
+    "archive": "arXiv",
+    "archive_location": "2612.06285",
+    "author": [
+      {
+        "literal": "Amir Jalalirad"
+      },
+      {
+        "literal": "Tribhuvanesh Orekondy"
+      },
+      {
+        "literal": "Aleix Torres-Camps"
+      },
+      {
+        "literal": "Alex Batlle Casellas"
+      },
+      {
+        "literal": "Aleksandr Ermolov"
+      },
+      {
+        "literal": "Arnau Padres Masdemont"
+      },
+      {
+        "literal": "Motasem Alfarra"
+      },
+      {
+        "literal": "Dharmesh Tailor"
+      },
+      {
+        "literal": "Corrado Rainone"
+      },
+      {
+        "literal": "Davide Belli"
+      },
+      {
+        "literal": "Suparna S Nair"
+      },
+      {
+        "literal": "Christos Louizos"
+      },
+      {
+        "literal": "Jordi Ros-Giralt"
+      },
+      {
+        "literal": "Ork de Rooij"
+      },
+      {
+        "literal": "Arash Behboodi"
+      },
+      {
+        "literal": "Bence Major"
+      }
+    ],
+    "citation-key": "arxiv_2612_06285",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "6b8dc84b28b347f35ab009b0e2dac4b86aaf7493e83a3a0886a28fd317d66c2a",
+        "submitted_at": "2026-12-03T18:54:57Z",
+        "updated_at": "2026-12-03T18:54:57Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.06285v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.06285",
+      "catalog_id": "arxiv:2612.06285",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-03",
+      "identifiers": {
+        "arxiv": "2612.06285"
+      },
+      "record_updated_at": "2026-12-03"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.06285",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-03; Recorded arXiv version: v1; Recorded version updated: 2026-12-03T18:54:57Z.",
+    "title": "FireAnt: Efficient on-device agentic phone control",
     "type": "article",
     "version": "1"
   },

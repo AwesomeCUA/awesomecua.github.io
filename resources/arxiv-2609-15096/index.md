@@ -1,7 +1,7 @@
 ---
 title: "OpenAI4S: Code as Action, Science as Sessions | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-15096/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

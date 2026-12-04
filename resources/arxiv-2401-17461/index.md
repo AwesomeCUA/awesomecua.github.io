@@ -1,7 +1,7 @@
 ---
 title: "Synthetic Dialogue Dataset Generation using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2401-17461/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

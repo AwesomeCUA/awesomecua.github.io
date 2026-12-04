@@ -1,7 +1,7 @@
 ---
 title: "On optimality of kernels for approximate… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1106-6280/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

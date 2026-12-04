@@ -1,7 +1,7 @@
 ---
 title: "Fast hybrid density-functional computations… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1801-09263/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Oracle Agent Memory as an Enterprise Memory… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-13157/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

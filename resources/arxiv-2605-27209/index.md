@@ -1,7 +1,7 @@
 ---
 title: "Learning to Act under Noise: Enhancing Agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-27209/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

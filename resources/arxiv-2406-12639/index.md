@@ -1,7 +1,7 @@
 ---
 title: "Ask-before-Plan: Proactive Language Agents… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2406-12639/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

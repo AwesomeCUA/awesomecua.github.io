@@ -1,7 +1,7 @@
 ---
 title: "Plansformer: Generating Symbolic Plans using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2212-08681/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

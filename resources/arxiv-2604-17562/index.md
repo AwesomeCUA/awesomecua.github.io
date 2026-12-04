@@ -1,7 +1,7 @@
 ---
 title: "SafeAgent: A Runtime Protection Architecture… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-17562/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

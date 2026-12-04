@@ -19,30 +19,38 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,322
-- **Discovered candidates**: 200
+- **Records awaiting review**: 1,328
+- **Discovered candidates**: 202
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
 
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-04T00:58:25Z
-- **Finished**: 2026-12-04T01:04:11Z
-- **Discovery documents fetched**: 101 / 103
-- **New paper metadata**: 0
-- **New candidate identifiers**: 0
+- **Started**: 2026-12-04T08:18:03Z
+- **Finished**: 2026-12-04T08:23:47Z
+- **Discovery documents fetched**: 103 / 103
+- **New paper metadata**: 6
+- **New candidate identifiers**: 8
 - **Reviewed papers at scan completion**: 1718
-- **Pending metadata changes**: 21
+- **Pending metadata changes**: 23
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47239306185)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47296276864)
 
 ### Recorded gaps
 
-- recent_arxiv: failed
-- Network request deferred: provider_cooldown: export.arxiv.org
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
-- Discovery sources failed: arxiv-abstract-phrases, survey-bibliography-backfill
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
+
+## New to the bibliography
+
+These are newly discovered bibliographic records. Relevance and findings still require editorial review.
+
+- [CUAnything: Turning Programmatic Workflows into Computer-Use Environments](https://awesomecua.com/resources/arxiv-2612-02927/) · metadata verified
+- [Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation](https://awesomecua.com/resources/arxiv-2612-04126/) · metadata verified
+- [FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding](https://awesomecua.com/resources/arxiv-2612-05094/) · metadata verified
+- [Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence](https://awesomecua.com/resources/arxiv-2612-05190/) · metadata verified
+- [See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning](https://awesomecua.com/resources/arxiv-2612-05569/) · metadata verified
+- [FireAnt: Efficient on-device agentic phone control](https://awesomecua.com/resources/arxiv-2612-06285/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -56,7 +64,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-04T00:59:54Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
+2026-12-04T08:19:04Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 

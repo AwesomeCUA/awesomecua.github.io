@@ -1,7 +1,7 @@
 ---
 title: "FireAct: Toward Language Agent Fine-tuning | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-05915/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

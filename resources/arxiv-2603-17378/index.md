@@ -1,7 +1,7 @@
 ---
 title: "Efficient Exploration at Scale | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-17378/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---

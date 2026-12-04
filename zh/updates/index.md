@@ -19,30 +19,38 @@ lang: zh-CN
 
 - **已审阅的论文与综述**: 1,718
 - **其他已审阅资源**: 3,629
-- **待审阅记录**: 1,322
-- **已发现候选**: 200
+- **待审阅记录**: 1,328
+- **已发现候选**: 202
 
 这些数量包含下方扫描之后完成的编辑工作。[浏览已审阅的研究](https://awesomecua.com/zh/papers/)或[查看完整覆盖情况](https://awesomecua.com/zh/coverage/)。
 
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-04T00:58:25Z
-- **结束**: 2026-12-04T01:04:11Z
-- **成功获取的发现文档**: 101 / 103
-- **新增论文元数据**: 0
-- **新增候选标识**: 0
+- **开始**: 2026-12-04T08:18:03Z
+- **结束**: 2026-12-04T08:23:47Z
+- **成功获取的发现文档**: 103 / 103
+- **新增论文元数据**: 6
+- **新增候选标识**: 8
 - **扫描完成时的已审阅论文**: 1,718
-- **待处理的元数据变更**: 21
+- **待处理的元数据变更**: 23
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/47239306185)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/47296276864)
 
 ### 记录的缺口
 
-- recent_arxiv: failed
-- Network request deferred: provider_cooldown: export.arxiv.org
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
-- Discovery sources failed: arxiv-abstract-phrases, survey-bibliography-backfill
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
+
+## 新加入书目的记录
+
+以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
+
+- [CUAnything: Turning Programmatic Workflows into Computer-Use Environments](https://awesomecua.com/resources/arxiv-2612-02927/) · 元数据已核实
+- [Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation](https://awesomecua.com/resources/arxiv-2612-04126/) · 元数据已核实
+- [FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding](https://awesomecua.com/resources/arxiv-2612-05094/) · 元数据已核实
+- [Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence](https://awesomecua.com/resources/arxiv-2612-05190/) · 元数据已核实
+- [See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning](https://awesomecua.com/resources/arxiv-2612-05569/) · 元数据已核实
+- [FireAnt: Efficient on-device agentic phone control](https://awesomecua.com/resources/arxiv-2612-06285/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -56,7 +64,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-04T00:59:54Z · 32 / 32 个查询窗口成功 · 1,516 个不重复标识 · 0 个新候选。
+2026-12-04T08:19:04Z · 32 / 32 个查询窗口成功 · 1,516 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
