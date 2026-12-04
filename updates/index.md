@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-12-03
+updated: 2026-12-04
 type: page
 lang: en
 ---
@@ -27,26 +27,22 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-03T16:21:31Z
-- **Finished**: 2026-12-03T16:27:35Z
-- **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 2
-- **New candidate identifiers**: 2
+- **Started**: 2026-12-04T00:45:28Z
+- **Finished**: 2026-12-04T00:50:27Z
+- **Discovery documents fetched**: 101 / 103
+- **New paper metadata**: 0
+- **New candidate identifiers**: 0
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 21
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47149534361)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47238394693)
 
 ### Recorded gaps
 
-- github_candidates: Stage exceeded 220 seconds; last verified records retained.
-
-## New to the bibliography
-
-These are newly discovered bibliographic records. Relevance and findings still require editorial review.
-
-- [Optimizing Agent Planning for Security and Autonomy](https://awesomecua.com/resources/arxiv-2602-11416/) · metadata verified
-- [ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments](https://awesomecua.com/resources/arxiv-2612-02599/) · metadata verified
+- recent_arxiv: failed
+- Network request deferred: provider_cooldown: export.arxiv.org
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- Discovery sources failed: arxiv-abstract-phrases, survey-bibliography-backfill
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -60,7 +56,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-03T16:23:11Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 2 new candidates.
+2026-12-04T00:46:27Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -86,11 +82,11 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 1 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
-| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 1 | 80 | success |
+| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
