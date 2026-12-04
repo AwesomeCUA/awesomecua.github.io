@@ -19,23 +19,23 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,328
-- **Discovered candidates**: 202
+- **Records awaiting review**: 1,332
+- **Discovered candidates**: 206
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
 
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-04T08:18:03Z
-- **Finished**: 2026-12-04T08:23:47Z
+- **Started**: 2026-12-04T16:16:40Z
+- **Finished**: 2026-12-04T16:21:59Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 6
+- **New paper metadata**: 4
 - **New candidate identifiers**: 8
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 23
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47296276864)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47374061143)
 
 ### Recorded gaps
 
@@ -45,12 +45,10 @@ These counts include editorial work completed after the scan below. [Browse revi
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [CUAnything: Turning Programmatic Workflows into Computer-Use Environments](https://awesomecua.com/resources/arxiv-2612-02927/) · metadata verified
-- [Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation](https://awesomecua.com/resources/arxiv-2612-04126/) · metadata verified
-- [FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding](https://awesomecua.com/resources/arxiv-2612-05094/) · metadata verified
-- [Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence](https://awesomecua.com/resources/arxiv-2612-05190/) · metadata verified
-- [See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning](https://awesomecua.com/resources/arxiv-2612-05569/) · metadata verified
-- [FireAnt: Efficient on-device agentic phone control](https://awesomecua.com/resources/arxiv-2612-06285/) · metadata verified
+- [Auditable Release Control for Pedagogical Leakage in LLM Tutors](https://awesomecua.com/resources/arxiv-2608-00515/) · metadata verified
+- [GVC-RT: Towards Real-Time Generative Video Compression at Ultra-Low Bitrates](https://awesomecua.com/resources/arxiv-2608-04891/) · metadata verified
+- [Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://awesomecua.com/resources/arxiv-2612-02332/) · metadata verified
+- [GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games](https://awesomecua.com/resources/arxiv-2612-05164/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -64,7 +62,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-04T08:19:04Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 0 new candidates.
+2026-12-04T16:17:35Z · 32 / 32 query windows succeeded · 1,516 distinct identifiers · 2 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -96,8 +94,8 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
-| Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
-| Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
+| Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 1 | 80 | success |
+| Open models<br>open source GUI model computer use checkpoint | 80 | 1 | 80 | success |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | success |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | success |
 | Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | success |

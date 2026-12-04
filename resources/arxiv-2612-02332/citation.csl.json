@@ -1,0 +1,94 @@
+{
+  "id": "arxiv:2612.02332",
+  "citation-key": "arxiv_2612_02332",
+  "type": "article",
+  "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+  "URL": "https://arxiv.org/abs/2612.02332v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.02332",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.02332",
+    "identifiers": {
+      "arxiv": "2612.02332"
+    },
+    "first_published_at": "2026-12-01",
+    "record_updated_at": "2026-12-01",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "a02e9405b3563072ac98d20100187056164906d16bcad9e804e3dc686b9ec0c7",
+      "submitted_at": "2026-12-01T18:01:24Z",
+      "updated_at": "2026-12-01T18:01:24Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.02332v1"
+    }
+  },
+  "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T18:01:24Z.",
+  "author": [
+    {
+      "literal": "Weihao Tan"
+    },
+    {
+      "literal": "Zhiyuan Hu"
+    },
+    {
+      "literal": "Bairen Yi"
+    },
+    {
+      "literal": "Longtao Zheng"
+    },
+    {
+      "literal": "Yuze Ma"
+    },
+    {
+      "literal": "Wentao Zhang"
+    },
+    {
+      "literal": "Liyuan Tan"
+    },
+    {
+      "literal": "Rundong Wang"
+    },
+    {
+      "literal": "Huihui Li"
+    },
+    {
+      "literal": "Qi Xiong"
+    },
+    {
+      "literal": "Rui Huang"
+    },
+    {
+      "literal": "Hongnan Ma"
+    },
+    {
+      "literal": "Siyuan Li"
+    },
+    {
+      "literal": "Xinrun Wang"
+    },
+    {
+      "literal": "Bo An"
+    },
+    {
+      "literal": "Mengyue Yang"
+    },
+    {
+      "literal": "Yingtian Zou"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.02332",
+  "genre": "preprint",
+  "version": "1"
+}
