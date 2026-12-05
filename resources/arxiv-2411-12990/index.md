@@ -1,7 +1,7 @@
 ---
 title: "BetterBench: Assessing AI Benchmarks… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2411-12990/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

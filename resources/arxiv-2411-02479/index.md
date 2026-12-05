@@ -1,7 +1,7 @@
 ---
 title: "Digitizing Touch with an Artificial… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2411-02479/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

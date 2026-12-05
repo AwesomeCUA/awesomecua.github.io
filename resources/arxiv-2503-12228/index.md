@@ -1,7 +1,7 @@
 ---
 title: "Adaptive Fault Tolerance Mechanisms of Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-12228/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

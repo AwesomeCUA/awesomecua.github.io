@@ -1,7 +1,7 @@
 ---
 title: "Mixtral of Experts | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2401-04088/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

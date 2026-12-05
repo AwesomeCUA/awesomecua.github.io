@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,332
+- **Records awaiting review**: 1,339
 - **Discovered candidates**: 206
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,19 +27,31 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-05T08:15:50Z
-- **Finished**: 2026-12-05T08:19:28Z
+- **Started**: 2026-12-05T16:13:28Z
+- **Finished**: 2026-12-05T16:19:00Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 0
-- **New candidate identifiers**: 0
+- **New paper metadata**: 7
+- **New candidate identifiers**: 7
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 23
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47498167960)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47540714909)
 
 ### Recorded gaps
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
+
+## New to the bibliography
+
+These are newly discovered bibliographic records. Relevance and findings still require editorial review.
+
+- [AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing](https://awesomecua.com/resources/arxiv-2609-29621/) · metadata verified
+- [InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration](https://awesomecua.com/resources/arxiv-2610-23098/) · metadata verified
+- [CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD](https://awesomecua.com/resources/arxiv-2611-00076/) · metadata verified
+- [Parametric CAD Bench v3: Evaluating Agentic Parametric CAD Authoring from Text and Engineering Drawings](https://awesomecua.com/resources/arxiv-2611-02659/) · metadata verified
+- [Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case](https://awesomecua.com/resources/arxiv-2611-10602/) · metadata verified
+- [BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://awesomecua.com/resources/arxiv-2611-10768/) · metadata verified
+- [VAHBench: A Harness Benchmark for Agentic Long-Video Generation](https://awesomecua.com/resources/arxiv-2611-20535/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -53,7 +65,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-05T08:16:52Z · 32 / 32 query windows succeeded · 1,517 distinct identifiers · 0 new candidates.
+2026-12-05T16:14:20Z · 32 / 32 query windows succeeded · 1,526 distinct identifiers · 7 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -64,7 +76,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Mobile learning<br>mobile GUI agent reinforcement learning | 80 | 0 | 80 | success |
 | Web data and evaluation<br>web agent dataset benchmark | 80 | 0 | 80 | success |
 | Safety and security<br>computer use agent safety | 80 | 0 | 80 | success |
-| Memory and planning<br>GUI agent memory planning | 80 | 0 | 80 | success |
+| Memory and planning<br>GUI agent memory planning | 80 | 1 | 80 | success |
 | Desktop platforms<br>desktop computer use agent Windows macOS Linux | 80 | 0 | 80 | success |
 | Android<br>Android smartphone GUI agent automation | 80 | 0 | 80 | success |
 | iOS<br>iOS iPhone GUI agent benchmark | 80 | 0 | 80 | success |
@@ -79,8 +91,8 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
-| Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 5 | 80 | success |
+| Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 1 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |

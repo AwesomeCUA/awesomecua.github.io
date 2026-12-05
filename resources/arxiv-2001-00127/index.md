@@ -1,7 +1,7 @@
 ---
 title: "Reinforcement Learning with Goal-Distance… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2001-00127/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

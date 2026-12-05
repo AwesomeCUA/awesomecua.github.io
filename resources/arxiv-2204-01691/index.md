@@ -1,7 +1,7 @@
 ---
 title: "Do As I Can, Not As I Say: Grounding Language… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2204-01691/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

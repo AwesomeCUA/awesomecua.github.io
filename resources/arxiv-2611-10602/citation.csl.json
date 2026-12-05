@@ -1,0 +1,49 @@
+{
+  "id": "arxiv:2611.10602",
+  "citation-key": "arxiv_2611_10602",
+  "type": "article",
+  "title": "Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case",
+  "URL": "https://arxiv.org/abs/2611.10602v2",
+  "custom": {
+    "catalog_id": "arxiv:2611.10602",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.10602",
+    "identifiers": {
+      "arxiv": "2611.10602"
+    },
+    "first_published_at": "2026-11-07",
+    "record_updated_at": "2026-11-10",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "6af26a01b582d98aa35e4b2380b068cbd5e8534ef6c99adaf6397b3c957df7f4",
+      "submitted_at": "2026-11-07T09:12:09Z",
+      "updated_at": "2026-11-10T07:53:28Z",
+      "version": 2,
+      "versioned_url": "https://arxiv.org/abs/2611.10602v2"
+    }
+  },
+  "note": "First published: 2026-11-07; Recorded arXiv version: v2; Recorded version updated: 2026-11-10T07:53:28Z.",
+  "author": [
+    {
+      "literal": "Javier Pernas-Álvarez"
+    },
+    {
+      "literal": "Diego Crespo-Pereira"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        7
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.10602",
+  "genre": "preprint",
+  "version": "2"
+}

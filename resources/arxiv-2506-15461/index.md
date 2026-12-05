@@ -1,7 +1,7 @@
 ---
 title: "All is Not Lost: LLM Recovery without… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-15461/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

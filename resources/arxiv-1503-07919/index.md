@@ -1,7 +1,7 @@
 ---
 title: "BitWhisper: Covert Signaling Channel between… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1503-07919/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

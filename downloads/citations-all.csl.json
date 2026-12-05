@@ -178480,6 +178480,64 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2609.29621v1",
+    "archive": "arXiv",
+    "archive_location": "2609.29621",
+    "author": [
+      {
+        "literal": "Saptarshi Neil Sinha"
+      },
+      {
+        "literal": "Mika Silvan Goschke"
+      },
+      {
+        "literal": "Paul Julius Kühn"
+      },
+      {
+        "literal": "Arjan Kuijper"
+      },
+      {
+        "literal": "Michael Weinmann"
+      }
+    ],
+    "citation-key": "arxiv_2609_29621",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "df4ce87c1d6748dbcdc3b387c097d5dd5af097f3a07f6a3a3fbb8c49cac54d59",
+        "submitted_at": "2026-08-28T12:51:59Z",
+        "updated_at": "2026-08-28T12:51:59Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2609.29621v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2609.29621",
+      "catalog_id": "arxiv:2609.29621",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-08-28",
+      "identifiers": {
+        "arxiv": "2609.29621"
+      },
+      "record_updated_at": "2026-08-28"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2609.29621",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          28
+        ]
+      ]
+    },
+    "note": "First published: 2026-08-28; Recorded arXiv version: v1; Recorded version updated: 2026-08-28T12:51:59Z.",
+    "title": "AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2609.29892v1",
     "archive": "arXiv",
     "archive_location": "2609.29892",
@@ -195219,6 +195277,79 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2610.23098v1",
+    "archive": "arXiv",
+    "archive_location": "2610.23098",
+    "author": [
+      {
+        "literal": "Haoyang Luo"
+      },
+      {
+        "literal": "Junhao Qin"
+      },
+      {
+        "literal": "Jingyan Cao"
+      },
+      {
+        "literal": "Yi Huang"
+      },
+      {
+        "literal": "Guangjie Yang"
+      },
+      {
+        "literal": "Xiaoyu Chen"
+      },
+      {
+        "literal": "Haotao Lu"
+      },
+      {
+        "literal": "Tianxiang Gui"
+      },
+      {
+        "literal": "Ye Shi"
+      },
+      {
+        "literal": "Jingya Wang"
+      }
+    ],
+    "citation-key": "arxiv_2610_23098",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "e8b1e2a8f4048d234973ff12d7c8dbb35ccc6a20f5f200b85afa9d6ad3900162",
+        "submitted_at": "2026-10-16T08:10:51Z",
+        "updated_at": "2026-10-16T08:10:51Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2610.23098v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2610.23098",
+      "catalog_id": "arxiv:2610.23098",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-10-16",
+      "identifiers": {
+        "arxiv": "2610.23098"
+      },
+      "record_updated_at": "2026-10-16"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2610.23098",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          16
+        ]
+      ]
+    },
+    "note": "First published: 2026-10-16; Recorded arXiv version: v1; Recorded version updated: 2026-10-16T08:10:51Z.",
+    "title": "InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2610.23121v1",
     "archive": "arXiv",
     "archive_location": "2610.23121",
@@ -204704,6 +204835,67 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2611.00076v1",
+    "archive": "arXiv",
+    "archive_location": "2611.00076",
+    "author": [
+      {
+        "literal": "Mohammed Musthafa Rafi"
+      },
+      {
+        "literal": "Anushrut Jignasu"
+      },
+      {
+        "literal": "Mahdi Saraeian"
+      },
+      {
+        "literal": "Chinmay Hegde"
+      },
+      {
+        "literal": "Aditya Balu"
+      },
+      {
+        "literal": "Adarsh Krishnamurthy"
+      }
+    ],
+    "citation-key": "arxiv_2611_00076",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "1bee6e695477d601b6d2c44ff6db56cc41ce6fa51dd0d6f1b23de4f792f01999",
+        "submitted_at": "2026-10-16T22:33:31Z",
+        "updated_at": "2026-10-16T22:33:31Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.00076v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.00076",
+      "catalog_id": "arxiv:2611.00076",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-10-16",
+      "identifiers": {
+        "arxiv": "2611.00076"
+      },
+      "record_updated_at": "2026-10-16"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.00076",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          16
+        ]
+      ]
+    },
+    "note": "First published: 2026-10-16; Recorded arXiv version: v1; Recorded version updated: 2026-10-16T22:33:31Z.",
+    "title": "CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2611.00169v1",
     "archive": "arXiv",
     "archive_location": "2611.00169",
@@ -205817,6 +206009,58 @@
     },
     "note": "First published: 2026-11-02; Recorded arXiv version: v1; Recorded version updated: 2026-11-02T07:06:26Z.",
     "title": "Coati: Host-Grounded Execution for Installable Mobile GUI Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.02659v1",
+    "archive": "arXiv",
+    "archive_location": "2611.02659",
+    "author": [
+      {
+        "literal": "Mei Chen"
+      },
+      {
+        "literal": "Yu Xia"
+      },
+      {
+        "literal": "Haipeng Mao"
+      }
+    ],
+    "citation-key": "arxiv_2611_02659",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "1269b718c7d9056a89cbdcd4ee9fc44d579b2d7f500d01ab60648270fe17714f",
+        "submitted_at": "2026-11-02T07:19:55Z",
+        "updated_at": "2026-11-02T07:19:55Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.02659v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.02659",
+      "catalog_id": "arxiv:2611.02659",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-02",
+      "identifiers": {
+        "arxiv": "2611.02659"
+      },
+      "record_updated_at": "2026-11-02"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.02659",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          2
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-02; Recorded arXiv version: v1; Recorded version updated: 2026-11-02T07:19:55Z.",
+    "title": "Parametric CAD Bench v3: Evaluating Agentic Parametric CAD Authoring from Text and Engineering Drawings",
     "type": "article",
     "version": "1"
   },
@@ -207785,6 +208029,125 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2611.10602v2",
+    "archive": "arXiv",
+    "archive_location": "2611.10602",
+    "author": [
+      {
+        "literal": "Javier Pernas-Álvarez"
+      },
+      {
+        "literal": "Diego Crespo-Pereira"
+      }
+    ],
+    "citation-key": "arxiv_2611_10602",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "6af26a01b582d98aa35e4b2380b068cbd5e8534ef6c99adaf6397b3c957df7f4",
+        "submitted_at": "2026-11-07T09:12:09Z",
+        "updated_at": "2026-11-10T07:53:28Z",
+        "version": 2,
+        "versioned_url": "https://arxiv.org/abs/2611.10602v2"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.10602",
+      "catalog_id": "arxiv:2611.10602",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-07",
+      "identifiers": {
+        "arxiv": "2611.10602"
+      },
+      "record_updated_at": "2026-11-10"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.10602",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          7
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-07; Recorded arXiv version: v2; Recorded version updated: 2026-11-10T07:53:28Z.",
+    "title": "Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case",
+    "type": "article",
+    "version": "2"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.10768v1",
+    "archive": "arXiv",
+    "archive_location": "2611.10768",
+    "author": [
+      {
+        "literal": "Zilin Guo"
+      },
+      {
+        "literal": "Tianrui Zhang"
+      },
+      {
+        "literal": "Yi Rong"
+      },
+      {
+        "literal": "Yichen Liu"
+      },
+      {
+        "literal": "Yuxin Guo"
+      },
+      {
+        "literal": "Jingcheng Ni"
+      },
+      {
+        "literal": "Lewei Lu"
+      },
+      {
+        "literal": "Zehuan Wu"
+      },
+      {
+        "literal": "Dan Xu"
+      }
+    ],
+    "citation-key": "arxiv_2611_10768",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "ba531a0a741bad8a91dfc88580085c8c926b837a3d49c537abf355863c17a9bd",
+        "submitted_at": "2026-11-07T14:56:41Z",
+        "updated_at": "2026-11-07T14:56:41Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.10768v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.10768",
+      "catalog_id": "arxiv:2611.10768",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-07",
+      "identifiers": {
+        "arxiv": "2611.10768"
+      },
+      "record_updated_at": "2026-11-07"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.10768",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          7
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-07; Recorded arXiv version: v1; Recorded version updated: 2026-11-07T14:56:41Z.",
+    "title": "BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2611.11470v1",
     "archive": "arXiv",
     "archive_location": "2611.11470",
@@ -209043,6 +209406,70 @@
     },
     "note": "First published: 2026-11-16; Recorded arXiv version: v1; Recorded version updated: 2026-11-16T03:56:02Z.",
     "title": "EVIDENT: Evaluating Evidence Grounding in GUI Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2611.20535v1",
+    "archive": "arXiv",
+    "archive_location": "2611.20535",
+    "author": [
+      {
+        "literal": "Hongbo Zhang"
+      },
+      {
+        "literal": "Liuyang Song"
+      },
+      {
+        "literal": "Hang Zhou"
+      },
+      {
+        "literal": "Xinchen Liu"
+      },
+      {
+        "literal": "Wei He"
+      },
+      {
+        "literal": "Kai Han"
+      },
+      {
+        "literal": "Yunhe Wang"
+      }
+    ],
+    "citation-key": "arxiv_2611_20535",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "fe0df1ed0e6a9f9eefb9fd41ddc9a4a561ccd1d8ee8f75404f2f6c4ab195d860",
+        "submitted_at": "2026-11-16T05:11:08Z",
+        "updated_at": "2026-11-16T05:11:08Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.20535v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.20535",
+      "catalog_id": "arxiv:2611.20535",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-16",
+      "identifiers": {
+        "arxiv": "2611.20535"
+      },
+      "record_updated_at": "2026-11-16"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.20535",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          16
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-16; Recorded arXiv version: v1; Recorded version updated: 2026-11-16T05:11:08Z.",
+    "title": "VAHBench: A Harness Benchmark for Agentic Long-Video Generation",
     "type": "article",
     "version": "1"
   },

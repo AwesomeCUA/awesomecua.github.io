@@ -1,7 +1,7 @@
 ---
 title: "TPTU: Large Language Model-based AI Agents… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2308-03427/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

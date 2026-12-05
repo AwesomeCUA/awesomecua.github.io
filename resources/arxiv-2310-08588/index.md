@@ -1,7 +1,7 @@
 ---
 title: "Octopus: Embodied Vision-Language Programmer… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-08588/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

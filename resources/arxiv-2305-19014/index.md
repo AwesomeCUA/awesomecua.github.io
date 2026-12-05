@@ -1,7 +1,7 @@
 ---
 title: "Implementing Jastrow--Gutzwiller operators on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-19014/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

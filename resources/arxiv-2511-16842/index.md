@@ -1,7 +1,7 @@
 ---
 title: "Fantastic Bugs and Where to Find Them in AI… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-16842/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Cryogenic in-memory computing using magnetic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2209-09443/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

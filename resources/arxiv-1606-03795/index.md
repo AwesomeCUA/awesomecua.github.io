@@ -1,7 +1,7 @@
 ---
 title: "Error suppression for Hamiltonian-based… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1606-03795/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

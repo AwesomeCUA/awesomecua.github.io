@@ -1,7 +1,7 @@
 ---
 title: "Bridging the Generalisation Gap: Synthetic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2504-20635/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

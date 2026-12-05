@@ -1,7 +1,7 @@
 ---
 title: "Toward Autonomous Long-Horizon Engineering… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-13018/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

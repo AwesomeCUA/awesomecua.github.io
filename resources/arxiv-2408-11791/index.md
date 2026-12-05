@@ -1,7 +1,7 @@
 ---
 title: "Critique-out-Loud Reward Models | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2408-11791/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

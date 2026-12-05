@@ -1,7 +1,7 @@
 ---
 title: "Consistent Attack: Universal Adversarial… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2206-05751/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

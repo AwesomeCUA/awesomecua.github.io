@@ -1,7 +1,7 @@
 ---
 title: "Improved Quantum Computation using Operator… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-01897/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Error Mitigation of BQP Computations using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2306-04351/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

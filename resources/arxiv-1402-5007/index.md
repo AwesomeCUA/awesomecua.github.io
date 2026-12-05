@@ -1,7 +1,7 @@
 ---
 title: "Efficient periodic band diagram computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1402-5007/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

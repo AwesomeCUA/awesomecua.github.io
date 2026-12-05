@@ -1,7 +1,7 @@
 ---
 title: "TALM: Tool Augmented Language Models | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2205-12255/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

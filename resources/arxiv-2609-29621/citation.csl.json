@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2609.29621",
+  "citation-key": "arxiv_2609_29621",
+  "type": "article",
+  "title": "AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing",
+  "URL": "https://arxiv.org/abs/2609.29621v1",
+  "custom": {
+    "catalog_id": "arxiv:2609.29621",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2609.29621",
+    "identifiers": {
+      "arxiv": "2609.29621"
+    },
+    "first_published_at": "2026-08-28",
+    "record_updated_at": "2026-08-28",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "df4ce87c1d6748dbcdc3b387c097d5dd5af097f3a07f6a3a3fbb8c49cac54d59",
+      "submitted_at": "2026-08-28T12:51:59Z",
+      "updated_at": "2026-08-28T12:51:59Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2609.29621v1"
+    }
+  },
+  "note": "First published: 2026-08-28; Recorded arXiv version: v1; Recorded version updated: 2026-08-28T12:51:59Z.",
+  "author": [
+    {
+      "literal": "Saptarshi Neil Sinha"
+    },
+    {
+      "literal": "Mika Silvan Goschke"
+    },
+    {
+      "literal": "Paul Julius Kühn"
+    },
+    {
+      "literal": "Arjan Kuijper"
+    },
+    {
+      "literal": "Michael Weinmann"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        28
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2609.29621",
+  "genre": "preprint",
+  "version": "1"
+}

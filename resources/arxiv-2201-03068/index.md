@@ -1,7 +1,7 @@
 ---
 title: "Study of the effect of quantum noise on the… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2201-03068/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "AgentMesh: A Cooperative Multi-Agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-19902/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

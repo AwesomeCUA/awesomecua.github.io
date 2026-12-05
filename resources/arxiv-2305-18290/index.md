@@ -1,7 +1,7 @@
 ---
 title: "Direct Preference Optimization: Your Language… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-18290/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

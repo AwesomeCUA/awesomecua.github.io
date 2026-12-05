@@ -1,7 +1,7 @@
 ---
 title: "CADReview: Automatically Reviewing CAD… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-22304/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

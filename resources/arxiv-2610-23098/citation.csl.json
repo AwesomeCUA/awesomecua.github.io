@@ -1,0 +1,73 @@
+{
+  "id": "arxiv:2610.23098",
+  "citation-key": "arxiv_2610_23098",
+  "type": "article",
+  "title": "InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration",
+  "URL": "https://arxiv.org/abs/2610.23098v1",
+  "custom": {
+    "catalog_id": "arxiv:2610.23098",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2610.23098",
+    "identifiers": {
+      "arxiv": "2610.23098"
+    },
+    "first_published_at": "2026-10-16",
+    "record_updated_at": "2026-10-16",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "e8b1e2a8f4048d234973ff12d7c8dbb35ccc6a20f5f200b85afa9d6ad3900162",
+      "submitted_at": "2026-10-16T08:10:51Z",
+      "updated_at": "2026-10-16T08:10:51Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2610.23098v1"
+    }
+  },
+  "note": "First published: 2026-10-16; Recorded arXiv version: v1; Recorded version updated: 2026-10-16T08:10:51Z.",
+  "author": [
+    {
+      "literal": "Haoyang Luo"
+    },
+    {
+      "literal": "Junhao Qin"
+    },
+    {
+      "literal": "Jingyan Cao"
+    },
+    {
+      "literal": "Yi Huang"
+    },
+    {
+      "literal": "Guangjie Yang"
+    },
+    {
+      "literal": "Xiaoyu Chen"
+    },
+    {
+      "literal": "Haotao Lu"
+    },
+    {
+      "literal": "Tianxiang Gui"
+    },
+    {
+      "literal": "Ye Shi"
+    },
+    {
+      "literal": "Jingya Wang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        16
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2610.23098",
+  "genre": "preprint",
+  "version": "1"
+}

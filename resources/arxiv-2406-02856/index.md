@@ -1,7 +1,7 @@
 ---
 title: "Xmodel-LM Technical Report | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2406-02856/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

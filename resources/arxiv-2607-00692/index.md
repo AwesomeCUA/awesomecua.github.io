@@ -1,7 +1,7 @@
 ---
 title: "Self-GC: Self-Governing Context for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-00692/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

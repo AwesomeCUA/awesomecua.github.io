@@ -1,7 +1,7 @@
 ---
 title: "Professional Software Developers Don't Vibe… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2512-14012/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

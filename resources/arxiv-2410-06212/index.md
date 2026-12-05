@@ -1,7 +1,7 @@
 ---
 title: "Solving robust MDPs as a sequence of static… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-06212/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

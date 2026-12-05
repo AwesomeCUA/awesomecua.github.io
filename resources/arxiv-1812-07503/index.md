@@ -1,7 +1,7 @@
 ---
 title: "Superconducting Neuromorphic Computing Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1812-07503/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

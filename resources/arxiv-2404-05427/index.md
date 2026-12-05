@@ -1,7 +1,7 @@
 ---
 title: "AutoCodeRover: Autonomous Program Improvement | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-05427/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

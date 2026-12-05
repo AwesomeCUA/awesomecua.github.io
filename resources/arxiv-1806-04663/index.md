@@ -1,7 +1,7 @@
 ---
 title: "Universal quantum computation using fractal… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1806-04663/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

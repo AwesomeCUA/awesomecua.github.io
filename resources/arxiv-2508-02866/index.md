@@ -1,7 +1,7 @@
 ---
 title: "PROV-AGENT: Unified Provenance for Tracking… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2508-02866/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

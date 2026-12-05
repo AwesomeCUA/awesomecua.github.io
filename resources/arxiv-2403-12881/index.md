@@ -1,7 +1,7 @@
 ---
 title: "Agent-FLAN: Designing Data and Methods of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-12881/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "LLM-based Multi-Agent Reinforcement Learning… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2405-11106/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

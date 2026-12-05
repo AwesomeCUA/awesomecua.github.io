@@ -1,7 +1,7 @@
 ---
 title: "Tensor Evolution: A Framework for Fast… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-03402/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "AttackEval: A Systematic Empirical Study of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-03598/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "High-Performance Derivative Computations… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1709-07229/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

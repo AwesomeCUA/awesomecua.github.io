@@ -1,7 +1,7 @@
 ---
 title: "CADReasoner: Iterative Program Editing for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-29847/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Roadmap to fault tolerant quantum computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-12252/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Jailbreak and Guard Aligned Language Models… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-06387/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---

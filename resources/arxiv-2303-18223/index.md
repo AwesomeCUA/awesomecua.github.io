@@ -1,7 +1,7 @@
 ---
 title: "A Survey of Large Language Models | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2303-18223/
-updated: 2026-12-04
+updated: 2026-12-05
 type: page
 lang: en
 ---
