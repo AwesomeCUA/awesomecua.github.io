@@ -1,7 +1,7 @@
 ---
 title: "Enhanced delegated computing using coherence | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1501-06730/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

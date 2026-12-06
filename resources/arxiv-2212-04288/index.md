@@ -1,7 +1,7 @@
 ---
 title: "Secure Over-the-Air Computation using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2212-04288/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

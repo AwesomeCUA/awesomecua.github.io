@@ -1,7 +1,7 @@
 ---
 title: "什么是计算机使用智能体？ | AwesomeCUA"
 url: https://awesomecua.com/zh/guides/what-are-computer-use-agents/
-updated: 2026-12-05
+updated: 2026-12-06
 type: guide
 lang: zh-CN
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Mitigating Object Hallucinations in Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-16922/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

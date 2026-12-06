@@ -1,7 +1,7 @@
 ---
 title: "Towards better dense rewards in Reinforcement… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2512-04302/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

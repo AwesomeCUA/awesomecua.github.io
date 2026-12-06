@@ -1,7 +1,7 @@
 ---
 title: "A Systolic Array Architecture for Nonlinear… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-04734/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

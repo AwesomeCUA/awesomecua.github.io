@@ -1,7 +1,7 @@
 ---
 title: "Agent-RLVR: Training Software Engineering… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-11425/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

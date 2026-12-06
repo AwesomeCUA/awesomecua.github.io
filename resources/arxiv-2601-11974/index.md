@@ -1,7 +1,7 @@
 ---
 title: "Learn Like Humans: Use Meta-cognitive… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-11974/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

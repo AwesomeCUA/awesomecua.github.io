@@ -1,7 +1,7 @@
 ---
 title: "Parallel Dynamics Computation using Prefix… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1609-04493/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "RetryRoute: Retry-Aware Model Routing for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-41460/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

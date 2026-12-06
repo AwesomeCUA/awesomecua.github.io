@@ -1,7 +1,7 @@
 ---
 title: "Minimal surface computation using a finite… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1403-3535/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

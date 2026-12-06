@@ -1,7 +1,7 @@
 ---
 title: "Reservoir Computing using Cellular Automata | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1410-0162/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

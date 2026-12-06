@@ -1,7 +1,7 @@
 ---
 title: "Internet Computing: Using Reputation to… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1603-04394/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Universal computation using localized… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2112-05558/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

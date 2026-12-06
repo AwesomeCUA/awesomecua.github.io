@@ -1,7 +1,7 @@
 ---
 title: "Intrinsic Memory Agents: Heterogeneous… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2508-08997/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

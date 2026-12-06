@@ -1,7 +1,7 @@
 ---
 title: "Agentic Reward Modeling: Integrating Human… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-19328/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

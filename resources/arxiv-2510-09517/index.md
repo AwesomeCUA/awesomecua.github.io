@@ -1,7 +1,7 @@
 ---
 title: "StatEval: A Comprehensive Benchmark for Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-09517/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

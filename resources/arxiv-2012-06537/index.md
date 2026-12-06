@@ -1,7 +1,7 @@
 ---
 title: "Does the brain function as a quantum phase… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2012-06537/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "LeWAM: Latent evolving World Action Model | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-27455/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

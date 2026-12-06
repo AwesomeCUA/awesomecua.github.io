@@ -1,7 +1,7 @@
 ---
 title: "Benchmarking the Benchmarks: A Validity Audit… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-02577/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "A robust framework for quantum computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-14133/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

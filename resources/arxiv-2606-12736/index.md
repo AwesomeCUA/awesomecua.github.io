@@ -1,7 +1,7 @@
 ---
 title: "Benchmarking AI Agents for Addressing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-12736/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

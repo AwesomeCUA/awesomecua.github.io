@@ -1,7 +1,7 @@
 ---
 title: "DSBC : Data Science task Benchmarking with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-23336/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

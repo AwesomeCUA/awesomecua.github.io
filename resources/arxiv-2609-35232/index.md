@@ -1,7 +1,7 @@
 ---
 title: "Beyond Selection: Token Parameterization for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-35232/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

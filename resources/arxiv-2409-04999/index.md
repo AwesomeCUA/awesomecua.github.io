@@ -1,7 +1,7 @@
 ---
 title: "Visual Grounding with Multi-modal Conditional… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2409-04999/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

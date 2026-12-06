@@ -1,7 +1,7 @@
 ---
 title: "Dataset: Copy-based Reuse in Open Source… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2312-09370/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

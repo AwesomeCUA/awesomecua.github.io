@@ -1,7 +1,7 @@
 ---
 title: "AI YOU Town: Make Friends and Money with Your… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-10539/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

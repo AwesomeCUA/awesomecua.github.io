@@ -1,7 +1,7 @@
 ---
 title: "CAD-Coder: Text-to-CAD Generation with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-19713/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

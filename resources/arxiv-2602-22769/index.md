@@ -1,7 +1,7 @@
 ---
 title: "AMA-Bench: Evaluating Long-Horizon Memory for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2602-22769/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Quantum-like model of behavioral response… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1207-0033/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

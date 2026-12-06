@@ -1,7 +1,7 @@
 ---
 title: "Git-Theta: A Git Extension for Collaborative… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2306-04529/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

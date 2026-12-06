@@ -1,7 +1,7 @@
 ---
 title: "Ultra-low-energy non-volatile straintronic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1504-03907/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

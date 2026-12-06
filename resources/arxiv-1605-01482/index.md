@@ -1,7 +1,7 @@
 ---
 title: "Componentwise accurate Brownian motion… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1605-01482/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

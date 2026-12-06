@@ -1,7 +1,7 @@
 ---
 title: "Reply to Comment on \"Electron transport… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1006-4865/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "FocusLLaVA: A Coarse-to-Fine Approach for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2411-14228/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

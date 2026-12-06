@@ -1,7 +1,7 @@
 ---
 title: "HuggingGPT: Solving AI Tasks with ChatGPT and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2303-17580/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

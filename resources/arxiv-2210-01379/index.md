@@ -1,7 +1,7 @@
 ---
 title: "Extraneousness-Aware Imitation Learning | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2210-01379/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

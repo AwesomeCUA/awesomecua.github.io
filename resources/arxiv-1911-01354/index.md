@@ -1,7 +1,7 @@
 ---
 title: "Robust universal Hamiltonian quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1911-01354/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

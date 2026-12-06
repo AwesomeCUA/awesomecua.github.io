@@ -1,7 +1,7 @@
 ---
 title: "Xmodel-2.5: 1.3B Data-Efficient Reasoning SLM | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-19496/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

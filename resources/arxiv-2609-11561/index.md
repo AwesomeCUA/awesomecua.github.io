@@ -1,7 +1,7 @@
 ---
 title: "Memory as Plans: World-Action Modeling with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-11561/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

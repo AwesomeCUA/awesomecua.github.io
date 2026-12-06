@@ -1,7 +1,7 @@
 ---
 title: "Quantum computation using arrays of N polar… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1607-04959/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

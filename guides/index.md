@@ -1,7 +1,7 @@
 ---
 title: "Computer-use agent guides | AwesomeCUA"
 url: https://awesomecua.com/guides/
-updated: 2026-12-05
+updated: 2026-12-06
 type: guide
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Hard Prompts Made Easy: Gradient-Based… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2302-03668/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

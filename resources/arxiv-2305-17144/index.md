@@ -1,7 +1,7 @@
 ---
 title: "Ghost in the Minecraft: Generally Capable… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-17144/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

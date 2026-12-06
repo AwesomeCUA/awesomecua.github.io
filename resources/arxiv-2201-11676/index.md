@@ -1,7 +1,7 @@
 ---
 title: "Monitoring Model Deterioration with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2201-11676/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

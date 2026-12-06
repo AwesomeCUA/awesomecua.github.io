@@ -1,7 +1,7 @@
 ---
 title: "Assessment of various Hamiltonian… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2210-10189/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

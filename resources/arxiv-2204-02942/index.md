@@ -1,7 +1,7 @@
 ---
 title: "A Design Methodology for Fault-Tolerant… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2204-02942/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

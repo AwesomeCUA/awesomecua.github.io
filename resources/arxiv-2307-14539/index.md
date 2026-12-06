@@ -1,7 +1,7 @@
 ---
 title: "Jailbreak in pieces: Compositional… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2307-14539/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

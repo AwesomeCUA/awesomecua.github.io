@@ -1,7 +1,7 @@
 ---
 title: "Quantum reservoir computing using the… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-00445/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

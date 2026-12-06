@@ -1,7 +1,7 @@
 ---
 title: "ByteCheckpoint: A Unified Checkpointing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-20143/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

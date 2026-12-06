@@ -1,7 +1,7 @@
 ---
 title: "EgoMI: Learning Active Vision and Whole-Body… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-00153/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

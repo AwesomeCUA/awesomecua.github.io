@@ -1,7 +1,7 @@
 ---
 title: "Boolean Computation Using Self-Sustaining… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1410-5016/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

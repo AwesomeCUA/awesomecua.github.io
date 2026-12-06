@@ -1,7 +1,7 @@
 ---
 title: "How to choose a GUI-agent benchmark | AwesomeCUA"
 url: https://awesomecua.com/guides/gui-agent-benchmarks/
-updated: 2026-12-05
+updated: 2026-12-06
 type: guide
 lang: en
 ---

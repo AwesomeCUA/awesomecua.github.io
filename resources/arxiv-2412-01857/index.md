@@ -1,7 +1,7 @@
 ---
 title: "Planning from Imagination: Episodic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-01857/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

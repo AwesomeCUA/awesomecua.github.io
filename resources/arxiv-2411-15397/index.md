@@ -1,7 +1,7 @@
 ---
 title: "Visual-Word Tokenizer: Beyond Fixed Sets of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2411-15397/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

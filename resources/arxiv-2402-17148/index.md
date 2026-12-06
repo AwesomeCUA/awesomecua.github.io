@@ -1,7 +1,7 @@
 ---
 title: "Time series generation for option pricing on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-17148/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

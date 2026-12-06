@@ -1,7 +1,7 @@
 ---
 title: "CoER: Defending against Adaptive Indirect… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-07529/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

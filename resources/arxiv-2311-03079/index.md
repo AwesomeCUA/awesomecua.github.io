@@ -1,7 +1,7 @@
 ---
 title: "CogVLM: Visual Expert for Pretrained Language… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-03079/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

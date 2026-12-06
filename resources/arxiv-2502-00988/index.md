@@ -1,7 +1,7 @@
 ---
 title: "PlotGen: Multi-Agent LLM-based Scientific… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-00988/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Adversarial Prompt Tuning for Vision-Language… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-11261/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

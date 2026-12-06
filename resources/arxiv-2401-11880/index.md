@@ -1,7 +1,7 @@
 ---
 title: "PsySafe: A Comprehensive Framework for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2401-11880/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

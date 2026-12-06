@@ -1,7 +1,7 @@
 ---
 title: "FCoT-VL:Advancing Text-oriented Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-18512/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

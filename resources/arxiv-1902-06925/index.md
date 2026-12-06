@@ -1,7 +1,7 @@
 ---
 title: "Spin-wave mediated interactions for Majority… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1902-06925/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

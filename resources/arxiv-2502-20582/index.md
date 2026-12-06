@@ -1,7 +1,7 @@
 ---
 title: "CS-PaperSum: A Large-Scale Dataset of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-20582/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

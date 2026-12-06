@@ -1,7 +1,7 @@
 ---
 title: "A Thermodynamic Turing Machine: Artificial… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-0904-3273/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

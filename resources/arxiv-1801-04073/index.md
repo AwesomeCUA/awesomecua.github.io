@@ -1,7 +1,7 @@
 ---
 title: "Quantum Many-Body Effects in X-Ray Spectra… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1801-04073/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

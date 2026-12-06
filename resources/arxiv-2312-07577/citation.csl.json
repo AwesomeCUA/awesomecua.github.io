@@ -1,0 +1,52 @@
+{
+  "id": "arxiv:2312.07577",
+  "citation-key": "arxiv_2312_07577",
+  "type": "article",
+  "title": "Benchmarking Distribution Shift in Tabular Data with TableShift",
+  "URL": "https://arxiv.org/abs/2312.07577v3",
+  "custom": {
+    "catalog_id": "arxiv:2312.07577",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2312.07577",
+    "identifiers": {
+      "arxiv": "2312.07577"
+    },
+    "first_published_at": "2023-12-10",
+    "record_updated_at": "2024-02-08",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "c1181d1237d45a1d3e43245b9e74770e0dfc88d2263515292696456228388d8a",
+      "submitted_at": "2023-12-10T18:19:07Z",
+      "updated_at": "2024-02-08T21:28:23Z",
+      "version": 3,
+      "versioned_url": "https://arxiv.org/abs/2312.07577v3"
+    }
+  },
+  "note": "First published: 2023-12-10; Recorded arXiv version: v3; Recorded version updated: 2024-02-08T21:28:23Z.",
+  "author": [
+    {
+      "literal": "Josh Gardner"
+    },
+    {
+      "literal": "Zoran Popovic"
+    },
+    {
+      "literal": "Ludwig Schmidt"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        12,
+        10
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2312.07577",
+  "genre": "preprint",
+  "version": "3"
+}

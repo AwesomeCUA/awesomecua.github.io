@@ -1,7 +1,7 @@
 ---
 title: "A Survey on the Memory Mechanism of Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-13501/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

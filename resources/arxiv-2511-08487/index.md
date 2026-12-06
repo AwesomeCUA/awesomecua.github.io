@@ -1,7 +1,7 @@
 ---
 title: "How Brittle is Agent Safety? Rethinking Agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-08487/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "DI-Bench: Systematically Generating In-Domain… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-05776/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

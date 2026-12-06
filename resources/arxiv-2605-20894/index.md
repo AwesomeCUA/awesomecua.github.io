@@ -1,7 +1,7 @@
 ---
 title: "Mobile UMI: Cross-View Diffusion Policy with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-20894/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Diffraction integral computation using sinc… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2111-06951/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "CRIL: Continual Robot Imitation Learning via… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2106-09422/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

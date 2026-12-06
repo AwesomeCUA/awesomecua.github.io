@@ -1,7 +1,7 @@
 ---
 title: "Witnessing quantum resource conversion within… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1806-05543/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

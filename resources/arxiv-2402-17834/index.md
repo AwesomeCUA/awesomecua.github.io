@@ -1,7 +1,7 @@
 ---
 title: "Stable LM 2 1.6B Technical Report | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-17834/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

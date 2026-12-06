@@ -1,7 +1,7 @@
 ---
 title: "OVM, Outcome-supervised Value Models for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-09724/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "RLTHF: Targeted Human Feedback for LLM… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-13417/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "ConvXAI: Delivering Heterogeneous AI… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-09770/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Response to \"Comment on \"Ultra-low-energy… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1412-2200/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

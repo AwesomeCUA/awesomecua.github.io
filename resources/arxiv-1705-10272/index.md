@@ -1,7 +1,7 @@
 ---
 title: "Who's to say what's funny? A computer using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1705-10272/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

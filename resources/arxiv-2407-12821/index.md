@@ -1,7 +1,7 @@
 ---
 title: "AutoFlow: Automated Workflow Generation for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-12821/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

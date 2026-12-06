@@ -1,7 +1,7 @@
 ---
 title: "SafeSearch: Do Not Trade Safety for Utility… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-17017/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

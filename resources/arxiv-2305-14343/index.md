@@ -1,7 +1,7 @@
 ---
 title: "Video Prediction Models as Rewards for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-14343/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

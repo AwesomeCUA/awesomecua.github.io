@@ -1,7 +1,7 @@
 ---
 title: "Open data for Moroccan license plates for OCR… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2104-08244/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

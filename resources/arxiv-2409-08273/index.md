@@ -1,7 +1,7 @@
 ---
 title: "Hand-Object Interaction Pretraining from Videos | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2409-08273/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

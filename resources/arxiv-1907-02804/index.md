@@ -1,7 +1,7 @@
 ---
 title: "Demonstrating Delay-based Reservoir Computing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1907-02804/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

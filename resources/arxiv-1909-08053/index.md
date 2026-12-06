@@ -1,7 +1,7 @@
 ---
 title: "Megatron-LM: Training Multi-Billion Parameter… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1909-08053/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

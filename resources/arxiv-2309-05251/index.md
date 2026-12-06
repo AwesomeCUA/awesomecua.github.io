@@ -1,7 +1,7 @@
 ---
 title: "Multi3DRefer: Grounding Text Description to… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2309-05251/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

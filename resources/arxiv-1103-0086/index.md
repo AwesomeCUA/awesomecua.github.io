@@ -1,7 +1,7 @@
 ---
 title: "A generic trust framework for large-scale… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1103-0086/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

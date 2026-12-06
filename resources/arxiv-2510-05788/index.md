@@ -1,7 +1,7 @@
 ---
 title: "Mellum: Production-Grade in-IDE Contextual… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-05788/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---

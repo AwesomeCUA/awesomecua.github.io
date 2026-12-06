@@ -1,7 +1,7 @@
 ---
 title: "Aligning Cyber Space with Physical World: A… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-06886/
-updated: 2026-12-05
+updated: 2026-12-06
 type: page
 lang: en
 ---
