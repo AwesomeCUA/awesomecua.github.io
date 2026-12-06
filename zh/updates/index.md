@@ -27,25 +27,19 @@ lang: zh-CN
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-06T08:15:54Z
-- **结束**: 2026-12-06T08:20:15Z
+- **开始**: 2026-12-06T16:13:04Z
+- **结束**: 2026-12-06T16:18:53Z
 - **成功获取的发现文档**: 103 / 103
-- **新增论文元数据**: 1
-- **新增候选标识**: 1
+- **新增论文元数据**: 0
+- **新增候选标识**: 0
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 23
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/47626946452)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/47671630313)
 
 ### 记录的缺口
 
 - github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
-
-## 新加入书目的记录
-
-以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
-
-- [Benchmarking Distribution Shift in Tabular Data with TableShift](https://awesomecua.com/resources/arxiv-2312-07577/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -59,7 +53,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-06T08:16:54Z · 32 / 32 个查询窗口成功 · 1,526 个不重复标识 · 1 个新候选。
+2026-12-06T16:14:12Z · 32 / 32 个查询窗口成功 · 1,526 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -88,7 +82,7 @@ lang: zh-CN
 | Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | 成功 |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | 成功 |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | 成功 |
-| Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 1 | 80 | 成功 |
+| Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | 成功 |
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | 成功 |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | 成功 |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | 成功 |
