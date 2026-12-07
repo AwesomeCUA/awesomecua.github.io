@@ -27,30 +27,19 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-07T08:20:44Z
-- **Finished**: 2026-12-07T08:26:46Z
+- **Started**: 2026-12-07T16:15:23Z
+- **Finished**: 2026-12-07T16:21:14Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 6
-- **New candidate identifiers**: 7
+- **New paper metadata**: 0
+- **New candidate identifiers**: 0
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 23
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47779436428)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47864066472)
 
 ### Recorded gaps
 
 - github_candidates: Stage exceeded 220 seconds; last verified records retained.
-
-## New to the bibliography
-
-These are newly discovered bibliographic records. Relevance and findings still require editorial review.
-
-- [Rethinking Soft Actor-Critic in High-Dimensional Action Spaces: The Cost of Ignoring Distribution Shift](https://awesomecua.com/resources/arxiv-2410-16739/) · metadata verified
-- [What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents](https://awesomecua.com/resources/arxiv-2612-06972/) · metadata verified
-- [Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers](https://awesomecua.com/resources/arxiv-2612-07265/) · metadata verified
-- [MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents](https://awesomecua.com/resources/arxiv-2612-07271/) · metadata verified
-- [PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents](https://awesomecua.com/resources/arxiv-2612-07418/) · metadata verified
-- [When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction](https://awesomecua.com/resources/arxiv-2612-07780/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -64,7 +53,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-07T08:22:06Z · 32 / 32 query windows succeeded · 1,526 distinct identifiers · 1 new candidates.
+2026-12-07T16:16:47Z · 32 / 32 query windows succeeded · 1,525 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -93,7 +82,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
-| Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 1 | 80 | success |
+| Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
