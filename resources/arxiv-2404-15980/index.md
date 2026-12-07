@@ -1,7 +1,7 @@
 ---
 title: "Minimizing the Number of Teleportations in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-15980/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

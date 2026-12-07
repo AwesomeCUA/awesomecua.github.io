@@ -1,7 +1,7 @@
 ---
 title: "Toward a standardized methodology for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2006-05846/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

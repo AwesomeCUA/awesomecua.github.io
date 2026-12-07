@@ -1,7 +1,7 @@
 ---
 title: "Vulnerability Liquefaction Mapping in Padang… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2501-02210/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

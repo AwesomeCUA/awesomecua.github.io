@@ -1,7 +1,7 @@
 ---
 title: "Dynamical topological quantum computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1406-7631/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

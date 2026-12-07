@@ -1,7 +1,7 @@
 ---
 title: "APIGen-MT: Agentic Pipeline for Multi-Turn… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2504-03601/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

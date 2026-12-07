@@ -1,7 +1,7 @@
 ---
 title: "GPTFUZZER: Red Teaming Large Language Models… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2309-10253/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

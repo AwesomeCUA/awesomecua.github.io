@@ -1,7 +1,7 @@
 ---
 title: "The Role of Entropy in Visual Grounding… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2512-06726/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

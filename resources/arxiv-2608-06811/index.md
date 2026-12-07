@@ -1,7 +1,7 @@
 ---
 title: "Coupling Planning with Episodic Memory in LLM… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-06811/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

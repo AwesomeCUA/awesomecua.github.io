@@ -1,7 +1,7 @@
 ---
 title: "Optimizing Electronic Structure Simulations… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2102-07045/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

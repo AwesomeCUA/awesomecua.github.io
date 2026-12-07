@@ -47046,6 +47046,67 @@
     "version": "3"
   },
   {
+    "URL": "https://arxiv.org/abs/2410.16739v2",
+    "archive": "arXiv",
+    "archive_location": "2410.16739",
+    "author": [
+      {
+        "literal": "Yanjun Chen"
+      },
+      {
+        "literal": "Xinming Zhang"
+      },
+      {
+        "literal": "Xianghui Wang"
+      },
+      {
+        "literal": "Zhiqiang Xu"
+      },
+      {
+        "literal": "Xiaoyu Shen"
+      },
+      {
+        "literal": "Wei Zhang"
+      }
+    ],
+    "citation-key": "arxiv_2410_16739",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "1986b54e149a86d7c7d621f4c915a479ae2e4ddd65abf33c13bc21e9b81e7143",
+        "submitted_at": "2024-10-22T06:46:28Z",
+        "updated_at": "2025-04-22T04:28:30Z",
+        "version": 2,
+        "versioned_url": "https://arxiv.org/abs/2410.16739v2"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2410.16739",
+      "catalog_id": "arxiv:2410.16739",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2024-10-22",
+      "identifiers": {
+        "arxiv": "2410.16739"
+      },
+      "record_updated_at": "2025-04-22"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2410.16739",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          22
+        ]
+      ]
+    },
+    "note": "First published: 2024-10-22; Recorded arXiv version: v2; Recorded version updated: 2025-04-22T04:28:30Z.",
+    "title": "Rethinking Soft Actor-Critic in High-Dimensional Action Spaces: The Cost of Ignoring Distribution Shift",
+    "type": "article",
+    "version": "2"
+  },
+  {
     "URL": "https://arxiv.org/abs/2410.17236v2",
     "archive": "arXiv",
     "archive_location": "2410.17236",
@@ -217106,6 +217167,347 @@
     },
     "note": "First published: 2026-12-03; Recorded arXiv version: v1; Recorded version updated: 2026-12-03T18:54:57Z.",
     "title": "FireAnt: Efficient on-device agentic phone control",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.06972v1",
+    "archive": "arXiv",
+    "archive_location": "2612.06972",
+    "author": [
+      {
+        "literal": "Bin Zeng"
+      },
+      {
+        "literal": "Ruoyu Chen"
+      },
+      {
+        "literal": "Xianghao Jiao"
+      },
+      {
+        "literal": "Wei Wang"
+      },
+      {
+        "literal": "Shangquan Sun"
+      },
+      {
+        "literal": "Sanyi Zhang"
+      },
+      {
+        "literal": "Shiming Liu"
+      },
+      {
+        "literal": "Qunli Zhang"
+      },
+      {
+        "literal": "Zhanjie Song"
+      },
+      {
+        "literal": "Xiaochun Cao"
+      }
+    ],
+    "citation-key": "arxiv_2612_06972",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "4227bb7c8cd0bcf9543d5d74b7229854c945aeab5debae6772752d4db8cc0f6a",
+        "submitted_at": "2026-12-04T06:59:55Z",
+        "updated_at": "2026-12-04T06:59:55Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.06972v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.06972",
+      "catalog_id": "arxiv:2612.06972",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-04",
+      "identifiers": {
+        "arxiv": "2612.06972"
+      },
+      "record_updated_at": "2026-12-04"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.06972",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-04; Recorded arXiv version: v1; Recorded version updated: 2026-12-04T06:59:55Z.",
+    "title": "What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.07265v1",
+    "archive": "arXiv",
+    "archive_location": "2612.07265",
+    "author": [
+      {
+        "literal": "Muhammad Rashid"
+      },
+      {
+        "literal": "Ilkin Masimov"
+      },
+      {
+        "literal": "Bin Kang"
+      }
+    ],
+    "citation-key": "arxiv_2612_07265",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "4035daa2f23a325bb2eb9f9e58b0cd862395cf6e6191d783eea128f16baa6349",
+        "submitted_at": "2026-12-04T10:46:11Z",
+        "updated_at": "2026-12-04T10:46:11Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.07265v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.07265",
+      "catalog_id": "arxiv:2612.07265",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-04",
+      "identifiers": {
+        "arxiv": "2612.07265"
+      },
+      "record_updated_at": "2026-12-04"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.07265",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-04; Recorded arXiv version: v1; Recorded version updated: 2026-12-04T10:46:11Z.",
+    "title": "Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.07271v1",
+    "archive": "arXiv",
+    "archive_location": "2612.07271",
+    "author": [
+      {
+        "literal": "Gongjie Zhang"
+      },
+      {
+        "literal": "Lanting Zeng"
+      },
+      {
+        "literal": "Hang-Yu Fan"
+      },
+      {
+        "literal": "Zuping Xi"
+      },
+      {
+        "literal": "Xinyi Wu"
+      },
+      {
+        "literal": "Siquan Li"
+      },
+      {
+        "literal": "Yihe Huang"
+      },
+      {
+        "literal": "Quyu Kong"
+      },
+      {
+        "literal": "Panrong Tong"
+      },
+      {
+        "literal": "Hui Xue"
+      },
+      {
+        "literal": "Jianan Zhang"
+      },
+      {
+        "literal": "Steven Hoi"
+      },
+      {
+        "literal": "Jialing Tao"
+      },
+      {
+        "literal": "Geng Hong"
+      },
+      {
+        "literal": "Yue Wang"
+      }
+    ],
+    "citation-key": "arxiv_2612_07271",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "f53c300a4cb366df20ccd6fc1e7ccf8d8376d213f0bc5e5fb9f8d8254ba17609",
+        "submitted_at": "2026-12-04T10:52:19Z",
+        "updated_at": "2026-12-04T10:52:19Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.07271v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.07271",
+      "catalog_id": "arxiv:2612.07271",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-04",
+      "identifiers": {
+        "arxiv": "2612.07271"
+      },
+      "record_updated_at": "2026-12-04"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.07271",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-04; Recorded arXiv version: v1; Recorded version updated: 2026-12-04T10:52:19Z.",
+    "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.07418v1",
+    "archive": "arXiv",
+    "archive_location": "2612.07418",
+    "author": [
+      {
+        "literal": "Haoxiang Lei"
+      },
+      {
+        "literal": "Weikai Xu"
+      },
+      {
+        "literal": "Yuhang Zhan"
+      },
+      {
+        "literal": "Yunren Feng"
+      },
+      {
+        "literal": "Silin Zhou"
+      },
+      {
+        "literal": "Zhuo Chen"
+      },
+      {
+        "literal": "Lisi Chen"
+      },
+      {
+        "literal": "Shuo Shang"
+      }
+    ],
+    "citation-key": "arxiv_2612_07418",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "06424e8ce7fc656767e0a0135f302f5ef8d256247eea932d33c3f38d7899c076",
+        "submitted_at": "2026-12-04T12:57:10Z",
+        "updated_at": "2026-12-04T12:57:10Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.07418v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.07418",
+      "catalog_id": "arxiv:2612.07418",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-04",
+      "identifiers": {
+        "arxiv": "2612.07418"
+      },
+      "record_updated_at": "2026-12-04"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.07418",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-04; Recorded arXiv version: v1; Recorded version updated: 2026-12-04T12:57:10Z.",
+    "title": "PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.07780v1",
+    "archive": "arXiv",
+    "archive_location": "2612.07780",
+    "author": [
+      {
+        "literal": "Satwik Ram Kodandaram"
+      },
+      {
+        "literal": "Monalika Padma Reddy"
+      },
+      {
+        "literal": "Xiaojun Bi"
+      },
+      {
+        "literal": "Jiawei Zhou"
+      },
+      {
+        "literal": "IV Ramakrishnan"
+      },
+      {
+        "literal": "Vikas Ashok"
+      }
+    ],
+    "citation-key": "arxiv_2612_07780",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "0464cf32f4185dfa6091839dbb88309658df27ee0205e9df34fd8bed3634d011",
+        "submitted_at": "2026-12-04T16:41:37Z",
+        "updated_at": "2026-12-04T16:41:37Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.07780v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.07780",
+      "catalog_id": "arxiv:2612.07780",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-04",
+      "identifiers": {
+        "arxiv": "2612.07780"
+      },
+      "record_updated_at": "2026-12-04"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.07780",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-04; Recorded arXiv version: v1; Recorded version updated: 2026-12-04T16:41:37Z.",
+    "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
     "type": "article",
     "version": "1"
   },

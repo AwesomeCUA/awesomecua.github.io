@@ -1,7 +1,7 @@
 ---
 title: "3-Qubit Circular Quantum Convolution… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2205-05727/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

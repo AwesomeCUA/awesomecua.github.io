@@ -1,7 +1,7 @@
 ---
 title: "Agent Smith: A Single Image Can Jailbreak One… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-08567/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

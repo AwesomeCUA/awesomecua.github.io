@@ -1,0 +1,52 @@
+{
+  "id": "arxiv:2612.07265",
+  "citation-key": "arxiv_2612_07265",
+  "type": "article",
+  "title": "Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers",
+  "URL": "https://arxiv.org/abs/2612.07265v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.07265",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.07265",
+    "identifiers": {
+      "arxiv": "2612.07265"
+    },
+    "first_published_at": "2026-12-04",
+    "record_updated_at": "2026-12-04",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "4035daa2f23a325bb2eb9f9e58b0cd862395cf6e6191d783eea128f16baa6349",
+      "submitted_at": "2026-12-04T10:46:11Z",
+      "updated_at": "2026-12-04T10:46:11Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.07265v1"
+    }
+  },
+  "note": "First published: 2026-12-04; Recorded arXiv version: v1; Recorded version updated: 2026-12-04T10:46:11Z.",
+  "author": [
+    {
+      "literal": "Muhammad Rashid"
+    },
+    {
+      "literal": "Ilkin Masimov"
+    },
+    {
+      "literal": "Bin Kang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        4
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.07265",
+  "genre": "preprint",
+  "version": "1"
+}

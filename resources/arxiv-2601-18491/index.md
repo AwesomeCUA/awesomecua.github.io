@@ -1,7 +1,7 @@
 ---
 title: "AgentDoG: A Diagnostic Guardrail Framework… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-18491/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

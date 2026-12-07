@@ -1,7 +1,7 @@
 ---
 title: "Agent Memory: Characterization and System… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-06448/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "About AwesomeCUA and editorial policy"
 url: https://awesomecua.com/about/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

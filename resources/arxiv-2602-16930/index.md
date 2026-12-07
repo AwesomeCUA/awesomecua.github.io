@@ -1,7 +1,7 @@
 ---
 title: "Say It My Way: Exploring Control in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2602-16930/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

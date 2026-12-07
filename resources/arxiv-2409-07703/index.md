@@ -1,7 +1,7 @@
 ---
 title: "DSBench: How Far Are Data Science Agents from… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2409-07703/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

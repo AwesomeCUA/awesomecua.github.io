@@ -1,7 +1,7 @@
 ---
 title: "Generating CAD Code with Vision-Language… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-05340/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

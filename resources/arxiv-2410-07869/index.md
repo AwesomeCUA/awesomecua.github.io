@@ -1,7 +1,7 @@
 ---
 title: "Benchmarking Agentic Workflow Generation | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-07869/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Reward Design with Language Models | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2303-00001/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

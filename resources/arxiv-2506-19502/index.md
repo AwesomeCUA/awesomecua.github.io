@@ -1,7 +1,7 @@
 ---
 title: "MATE: LLM-Powered Multi-Agent Translation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-19502/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

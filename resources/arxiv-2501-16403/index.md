@@ -1,7 +1,7 @@
 ---
 title: "Is Open Source the Future of AI? A… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2501-16403/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

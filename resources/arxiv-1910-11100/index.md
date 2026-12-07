@@ -1,7 +1,7 @@
 ---
 title: "Development of a hand pose recognition system… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1910-11100/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Blind quantum computation using the central… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1801-04006/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

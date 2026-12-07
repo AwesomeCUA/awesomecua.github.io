@@ -1,7 +1,7 @@
 ---
 title: "ChatInject: Abusing Chat Templates for Prompt… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-22830/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

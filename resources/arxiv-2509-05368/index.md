@@ -1,7 +1,7 @@
 ---
 title: "Long-Horizon Visual Imitation Learning via… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-05368/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

@@ -19,27 +19,38 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,340
-- **Discovered candidates**: 206
+- **Records awaiting review**: 1,346
+- **Discovered candidates**: 207
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
 
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-07T00:36:11Z
-- **Finished**: 2026-12-07T00:41:38Z
+- **Started**: 2026-12-07T08:20:44Z
+- **Finished**: 2026-12-07T08:26:46Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 0
-- **New candidate identifiers**: 0
+- **New paper metadata**: 6
+- **New candidate identifiers**: 7
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 23
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47723456911)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/47779436428)
 
 ### Recorded gaps
 
 - github_candidates: Stage exceeded 220 seconds; last verified records retained.
+
+## New to the bibliography
+
+These are newly discovered bibliographic records. Relevance and findings still require editorial review.
+
+- [Rethinking Soft Actor-Critic in High-Dimensional Action Spaces: The Cost of Ignoring Distribution Shift](https://awesomecua.com/resources/arxiv-2410-16739/) · metadata verified
+- [What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents](https://awesomecua.com/resources/arxiv-2612-06972/) · metadata verified
+- [Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers](https://awesomecua.com/resources/arxiv-2612-07265/) · metadata verified
+- [MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents](https://awesomecua.com/resources/arxiv-2612-07271/) · metadata verified
+- [PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents](https://awesomecua.com/resources/arxiv-2612-07418/) · metadata verified
+- [When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction](https://awesomecua.com/resources/arxiv-2612-07780/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -53,7 +64,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-07T00:37:12Z · 32 / 32 query windows succeeded · 1,526 distinct identifiers · 0 new candidates.
+2026-12-07T08:22:06Z · 32 / 32 query windows succeeded · 1,526 distinct identifiers · 1 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -82,7 +93,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
-| Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
+| Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 1 | 80 | success |
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |

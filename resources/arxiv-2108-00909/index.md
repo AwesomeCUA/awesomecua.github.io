@@ -1,7 +1,7 @@
 ---
 title: "Spin Wave Computing using pre-recorded… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2108-00909/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

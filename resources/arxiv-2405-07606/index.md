@@ -1,7 +1,7 @@
 ---
 title: "AIris: An AI-powered Wearable Assistive… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2405-07606/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

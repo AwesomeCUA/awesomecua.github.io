@@ -1,0 +1,88 @@
+{
+  "id": "arxiv:2612.07271",
+  "citation-key": "arxiv_2612_07271",
+  "type": "article",
+  "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+  "URL": "https://arxiv.org/abs/2612.07271v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.07271",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.07271",
+    "identifiers": {
+      "arxiv": "2612.07271"
+    },
+    "first_published_at": "2026-12-04",
+    "record_updated_at": "2026-12-04",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "f53c300a4cb366df20ccd6fc1e7ccf8d8376d213f0bc5e5fb9f8d8254ba17609",
+      "submitted_at": "2026-12-04T10:52:19Z",
+      "updated_at": "2026-12-04T10:52:19Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.07271v1"
+    }
+  },
+  "note": "First published: 2026-12-04; Recorded arXiv version: v1; Recorded version updated: 2026-12-04T10:52:19Z.",
+  "author": [
+    {
+      "literal": "Gongjie Zhang"
+    },
+    {
+      "literal": "Lanting Zeng"
+    },
+    {
+      "literal": "Hang-Yu Fan"
+    },
+    {
+      "literal": "Zuping Xi"
+    },
+    {
+      "literal": "Xinyi Wu"
+    },
+    {
+      "literal": "Siquan Li"
+    },
+    {
+      "literal": "Yihe Huang"
+    },
+    {
+      "literal": "Quyu Kong"
+    },
+    {
+      "literal": "Panrong Tong"
+    },
+    {
+      "literal": "Hui Xue"
+    },
+    {
+      "literal": "Jianan Zhang"
+    },
+    {
+      "literal": "Steven Hoi"
+    },
+    {
+      "literal": "Jialing Tao"
+    },
+    {
+      "literal": "Geng Hong"
+    },
+    {
+      "literal": "Yue Wang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        4
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.07271",
+  "genre": "preprint",
+  "version": "1"
+}

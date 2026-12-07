@@ -1,7 +1,7 @@
 ---
 title: "Efficient Computation Using Spatial-Photonic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2406-01400/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

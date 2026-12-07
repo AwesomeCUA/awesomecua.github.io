@@ -1,7 +1,7 @@
 ---
 title: "AutoAgent: Evolving Cognition and Elastic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-09716/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

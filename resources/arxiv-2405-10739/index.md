@@ -1,7 +1,7 @@
 ---
 title: "Efficient Multimodal Large Language Models: A… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2405-10739/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

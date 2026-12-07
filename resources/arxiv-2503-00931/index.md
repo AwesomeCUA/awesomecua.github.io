@@ -1,7 +1,7 @@
 ---
 title: "Personalizing the meshed SPL/NAC Brain Atlas… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-00931/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

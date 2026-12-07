@@ -1,7 +1,7 @@
 ---
 title: "Enhancing Cooperative Multi-Agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-05262/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

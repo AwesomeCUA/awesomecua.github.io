@@ -1,7 +1,7 @@
 ---
 title: "DeltaMem: Towards Agentic Memory Management… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-01560/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---

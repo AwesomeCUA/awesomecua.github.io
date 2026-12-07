@@ -1,7 +1,7 @@
 ---
 title: "SPOC: Imitating Shortest Paths in Simulation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2312-02976/
-updated: 2026-12-06
+updated: 2026-12-07
 type: page
 lang: en
 ---
