@@ -212113,6 +212113,61 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2611.28265v1",
+    "archive": "arXiv",
+    "archive_location": "2611.28265",
+    "author": [
+      {
+        "literal": "Zeeshan Khan"
+      },
+      {
+        "literal": "Xin Yu"
+      },
+      {
+        "literal": "Shizhe Chen"
+      },
+      {
+        "literal": "Cordelia Schmid"
+      }
+    ],
+    "citation-key": "arxiv_2611_28265",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "485589ab055980af62fd658d956a6915cfdfc65c7fd531315861ce1bf7a2311c",
+        "submitted_at": "2026-11-20T19:49:16Z",
+        "updated_at": "2026-11-20T19:49:16Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2611.28265v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2611.28265",
+      "catalog_id": "arxiv:2611.28265",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-11-20",
+      "identifiers": {
+        "arxiv": "2611.28265"
+      },
+      "record_updated_at": "2026-11-20"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2611.28265",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    },
+    "note": "First published: 2026-11-20; Recorded arXiv version: v1; Recorded version updated: 2026-11-20T19:49:16Z.",
+    "title": "DeFlowCritic: Dense Latent Reward Alignment for Text-to-Image Flow Matching Models",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2611.28489v1",
     "archive": "arXiv",
     "archive_location": "2611.28489",
