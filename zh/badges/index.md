@@ -1,7 +1,7 @@
 ---
 title: "精选资源徽章 | AwesomeCUA"
 url: https://awesomecua.com/zh/badges/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: zh-CN
 ---

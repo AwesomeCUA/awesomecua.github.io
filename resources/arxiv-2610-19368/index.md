@@ -1,7 +1,7 @@
 ---
 title: "OS-Bench: Evaluating SWE Agents on Cross-OS… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-19368/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

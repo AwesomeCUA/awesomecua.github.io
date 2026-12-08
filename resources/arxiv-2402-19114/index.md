@@ -1,7 +1,7 @@
 ---
 title: "Universal quantum computation using quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-19114/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

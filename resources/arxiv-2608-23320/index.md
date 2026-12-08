@@ -1,7 +1,7 @@
 ---
 title: "ROS2SmolVLA: Enabling Small… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-23320/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "M-Flash: Fast Billion-scale Graph Computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1506-01406/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

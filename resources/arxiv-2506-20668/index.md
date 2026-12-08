@@ -1,7 +1,7 @@
 ---
 title: "DemoDiffusion: One-Shot Human Imitation using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-20668/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

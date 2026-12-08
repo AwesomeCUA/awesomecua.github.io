@@ -1,7 +1,7 @@
 ---
 title: "Tracking Capabilities for Safer Agents | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-00991/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

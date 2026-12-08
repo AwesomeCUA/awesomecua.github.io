@@ -1,7 +1,7 @@
 ---
 title: "Inference Optimal VLMs Need Fewer Visual… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2411-03312/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

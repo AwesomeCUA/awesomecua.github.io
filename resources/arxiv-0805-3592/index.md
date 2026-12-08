@@ -1,7 +1,7 @@
 ---
 title: "Deterministic optical quantum computer using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-0805-3592/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "MimicGen: A Data Generation System for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-17596/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

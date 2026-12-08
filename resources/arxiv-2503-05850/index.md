@@ -1,7 +1,7 @@
 ---
 title: "Encrypted Vector Similarity Computations… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-05850/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

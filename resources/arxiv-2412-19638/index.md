@@ -1,7 +1,7 @@
 ---
 title: "Xmodel-2 Technical Report | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-19638/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

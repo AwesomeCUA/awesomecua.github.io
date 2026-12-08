@@ -1,7 +1,7 @@
 ---
 title: "An Empirical Study of Scaling Instruct-Tuned… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2309-09958/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

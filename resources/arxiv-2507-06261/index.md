@@ -1,7 +1,7 @@
 ---
 title: "Gemini 2.5: Pushing the Frontier with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-06261/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

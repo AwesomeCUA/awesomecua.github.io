@@ -1,7 +1,7 @@
 ---
 title: "GPT-4o System Card | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-21276/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

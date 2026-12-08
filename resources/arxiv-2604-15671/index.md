@@ -1,7 +1,7 @@
 ---
 title: "Long-Term Memory for VLA-based Agents in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-15671/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

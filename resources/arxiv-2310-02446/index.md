@@ -1,7 +1,7 @@
 ---
 title: "Low-Resource Languages Jailbreak GPT-4 | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-02446/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

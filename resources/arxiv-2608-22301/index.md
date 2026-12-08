@@ -1,7 +1,7 @@
 ---
 title: "The Imitator Game: Benchmarking Robot… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-22301/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

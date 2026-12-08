@@ -1,7 +1,7 @@
 ---
 title: "Cognitive computation using neural… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2003-11668/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

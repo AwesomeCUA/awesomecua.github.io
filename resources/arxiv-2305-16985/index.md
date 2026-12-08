@@ -1,7 +1,7 @@
 ---
 title: "Inverse Dynamics Pretraining Learns Good… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-16985/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

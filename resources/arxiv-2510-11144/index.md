@@ -1,7 +1,7 @@
 ---
 title: "$How^{2}$: How to learn from procedural… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-11144/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

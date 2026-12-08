@@ -1,7 +1,7 @@
 ---
 title: "Confident and Wrong: Silent Semantic Failures… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-25764/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

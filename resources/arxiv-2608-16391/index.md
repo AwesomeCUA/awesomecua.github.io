@@ -1,7 +1,7 @@
 ---
 title: "Ventor-QTest: Threat-Model-Driven… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-16391/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

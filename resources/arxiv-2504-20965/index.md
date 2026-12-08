@@ -1,7 +1,7 @@
 ---
 title: "AegisLLM: Scaling Agentic Systems for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2504-20965/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

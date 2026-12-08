@@ -1,0 +1,52 @@
+{
+  "id": "arxiv:2612.08248",
+  "citation-key": "arxiv_2612_08248",
+  "type": "article",
+  "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+  "URL": "https://arxiv.org/abs/2612.08248v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.08248",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.08248",
+    "identifiers": {
+      "arxiv": "2612.08248"
+    },
+    "first_published_at": "2026-12-04",
+    "record_updated_at": "2026-12-04",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "a7af6a93386f5ea684bcdfee786abb355086f1b27b0bb2a732edf81312efa1f3",
+      "submitted_at": "2026-12-04T19:49:16Z",
+      "updated_at": "2026-12-04T19:49:16Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.08248v1"
+    }
+  },
+  "note": "First published: 2026-12-04; Recorded arXiv version: v1; Recorded version updated: 2026-12-04T19:49:16Z.",
+  "author": [
+    {
+      "literal": "Satiyabooshan Murugaboopathy"
+    },
+    {
+      "literal": "Connor T. Jerzak"
+    },
+    {
+      "literal": "Adel Daoud"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        4
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.08248",
+  "genre": "preprint",
+  "version": "1"
+}

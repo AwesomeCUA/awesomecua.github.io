@@ -1,7 +1,7 @@
 ---
 title: "Scalable architecture for trapped-ion quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-01168/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

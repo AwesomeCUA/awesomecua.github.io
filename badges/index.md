@@ -1,7 +1,7 @@
 ---
 title: "Featured resource badges | AwesomeCUA"
 url: https://awesomecua.com/badges/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

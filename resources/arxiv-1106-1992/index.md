@@ -1,7 +1,7 @@
 ---
 title: "Efficient quantum computing using coherent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1106-1992/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

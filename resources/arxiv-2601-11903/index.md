@@ -1,7 +1,7 @@
 ---
 title: "AEMA: Verifiable Evaluation Framework for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-11903/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

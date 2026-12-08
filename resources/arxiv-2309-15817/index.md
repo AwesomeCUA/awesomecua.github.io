@@ -1,7 +1,7 @@
 ---
 title: "Identifying the Risks of LM Agents with an… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2309-15817/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

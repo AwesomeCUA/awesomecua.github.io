@@ -1,7 +1,7 @@
 ---
 title: "Distributed Evolutionary Computation using REST | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1105-4971/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

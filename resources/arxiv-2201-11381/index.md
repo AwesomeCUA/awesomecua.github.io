@@ -1,7 +1,7 @@
 ---
 title: "Gutzwiller wave function on a quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2201-11381/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "An Efficient Framework for Information… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1702-07140/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

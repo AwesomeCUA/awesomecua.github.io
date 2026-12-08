@@ -1,7 +1,7 @@
 ---
 title: "Human-Readable Adversarial Prompts: An… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-16359/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

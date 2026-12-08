@@ -1,14 +1,14 @@
 ---
 title: "AwesomeCUA 数据中心：完整目录、RAG 与论文引用"
 url: https://awesomecua.com/zh/data/
-updated: 2026-12-07
+updated: 2026-12-08
 type: dataset-hub
 lang: zh-CN
 ---
 
 # 下载数据
 
-已审核记录：5,347 · 目录记录待审核：1,346 · 更新：2026-12-07 · [文件清单 JSON](https://awesomecua.com/downloads/manifest.json) · [English](https://awesomecua.com/data/index.md)
+已审核记录：5,347 · 目录记录待审核：1,355 · 更新：2026-12-08 · [文件清单 JSON](https://awesomecua.com/downloads/manifest.json) · [English](https://awesomecua.com/data/index.md)
 
 - [Hugging Face](https://huggingface.co/datasets/TIGER-Lab/AwesomeCUA) · 格式：datasets · 条数：5,347 · 配置：resources · 更新：随扫描
 
@@ -16,43 +16,43 @@ lang: zh-CN
 
 ### 完整目录：3 个文件
 
-- [完整目录](https://awesomecua.com/downloads/catalog.jsonl) · JSONL · 6,693 条资源 · 15.1 MiB · SHA-256：ab6513533a246fa26088cefc08840f111b1572173bf1d8a7e6ace18e4bfd1f87
-- [完整目录 JSON 数组](https://awesomecua.com/data/records.json) · JSON · 6,693 条资源 · 14.4 MiB · SHA-256：5aec68ef34e808908678f95c42ec669f4f910e45709e81e7c44ede80f157c2ab
-- [可查询数据库](https://awesomecua.com/downloads/catalog.sqlite) · SQLite · 6,693 条资源 · 29.7 MiB · SHA-256：7671c88c4338a6b6f4fcddd319b3f593dd20c96c0d8341d469b38d7c8737ee2f
+- [完整目录](https://awesomecua.com/downloads/catalog.jsonl) · JSONL · 6,702 条资源 · 15.1 MiB · SHA-256：a677e5d4f80bacc1d6225f631e8433a84a79eebb9ac2262b5bdfb8a6666e9f7b
+- [完整目录 JSON 数组](https://awesomecua.com/data/records.json) · JSON · 6,702 条资源 · 14.5 MiB · SHA-256：5aca8fe29cb20c0c097f9035357a488b68f76824d06e1b3bb9b3be0c6107424c
+- [可查询数据库](https://awesomecua.com/downloads/catalog.sqlite) · SQLite · 6,702 条资源 · 29.8 MiB · SHA-256：e0c1fb22e01621fd29908558c73eb2f5f4ee3bcc93d8066cc2c2c231bd96559f
 
 ### RAG 文档：3 个文件
 
 - [已审阅检索文档](https://awesomecua.com/downloads/rag-documents.jsonl) · JSONL · 5,347 份文档 · 17.4 MiB · SHA-256：084902b38f61ce58073772070ce6cee461f1e0f47354315d5ed807b21b1542dc
-- [全部检索文档](https://awesomecua.com/downloads/rag-all-records.jsonl) · JSONL · 6,693 份文档 · 21.7 MiB · SHA-256：bb08e50d506b57f5105675f981c87e92b6118106136c013b78a14c40d2643832
-- [RAG 导出清单](https://awesomecua.com/downloads/rag-manifest.json) · JSON · 2 个导出文件 · 958 B · SHA-256：489d578bc9ad877f5a9f3f7b1f64d7b4f708d4d5b4af4b0ca444b87f6cbc81c4
+- [全部检索文档](https://awesomecua.com/downloads/rag-all-records.jsonl) · JSONL · 6,702 份文档 · 21.7 MiB · SHA-256：a49de40aebc847ffc384e8386641b9deee3d31bd6943c72d847168d7ee3af6f8
+- [RAG 导出清单](https://awesomecua.com/downloads/rag-manifest.json) · JSON · 2 个导出文件 · 958 B · SHA-256：a38acf0a39c118c2388df75af92defb1f358a45d1a564c92c3129aeb8e18b019
 
 ### 论文引用：7 个文件
 
 - [已审阅论文引用](https://awesomecua.com/downloads/citations.bib) · BibTeX · 1,718 条引用 · 1.3 MiB · SHA-256：b0046731dea07e63942f7e751ea370cc09e331ecd8cc592e08dcbd4f2c204cad
 - [已审阅论文引用](https://awesomecua.com/downloads/citations.csl.json) · CSL JSON · 1,718 条引用 · 3.1 MiB · SHA-256：ebdb2f45a3f9f0626a9349982a77e8eff38d569a04949e3e4677bdee59b7cb42
-- [全部书目引用](https://awesomecua.com/downloads/citations-all.bib) · BibTeX · 3,064 条引用 · 2.2 MiB · SHA-256：58f2eb8404895a12f1a7c840ec577898899ccc7dc90bf213dabc904b4c2a7043
-- [全部书目引用](https://awesomecua.com/downloads/citations-all.csl.json) · CSL JSON · 3,064 条引用 · 5.6 MiB · SHA-256：3c1e36bcc4724b7892b8a2eac634f12e60b6a63cc76a9e37de53bb0d438461b7
+- [全部书目引用](https://awesomecua.com/downloads/citations-all.bib) · BibTeX · 3,073 条引用 · 2.2 MiB · SHA-256：f1d588b9816eea908ad340d30a9efc5e397b96a07550a694970a4591d36b8d15
+- [全部书目引用](https://awesomecua.com/downloads/citations-all.csl.json) · CSL JSON · 3,073 条引用 · 5.6 MiB · SHA-256：6c52a9ad5135e70fe6df1da7d9945a4201b8ed7a4c787a2253288598e6ef8d90
 - [正式出版版引用](https://awesomecua.com/downloads/publication-citations.bib) · BibTeX · 126 条引用 · 267.3 KiB · SHA-256：8d4c49b534098e3038f34c892f5ccc8ee4b81f171e2de33e01bdecb912ff7040
 - [正式出版版引用](https://awesomecua.com/downloads/publication-citations.csl.json) · CSL JSON · 126 条引用 · 404.8 KiB · SHA-256：77293a6516dfafefef3ea34e355d26590c5aa44975d2cdc62dc6821efb6ff0a2
-- [引用导出清单](https://awesomecua.com/downloads/citations-manifest.json) · JSON · 6 个导出文件 · 3.5 KiB · SHA-256：8ec2df04d4aefa7466879cece9a65217de1acf7adf0cfefcdde5c10aa393dff7
+- [引用导出清单](https://awesomecua.com/downloads/citations-manifest.json) · JSON · 6 个导出文件 · 3.5 KiB · SHA-256：45c4aed4ca79a554eb9178865edd490ca5c47719033748ecc66dbe70cf57cdb3
 
 ### 主题与对比：4 个文件
 
-- [主题子集](https://awesomecua.com/downloads/topics.json) · JSON · 35 个主题 · 628.6 KiB · SHA-256：1c02a13f275b634e73c2eb23b7d6410aee0e8992e850391f4803af37b8b77d8a
+- [主题子集](https://awesomecua.com/downloads/topics.json) · JSON · 35 个主题 · 628.6 KiB · SHA-256：d04e998588b94445823ddb60e2bb168c633605de8d3a1d4eea4c0bdae5af2d42
 - [基准协议](https://awesomecua.com/downloads/benchmarks-profiles.json) · JSON · 94 份规格 · 417.5 KiB · SHA-256：f144cd3b90a0d74b53fd87cc7d66d1e4723895aa81916b738e757bc153374cac
 - [数据集规格](https://awesomecua.com/downloads/datasets-profiles.json) · JSON · 125 份规格 · 489.4 KiB · SHA-256：9d2244781ecda134816efd46ed84dfa7fa5a45d3a2736a92bbeec856006b02e1
 - [已审阅关系](https://awesomecua.com/downloads/relationships.json) · JSON · 1,155 项关系 · 354.0 KiB · SHA-256：725fbe6afda6d43d9d8084c39695ee9ca514b352b31c64eaacde0d4fdb138aa5
 
 ### 来源与审核状态：8 个文件
 
-- [覆盖台账](https://awesomecua.com/downloads/coverage.json) · JSON · 1 份报告 · 491.1 KiB · SHA-256：59801ae5af8897c9ce5626b3d54dcc938dd81d2b33929dd62948af8df1264d2a
+- [覆盖台账](https://awesomecua.com/downloads/coverage.json) · JSON · 1 份报告 · 491.1 KiB · SHA-256：e84fa49c18d8fc62978c3fc5da1717a71ef9aec7422b3130e03dd1e20ef8daa9
 - [扫描来源登记](https://awesomecua.com/downloads/sources.json) · JSON · 104 份发现文档 · 61.5 KiB · SHA-256：9d35eecbcec89f6b35e956a78c7b72bd287c0ff9862a2882584c54b017762d94
 - [范围审阅决定](https://awesomecua.com/downloads/exclusions.json) · JSON · 1,308 项决定 · 1.8 MiB · SHA-256：d41bcb9cd09d8524c7d6279d3d4ccd39915ce9174cbffd33dfffb2086118dabd
-- [原始 arXiv 采集档案](https://awesomecua.com/downloads/arxiv-archive.jsonl) · JSONL · 4,319 条 arXiv 记录 · 8.6 MiB · SHA-256：c861c49331e7ccafe88b3a9931b0d24c25ec4491c94483560b1903f2f2c8572a
+- [原始 arXiv 采集档案](https://awesomecua.com/downloads/arxiv-archive.jsonl) · JSONL · 4,328 条 arXiv 记录 · 8.6 MiB · SHA-256：a44530e108fff8ae402435cab3d1434984c0cb3c30c27be39143736a7e93e547
 - [论文的出版版本](https://awesomecua.com/downloads/publications.jsonl) · JSONL · 127 份出版记录 · 271.1 KiB · SHA-256：81da93605d65100e2839d47eaa4d7b0eb41ff6cf0edfe8db105cc22c8e8687bf
 - [仓库旧地址映射](https://awesomecua.com/downloads/repository-aliases.json) · JSON · 61 个仓库旧标识 · 73.1 KiB · SHA-256：bd464331fc4967dc6054cb595d4a1b6d6055266d565a74f595c7d1ed5b2c5452
 - [GitHub 候选仓库](https://awesomecua.com/downloads/github-candidates.jsonl) · JSONL · 10,252 个仓库 · 27.0 MiB · SHA-256：acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3
-- [候选观察清单](https://awesomecua.com/downloads/github-candidates-manifest.json) · JSON · 1 份报告 · 391.5 KiB · SHA-256：e14202247233042ff800e438f254bd0c0353f34b96bccc1e432ce00f5f6b9a51
+- [候选观察清单](https://awesomecua.com/downloads/github-candidates-manifest.json) · JSON · 1 份报告 · 391.5 KiB · SHA-256：aecbb8f4df3f7627be01c5613808e551863f6481faa724b1b1be057b22792828
 
 ### 文件规范：7 个文件
 
@@ -64,4 +64,4 @@ lang: zh-CN
 - [候选观察记录规范](https://awesomecua.com/schemas/github-candidate-observation.schema.json) · JSON Schema · 1 份规范 · 5.1 KiB · SHA-256：092193106b87ca7f3d9d259232a0f19d603256c7f5c3dafea4f11fd1ab772f24
 - [候选清单规范](https://awesomecua.com/schemas/github-candidate-observation-manifest.schema.json) · JSON Schema · 1 份规范 · 24.6 KiB · SHA-256：f4043c13c780ede7901a13f6a588764e640b0fb4402d8fe0c8748b3673d9a959
 
-源目录 SHA-256：ab6513533a246fa26088cefc08840f111b1572173bf1d8a7e6ace18e4bfd1f87
+源目录 SHA-256：a677e5d4f80bacc1d6225f631e8433a84a79eebb9ac2262b5bdfb8a6666e9f7b

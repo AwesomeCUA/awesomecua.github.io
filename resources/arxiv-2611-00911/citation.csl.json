@@ -1,0 +1,49 @@
+{
+  "id": "arxiv:2611.00911",
+  "citation-key": "arxiv_2611_00911",
+  "type": "article",
+  "title": "CogJev: What System One Decision Models Can and Cannot Do on Cognitive Experiments",
+  "URL": "https://arxiv.org/abs/2611.00911v3",
+  "custom": {
+    "catalog_id": "arxiv:2611.00911",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.00911",
+    "identifiers": {
+      "arxiv": "2611.00911"
+    },
+    "first_published_at": "2026-10-31",
+    "record_updated_at": "2026-12-07",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "e5eabd9b59a8e08a1a7df03f1827761010bf35e95342b01f6435a6e6d96c87b4",
+      "submitted_at": "2026-10-31T13:09:19Z",
+      "updated_at": "2026-12-07T06:10:19Z",
+      "version": 3,
+      "versioned_url": "https://arxiv.org/abs/2611.00911v3"
+    }
+  },
+  "note": "First published: 2026-10-31; Recorded arXiv version: v3; Recorded version updated: 2026-12-07T06:10:19Z.",
+  "author": [
+    {
+      "literal": "Dengzhe Hou"
+    },
+    {
+      "literal": "Kazunori D Yamada"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        31
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.00911",
+  "genre": "preprint",
+  "version": "3"
+}

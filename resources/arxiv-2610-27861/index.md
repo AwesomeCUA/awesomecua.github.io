@@ -1,7 +1,7 @@
 ---
 title: "RoboCasa-Shift: Stage-Aware Robustness… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-27861/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

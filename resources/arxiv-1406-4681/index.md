@@ -1,7 +1,7 @@
 ---
 title: "Crypto multi tenant: an environment of secure… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1406-4681/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---

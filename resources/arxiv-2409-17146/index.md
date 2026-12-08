@@ -1,7 +1,7 @@
 ---
 title: "Molmo and PixMo: Open Weights and Open Data… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2409-17146/
-updated: 2026-12-07
+updated: 2026-12-08
 type: page
 lang: en
 ---
