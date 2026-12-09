@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,361
+- **Records awaiting review**: 1,365
 - **Discovered candidates**: 213
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,29 +27,29 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-09T00:33:06Z
-- **Finished**: 2026-12-09T00:38:13Z
+- **Started**: 2026-12-09T08:21:19Z
+- **Finished**: 2026-12-09T08:26:55Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 5
-- **New candidate identifiers**: 11
+- **New paper metadata**: 4
+- **New candidate identifiers**: 4
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 25
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/48196982124)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/48260012965)
 
 ### Recorded gaps
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
+- 1 GitHub candidate requests have no accepted metadata response.
 
 ## New to the bibliography
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [SecAlign: Defending Against Prompt Injection with Preference Optimization](https://awesomecua.com/resources/arxiv-2410-05451/) · metadata verified
-- [Proc3D: Procedural 3D Generation and Parametric Editing of 3D Shapes with Large Language Models](https://awesomecua.com/resources/arxiv-2601-12234/) · metadata verified
-- [Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation](https://awesomecua.com/resources/arxiv-2602-03045/) · metadata verified
-- [Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks](https://awesomecua.com/resources/arxiv-2612-08202/) · metadata verified
-- [Action Decision Models for Computer Use](https://awesomecua.com/resources/arxiv-2612-11711/) · metadata verified
+- [CADeau: Multimodal Generation of CAD Models from Text and Images](https://awesomecua.com/resources/arxiv-2612-10754/) · metadata verified
+- [When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://awesomecua.com/resources/arxiv-2612-12163/) · metadata verified
+- [PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection](https://awesomecua.com/resources/arxiv-2612-12181/) · metadata verified
+- [WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents](https://awesomecua.com/resources/arxiv-2612-13085/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -63,7 +63,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-09T00:34:24Z · 32 / 32 query windows succeeded · 1,525 distinct identifiers · 3 new candidates.
+2026-12-09T08:22:14Z · 32 / 32 query windows succeeded · 1,527 distinct identifiers · 1 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -89,11 +89,11 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 2 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 1 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
-| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 1 | 80 | success |
+| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |

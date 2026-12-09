@@ -218205,6 +218205,55 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.10754v1",
+    "archive": "arXiv",
+    "archive_location": "2612.10754",
+    "author": [
+      {
+        "literal": "Husam Jubran"
+      },
+      {
+        "literal": "Jürg Alexander Schiffmann"
+      }
+    ],
+    "citation-key": "arxiv_2612_10754",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "89fcc48f7634d792f48252c1914ff188f5fb299d4efa9f7ba8cebc44c4637078",
+        "submitted_at": "2026-12-07T10:09:27Z",
+        "updated_at": "2026-12-07T10:09:27Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.10754v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.10754",
+      "catalog_id": "arxiv:2612.10754",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-07",
+      "identifiers": {
+        "arxiv": "2612.10754"
+      },
+      "record_updated_at": "2026-12-07"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.10754",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T10:09:27Z.",
+    "title": "CADeau: Multimodal Generation of CAD Models from Text and Images",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2612.11116v1",
     "archive": "arXiv",
     "archive_location": "2612.11116",
@@ -218396,6 +218445,198 @@
     },
     "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T18:59:22Z.",
     "title": "Action Decision Models for Computer Use",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.12163v1",
+    "archive": "arXiv",
+    "archive_location": "2612.12163",
+    "author": [
+      {
+        "literal": "Kejing Xia"
+      },
+      {
+        "literal": "Zhenbang Du"
+      },
+      {
+        "literal": "Shenglong Yao"
+      },
+      {
+        "literal": "Lucheng Fu"
+      },
+      {
+        "literal": "Hui Shen"
+      },
+      {
+        "literal": "Xutao Ma"
+      },
+      {
+        "literal": "Lixuan Wei"
+      },
+      {
+        "literal": "Mingzhe Li"
+      },
+      {
+        "literal": "Xiangchi Yuan"
+      },
+      {
+        "literal": "Dachuan Shi"
+      },
+      {
+        "literal": "Qirui Jin"
+      },
+      {
+        "literal": "B. Aditya Prakash"
+      },
+      {
+        "literal": "Wenke Lee"
+      },
+      {
+        "literal": "Renqian Luo"
+      }
+    ],
+    "citation-key": "arxiv_2612_12163",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "dc328302ef13599a4b6f3df5aa1f38c79d62d4ca6e1bf6b1a2d44d70d6bfb161",
+        "submitted_at": "2026-12-07T22:29:49Z",
+        "updated_at": "2026-12-07T22:29:49Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.12163v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.12163",
+      "catalog_id": "arxiv:2612.12163",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-07",
+      "identifiers": {
+        "arxiv": "2612.12163"
+      },
+      "record_updated_at": "2026-12-07"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.12163",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T22:29:49Z.",
+    "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.12181v1",
+    "archive": "arXiv",
+    "archive_location": "2612.12181",
+    "author": [
+      {
+        "literal": "Lingzhi Wang"
+      }
+    ],
+    "citation-key": "arxiv_2612_12181",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "45e0c8ca8db0d35a3270ada857ac1789eccd8e2f6f68894cb617c8fa9e86aed6",
+        "submitted_at": "2026-12-07T22:56:10Z",
+        "updated_at": "2026-12-07T22:56:10Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.12181v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.12181",
+      "catalog_id": "arxiv:2612.12181",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-07",
+      "identifiers": {
+        "arxiv": "2612.12181"
+      },
+      "record_updated_at": "2026-12-07"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.12181",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T22:56:10Z.",
+    "title": "PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.13085v1",
+    "archive": "arXiv",
+    "archive_location": "2612.13085",
+    "author": [
+      {
+        "literal": "Maosheng Qin"
+      },
+      {
+        "literal": "Xinyu Hu"
+      },
+      {
+        "literal": "Jinglei Chen"
+      },
+      {
+        "literal": "Jiexiang Wang"
+      },
+      {
+        "literal": "Sheng Guo"
+      },
+      {
+        "literal": "Haobo Wang"
+      }
+    ],
+    "citation-key": "arxiv_2612_13085",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "7707dbbe2d161a5c19656d6b8e01eb36f38108b50d7a2915c4bf4ce4339859ff",
+        "submitted_at": "2026-12-08T12:37:51Z",
+        "updated_at": "2026-12-08T12:37:51Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.13085v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.13085",
+      "catalog_id": "arxiv:2612.13085",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-08",
+      "identifiers": {
+        "arxiv": "2612.13085"
+      },
+      "record_updated_at": "2026-12-08"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.13085",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-08; Recorded arXiv version: v1; Recorded version updated: 2026-12-08T12:37:51Z.",
+    "title": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
     "type": "article",
     "version": "1"
   },

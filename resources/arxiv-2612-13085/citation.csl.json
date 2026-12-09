@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2612.13085",
+  "citation-key": "arxiv_2612_13085",
+  "type": "article",
+  "title": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
+  "URL": "https://arxiv.org/abs/2612.13085v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.13085",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.13085",
+    "identifiers": {
+      "arxiv": "2612.13085"
+    },
+    "first_published_at": "2026-12-08",
+    "record_updated_at": "2026-12-08",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "7707dbbe2d161a5c19656d6b8e01eb36f38108b50d7a2915c4bf4ce4339859ff",
+      "submitted_at": "2026-12-08T12:37:51Z",
+      "updated_at": "2026-12-08T12:37:51Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.13085v1"
+    }
+  },
+  "note": "First published: 2026-12-08; Recorded arXiv version: v1; Recorded version updated: 2026-12-08T12:37:51Z.",
+  "author": [
+    {
+      "literal": "Maosheng Qin"
+    },
+    {
+      "literal": "Xinyu Hu"
+    },
+    {
+      "literal": "Jinglei Chen"
+    },
+    {
+      "literal": "Jiexiang Wang"
+    },
+    {
+      "literal": "Sheng Guo"
+    },
+    {
+      "literal": "Haobo Wang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        8
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.13085",
+  "genre": "preprint",
+  "version": "1"
+}
