@@ -1,7 +1,7 @@
 ---
 title: "Efficient Optimisation of Physical Reservoir… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2401-14371/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

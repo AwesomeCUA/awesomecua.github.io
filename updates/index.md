@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---
@@ -19,34 +19,37 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,356
-- **Discovered candidates**: 207
+- **Records awaiting review**: 1,361
+- **Discovered candidates**: 213
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
 
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-08T16:16:09Z
-- **Finished**: 2026-12-08T16:21:03Z
+- **Started**: 2026-12-09T00:33:06Z
+- **Finished**: 2026-12-09T00:38:13Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 1
-- **New candidate identifiers**: 1
+- **New paper metadata**: 5
+- **New candidate identifiers**: 11
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 25
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/48103725620)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/48196982124)
 
 ### Recorded gaps
 
-- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
-- 1 GitHub candidate requests have no accepted metadata response.
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
 
 ## New to the bibliography
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [DeFlowCritic: Dense Latent Reward Alignment for Text-to-Image Flow Matching Models](https://awesomecua.com/resources/arxiv-2611-28265/) · metadata verified
+- [SecAlign: Defending Against Prompt Injection with Preference Optimization](https://awesomecua.com/resources/arxiv-2410-05451/) · metadata verified
+- [Proc3D: Procedural 3D Generation and Parametric Editing of 3D Shapes with Large Language Models](https://awesomecua.com/resources/arxiv-2601-12234/) · metadata verified
+- [Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation](https://awesomecua.com/resources/arxiv-2602-03045/) · metadata verified
+- [Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks](https://awesomecua.com/resources/arxiv-2612-08202/) · metadata verified
+- [Action Decision Models for Computer Use](https://awesomecua.com/resources/arxiv-2612-11711/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -60,7 +63,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-08T16:17:14Z · 32 / 32 query windows succeeded · 1,524 distinct identifiers · 1 new candidates.
+2026-12-09T00:34:24Z · 32 / 32 query windows succeeded · 1,525 distinct identifiers · 3 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -82,15 +85,15 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | success |
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | success |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | success |
-| Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 1 | 80 | success |
+| Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | success |
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 2 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
-| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
+| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 1 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |

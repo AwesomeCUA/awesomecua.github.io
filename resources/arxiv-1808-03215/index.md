@@ -1,7 +1,7 @@
 ---
 title: "Scalable Gaussian Process Computations Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1808-03215/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

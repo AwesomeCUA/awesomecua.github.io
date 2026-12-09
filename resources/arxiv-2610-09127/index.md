@@ -1,7 +1,7 @@
 ---
 title: "CADFather: Autonomous CAD Reconstruction… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-09127/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Shaping dynamical neural computations using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-15572/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

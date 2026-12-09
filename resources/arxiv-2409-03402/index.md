@@ -1,7 +1,7 @@
 ---
 title: "Game On: Towards Language Models as RL… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2409-03402/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

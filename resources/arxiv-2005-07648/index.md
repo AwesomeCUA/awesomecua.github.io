@@ -1,7 +1,7 @@
 ---
 title: "Language Conditioned Imitation Learning over… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2005-07648/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

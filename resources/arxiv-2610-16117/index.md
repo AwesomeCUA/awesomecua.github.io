@@ -1,7 +1,7 @@
 ---
 title: "Beyond Perfect Teammates: Multi-Agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-16117/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

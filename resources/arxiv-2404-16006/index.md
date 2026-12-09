@@ -1,7 +1,7 @@
 ---
 title: "MMT-Bench: A Comprehensive Multimodal… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-16006/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

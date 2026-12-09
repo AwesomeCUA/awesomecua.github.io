@@ -1,7 +1,7 @@
 ---
 title: "Prompt Compression in the Wild: Measuring… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-02985/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

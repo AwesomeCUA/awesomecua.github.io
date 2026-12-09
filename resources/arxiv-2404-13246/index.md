@@ -1,7 +1,7 @@
 ---
 title: "ISQA: Informative Factuality Feedback for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-13246/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

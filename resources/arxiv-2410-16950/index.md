@@ -1,7 +1,7 @@
 ---
 title: "Breaking ReAct Agents: Foot-in-the-Door… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-16950/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

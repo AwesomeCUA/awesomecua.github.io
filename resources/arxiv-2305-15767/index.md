@@ -1,7 +1,7 @@
 ---
 title: "A Scalable, Fast and Programmable Neural… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-15767/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

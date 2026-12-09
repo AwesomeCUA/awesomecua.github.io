@@ -1,7 +1,7 @@
 ---
 title: "Repository-Level Prompt Generation for Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2206-12839/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

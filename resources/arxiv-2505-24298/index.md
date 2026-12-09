@@ -1,7 +1,7 @@
 ---
 title: "AReaL: A Large-Scale Asynchronous… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-24298/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

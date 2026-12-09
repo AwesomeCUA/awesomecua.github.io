@@ -1,7 +1,7 @@
 ---
 title: "LLaVA-OneVision: Easy Visual Task Transfer | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2408-03326/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

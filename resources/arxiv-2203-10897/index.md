@@ -1,7 +1,7 @@
 ---
 title: "Unified Multivariate Gaussian Mixture for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2203-10897/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

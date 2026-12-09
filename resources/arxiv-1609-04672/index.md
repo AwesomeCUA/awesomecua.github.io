@@ -1,7 +1,7 @@
 ---
 title: "Analog computing using reflective plasmonic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1609-04672/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

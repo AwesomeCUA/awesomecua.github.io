@@ -1,7 +1,7 @@
 ---
 title: "Bottom-up computation using trees of sublists… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-18528/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

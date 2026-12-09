@@ -1,7 +1,7 @@
 ---
 title: "DyCraft: An Agentic System for Long-Horizon… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-40754/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

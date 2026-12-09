@@ -1,7 +1,7 @@
 ---
 title: "Generating Expressive and Customizable Evals… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-12483/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

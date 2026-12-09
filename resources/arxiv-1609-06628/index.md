@@ -1,7 +1,7 @@
 ---
 title: "Programming quantum computers using 3-D… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1609-06628/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

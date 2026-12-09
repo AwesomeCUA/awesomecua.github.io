@@ -1,7 +1,7 @@
 ---
 title: "Llama 2: Open Foundation and Fine-Tuned Chat… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2307-09288/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

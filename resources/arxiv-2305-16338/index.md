@@ -1,7 +1,7 @@
 ---
 title: "Think Before You Act: Decision Transformers… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-16338/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

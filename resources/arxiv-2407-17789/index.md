@@ -1,7 +1,7 @@
 ---
 title: "Very Large-Scale Multi-Agent Simulation in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-17789/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

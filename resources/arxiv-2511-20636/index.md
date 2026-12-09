@@ -1,7 +1,7 @@
 ---
 title: "Image2Gcode: Image-to-G-code Generation for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-20636/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

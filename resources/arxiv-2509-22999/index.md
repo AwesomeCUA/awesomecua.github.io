@@ -1,7 +1,7 @@
 ---
 title: "Enhanced Hybrid Temporal Computing Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-22999/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

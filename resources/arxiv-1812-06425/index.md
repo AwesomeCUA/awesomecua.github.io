@@ -1,7 +1,7 @@
 ---
 title: "Further Investigation on Classical Multiparty… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1812-06425/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

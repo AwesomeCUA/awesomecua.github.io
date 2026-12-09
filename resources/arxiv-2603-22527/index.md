@@ -1,7 +1,7 @@
 ---
 title: "Learning Sidewalk Autopilot from Multi-Scale… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-22527/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

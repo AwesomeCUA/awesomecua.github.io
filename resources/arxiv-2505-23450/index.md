@@ -1,7 +1,7 @@
 ---
 title: "Agentic Robot: A Brain-Inspired Framework for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-23450/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

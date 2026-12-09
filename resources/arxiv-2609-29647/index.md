@@ -1,7 +1,7 @@
 ---
 title: "AgentKernel: The Trust-Native Agentic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-29647/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

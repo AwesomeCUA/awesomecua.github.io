@@ -1,7 +1,7 @@
 ---
 title: "Orion: A Unified Visual Agent for Multimodal… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-14210/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

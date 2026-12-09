@@ -1,7 +1,7 @@
 ---
 title: "GROOT: Learning to Follow Instructions by… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-08235/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

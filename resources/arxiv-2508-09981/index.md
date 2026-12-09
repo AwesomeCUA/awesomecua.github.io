@@ -1,7 +1,7 @@
 ---
 title: "LLMC+: Benchmarking Vision-Language Model… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2508-09981/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

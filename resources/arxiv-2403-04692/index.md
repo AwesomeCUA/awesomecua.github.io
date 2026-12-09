@@ -1,7 +1,7 @@
 ---
 title: "PixArt-Σ: Weak-to-Strong Training of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-04692/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

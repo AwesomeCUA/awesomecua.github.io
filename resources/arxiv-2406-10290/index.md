@@ -1,7 +1,7 @@
 ---
 title: "MobileAIBench: Benchmarking LLMs and LMMs for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2406-10290/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

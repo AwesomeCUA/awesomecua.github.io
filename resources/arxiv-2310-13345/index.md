@@ -1,7 +1,7 @@
 ---
 title: "An LLM can Fool Itself: A Prompt-Based… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-13345/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

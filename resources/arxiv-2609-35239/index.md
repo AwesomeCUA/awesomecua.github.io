@@ -1,7 +1,7 @@
 ---
 title: "Computational Complexity of Clifford Template… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-35239/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

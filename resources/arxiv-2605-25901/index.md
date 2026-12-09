@@ -1,7 +1,7 @@
 ---
 title: "AgentGrounder: Zero-Shot 3D Visual Pointcloud… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-25901/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

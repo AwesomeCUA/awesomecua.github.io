@@ -1,7 +1,7 @@
 ---
 title: "MRKL Systems: A modular, neuro-symbolic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2205-00445/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Determining eigenstates and thermal states on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1901-07653/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

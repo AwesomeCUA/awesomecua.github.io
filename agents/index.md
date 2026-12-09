@@ -1,7 +1,7 @@
 ---
 title: "Use AwesomeCUA with agents and RAG"
 url: https://awesomecua.com/agents/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

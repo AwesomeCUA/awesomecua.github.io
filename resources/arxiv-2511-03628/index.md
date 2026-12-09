@@ -1,7 +1,7 @@
 ---
 title: "LiveTradeBench: Seeking Real-World Alpha with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-03628/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

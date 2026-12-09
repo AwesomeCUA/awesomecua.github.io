@@ -1,7 +1,7 @@
 ---
 title: "A True Random Number Generator for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2304-08808/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

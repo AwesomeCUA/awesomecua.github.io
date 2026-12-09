@@ -1,7 +1,7 @@
 ---
 title: "BReG-NeXt: Facial Affect Computing Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2004-08495/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Embodied Agent Interface: Benchmarking LLMs… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-07166/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Collecting Larg-Scale Robotic Datasets on a… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2408-00545/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

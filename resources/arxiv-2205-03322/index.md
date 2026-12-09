@@ -1,7 +1,7 @@
 ---
 title: "Private delegated computations using strong… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2205-03322/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

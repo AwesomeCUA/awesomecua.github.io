@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Universal Vulnerability of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2204-05239/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

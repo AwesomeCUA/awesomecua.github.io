@@ -1,7 +1,7 @@
 ---
 title: "Evaluating Real-Time Voice Agents: From… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-30798/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

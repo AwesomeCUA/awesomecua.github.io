@@ -1,7 +1,7 @@
 ---
 title: "G-Memory: Tracing Hierarchical Memory for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-07398/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

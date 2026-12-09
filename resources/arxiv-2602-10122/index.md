@@ -1,7 +1,7 @@
 ---
 title: "A Practical Guide to Agentic AI Transition in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2602-10122/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

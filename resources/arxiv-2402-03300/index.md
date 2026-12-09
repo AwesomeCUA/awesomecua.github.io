@@ -1,7 +1,7 @@
 ---
 title: "DeepSeekMath: Pushing the Limits of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-03300/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

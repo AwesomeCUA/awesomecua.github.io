@@ -1,7 +1,7 @@
 ---
 title: "Predicting Abandonment of Open Source… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-21678/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

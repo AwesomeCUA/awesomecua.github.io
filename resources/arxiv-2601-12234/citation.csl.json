@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2601.12234",
+  "citation-key": "arxiv_2601_12234",
+  "type": "article",
+  "title": "Proc3D: Procedural 3D Generation and Parametric Editing of 3D Shapes with Large Language Models",
+  "URL": "https://arxiv.org/abs/2601.12234v1",
+  "custom": {
+    "catalog_id": "arxiv:2601.12234",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2601.12234",
+    "identifiers": {
+      "arxiv": "2601.12234"
+    },
+    "first_published_at": "2026-01-18",
+    "record_updated_at": "2026-01-18",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "56cbbb164889b0f5c9a68dfd5910721c26c1665f7bc290bad83624029fd9a29b",
+      "submitted_at": "2026-01-18T03:08:08Z",
+      "updated_at": "2026-01-18T03:08:08Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2601.12234v1"
+    }
+  },
+  "note": "First published: 2026-01-18; Recorded arXiv version: v1; Recorded version updated: 2026-01-18T03:08:08Z.",
+  "author": [
+    {
+      "literal": "Fadlullah Raji"
+    },
+    {
+      "literal": "Stefano Petrangeli"
+    },
+    {
+      "literal": "Matheus Gadelha"
+    },
+    {
+      "literal": "Yu Shen"
+    },
+    {
+      "literal": "Uttaran Bhattacharya"
+    },
+    {
+      "literal": "Gang Wu"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        18
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2601.12234",
+  "genre": "preprint",
+  "version": "1"
+}

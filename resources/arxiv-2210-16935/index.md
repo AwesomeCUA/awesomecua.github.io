@@ -1,7 +1,7 @@
 ---
 title: "Scalable and self-correcting photonic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2210-16935/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

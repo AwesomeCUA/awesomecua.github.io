@@ -1,7 +1,7 @@
 ---
 title: "Thought Propagation: An Analogical Approach… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-03965/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

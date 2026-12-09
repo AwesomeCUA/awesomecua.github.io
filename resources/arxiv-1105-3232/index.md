@@ -1,7 +1,7 @@
 ---
 title: "Unleashing the Power of Mobile Cloud… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1105-3232/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

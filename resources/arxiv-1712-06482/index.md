@@ -1,7 +1,7 @@
 ---
 title: "Temporal Analog Optical Computing using an… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1712-06482/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

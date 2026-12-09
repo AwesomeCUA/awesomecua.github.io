@@ -1,7 +1,7 @@
 ---
 title: "A Survey on Large Language Model-based Agents… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-14222/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

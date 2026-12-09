@@ -1,7 +1,7 @@
 ---
 title: "The AI Hippocampus: How Far are We From Human… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-09113/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

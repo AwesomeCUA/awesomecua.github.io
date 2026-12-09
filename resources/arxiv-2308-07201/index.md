@@ -1,7 +1,7 @@
 ---
 title: "ChatEval: Towards Better LLM-based Evaluators… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2308-07201/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

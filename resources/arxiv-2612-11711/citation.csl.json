@@ -1,0 +1,85 @@
+{
+  "id": "arxiv:2612.11711",
+  "citation-key": "arxiv_2612_11711",
+  "type": "article",
+  "title": "Action Decision Models for Computer Use",
+  "URL": "https://arxiv.org/abs/2612.11711v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.11711",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.11711",
+    "identifiers": {
+      "arxiv": "2612.11711"
+    },
+    "first_published_at": "2026-12-07",
+    "record_updated_at": "2026-12-07",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "c8a5844f1bdbef2b158223563134100349662934c12af98fb2c55900ef5dc5a4",
+      "submitted_at": "2026-12-07T18:59:22Z",
+      "updated_at": "2026-12-07T18:59:22Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.11711v1"
+    }
+  },
+  "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T18:59:22Z.",
+  "author": [
+    {
+      "literal": "Zixian Ma"
+    },
+    {
+      "literal": "Piotr Teterwak"
+    },
+    {
+      "literal": "David An"
+    },
+    {
+      "literal": "Jiayuan Yan"
+    },
+    {
+      "literal": "Qijia He"
+    },
+    {
+      "literal": "Xunmei Liu"
+    },
+    {
+      "literal": "Arijit Ray"
+    },
+    {
+      "literal": "Shaoxuan Li"
+    },
+    {
+      "literal": "Linxin Song"
+    },
+    {
+      "literal": "Bryan A. Plummer"
+    },
+    {
+      "literal": "Kate Saenko"
+    },
+    {
+      "literal": "Zihan Wang"
+    },
+    {
+      "literal": "Jason Ren"
+    },
+    {
+      "literal": "Ranjay Krishna"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        7
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.11711",
+  "genre": "preprint",
+  "version": "1"
+}

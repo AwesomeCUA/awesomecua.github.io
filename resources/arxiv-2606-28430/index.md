@@ -1,7 +1,7 @@
 ---
 title: "Building to the Test: Coding Agents Deliver… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-28430/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "TaskBench: Benchmarking Large Language Models… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-18760/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

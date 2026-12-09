@@ -1,7 +1,7 @@
 ---
 title: "Evaluating LLMs on Sequential API Call… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-09481/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Perceive, Reflect, and Plan: Designing LLM… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2408-04168/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

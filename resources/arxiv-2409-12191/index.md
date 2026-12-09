@@ -1,7 +1,7 @@
 ---
 title: "Qwen2-VL: Enhancing Vision-Language Model's… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2409-12191/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

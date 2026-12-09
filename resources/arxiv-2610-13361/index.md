@@ -1,7 +1,7 @@
 ---
 title: "AgentSWE: Can Coding Agents Build the Agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-13361/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

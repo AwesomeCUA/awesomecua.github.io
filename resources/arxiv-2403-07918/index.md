@@ -1,7 +1,7 @@
 ---
 title: "On the Societal Impact of Open Foundation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-07918/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

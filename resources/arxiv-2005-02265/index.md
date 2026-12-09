@@ -1,7 +1,7 @@
 ---
 title: "Predicting atmospheric optical properties for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2005-02265/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

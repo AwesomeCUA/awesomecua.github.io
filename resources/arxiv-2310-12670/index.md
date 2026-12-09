@@ -1,7 +1,7 @@
 ---
 title: "Fault-Tolerant Hybrid-Parallel Training at… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-12670/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

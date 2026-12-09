@@ -1,7 +1,7 @@
 ---
 title: "PolyDepth: Real-time Penetration Depth… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1508-06181/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

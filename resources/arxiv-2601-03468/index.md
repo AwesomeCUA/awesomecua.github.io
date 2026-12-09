@@ -1,7 +1,7 @@
 ---
 title: "Understanding Reward Hacking in Text-to-Image… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-03468/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "A Lightweight Modular Framework for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-13383/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "MIMESIS: Learning User Simulators as Training… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-09484/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

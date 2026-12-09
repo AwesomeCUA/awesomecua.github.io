@@ -1,7 +1,7 @@
 ---
 title: "Linear Layouts: Robust Code Generation of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-23819/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

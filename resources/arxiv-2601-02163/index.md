@@ -1,7 +1,7 @@
 ---
 title: "EverMemOS: A Self-Organizing Memory Operating… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-02163/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

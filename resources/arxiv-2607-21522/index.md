@@ -1,7 +1,7 @@
 ---
 title: "GS-Agent: Creating 4D Physical Worlds With… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-21522/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

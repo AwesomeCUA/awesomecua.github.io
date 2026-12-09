@@ -1,7 +1,7 @@
 ---
 title: "Quantum computing using shortcuts through… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-0804-0272/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

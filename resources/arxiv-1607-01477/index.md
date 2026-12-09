@@ -1,7 +1,7 @@
 ---
 title: "Accelerating eigenvector and pseudospectra… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1607-01477/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

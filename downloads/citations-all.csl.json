@@ -44835,6 +44835,67 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2410.05451v3",
+    "archive": "arXiv",
+    "archive_location": "2410.05451",
+    "author": [
+      {
+        "literal": "Sizhe Chen"
+      },
+      {
+        "literal": "Arman Zharmagambetov"
+      },
+      {
+        "literal": "Saeed Mahloujifar"
+      },
+      {
+        "literal": "Kamalika Chaudhuri"
+      },
+      {
+        "literal": "David Wagner"
+      },
+      {
+        "literal": "Chuan Guo"
+      }
+    ],
+    "citation-key": "arxiv_2410_05451",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "358307dee8163fd07330c30043112491772c0b70927888c0cbf2e456533acf51",
+        "submitted_at": "2024-10-07T19:34:35Z",
+        "updated_at": "2025-07-03T05:45:41Z",
+        "version": 3,
+        "versioned_url": "https://arxiv.org/abs/2410.05451v3"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2410.05451",
+      "catalog_id": "arxiv:2410.05451",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2024-10-07",
+      "identifiers": {
+        "arxiv": "2410.05451"
+      },
+      "record_updated_at": "2025-07-03"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2410.05451",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          7
+        ]
+      ]
+    },
+    "note": "First published: 2024-10-07; Recorded arXiv version: v3; Recorded version updated: 2025-07-03T05:45:41Z.",
+    "title": "SecAlign: Defending Against Prompt Injection with Preference Optimization",
+    "type": "article",
+    "version": "3"
+  },
+  {
     "URL": "https://arxiv.org/abs/2410.05474v1",
     "archive": "arXiv",
     "archive_location": "2410.05474",
@@ -114595,6 +114656,67 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2601.12234v1",
+    "archive": "arXiv",
+    "archive_location": "2601.12234",
+    "author": [
+      {
+        "literal": "Fadlullah Raji"
+      },
+      {
+        "literal": "Stefano Petrangeli"
+      },
+      {
+        "literal": "Matheus Gadelha"
+      },
+      {
+        "literal": "Yu Shen"
+      },
+      {
+        "literal": "Uttaran Bhattacharya"
+      },
+      {
+        "literal": "Gang Wu"
+      }
+    ],
+    "citation-key": "arxiv_2601_12234",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "56cbbb164889b0f5c9a68dfd5910721c26c1665f7bc290bad83624029fd9a29b",
+        "submitted_at": "2026-01-18T03:08:08Z",
+        "updated_at": "2026-01-18T03:08:08Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2601.12234v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2601.12234",
+      "catalog_id": "arxiv:2601.12234",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-01-18",
+      "identifiers": {
+        "arxiv": "2601.12234"
+      },
+      "record_updated_at": "2026-01-18"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2601.12234",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          18
+        ]
+      ]
+    },
+    "note": "First published: 2026-01-18; Recorded arXiv version: v1; Recorded version updated: 2026-01-18T03:08:08Z.",
+    "title": "Proc3D: Procedural 3D Generation and Parametric Editing of 3D Shapes with Large Language Models",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2601.12349v3",
     "archive": "arXiv",
     "archive_location": "2601.12349",
@@ -117984,6 +118106,64 @@
     "title": "Agent Alpha: Tree Search Unifying Generation, Exploration and Evaluation for Computer-Use Agents",
     "type": "article",
     "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2602.03045v2",
+    "archive": "arXiv",
+    "archive_location": "2602.03045",
+    "author": [
+      {
+        "literal": "Bo Yuan"
+      },
+      {
+        "literal": "Zelin Zhao"
+      },
+      {
+        "literal": "Petr Molodyk"
+      },
+      {
+        "literal": "Bin Hu"
+      },
+      {
+        "literal": "Yongxin Chen"
+      }
+    ],
+    "citation-key": "arxiv_2602_03045",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "e336efb3952a247bf75195d1c0ced82d70a915acdf5879a2fe6cb483b8a04261",
+        "submitted_at": "2026-02-03T03:10:27Z",
+        "updated_at": "2026-06-15T22:14:55Z",
+        "version": 2,
+        "versioned_url": "https://arxiv.org/abs/2602.03045v2"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2602.03045",
+      "catalog_id": "arxiv:2602.03045",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-02-03",
+      "identifiers": {
+        "arxiv": "2602.03045"
+      },
+      "record_updated_at": "2026-06-15"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2602.03045",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          3
+        ]
+      ]
+    },
+    "note": "First published: 2026-02-03; Recorded arXiv version: v2; Recorded version updated: 2026-06-15T22:14:55Z.",
+    "title": "Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation",
+    "type": "article",
+    "version": "2"
   },
   {
     "URL": "https://arxiv.org/abs/2602.03117v3",
@@ -217677,6 +217857,79 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.08202v1",
+    "archive": "arXiv",
+    "archive_location": "2612.08202",
+    "author": [
+      {
+        "literal": "Zhenyu Cai"
+      },
+      {
+        "literal": "Tim Chan"
+      },
+      {
+        "literal": "Hamza Jnane"
+      },
+      {
+        "literal": "Richard Meister"
+      },
+      {
+        "literal": "Shaun Pexton"
+      },
+      {
+        "literal": "Adam Siegel"
+      },
+      {
+        "literal": "Armands Strikis"
+      },
+      {
+        "literal": "Zhu Sun"
+      },
+      {
+        "literal": "Thomas R. Bromley"
+      },
+      {
+        "literal": "Simon C. Benjamin"
+      }
+    ],
+    "citation-key": "arxiv_2612_08202",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "9b6e69392da2b71cb5792cbda05625e2ae5605560a7bd54c441d77548dfde003",
+        "submitted_at": "2026-12-04T19:00:05Z",
+        "updated_at": "2026-12-04T19:00:05Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.08202v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.08202",
+      "catalog_id": "arxiv:2612.08202",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-04",
+      "identifiers": {
+        "arxiv": "2612.08202"
+      },
+      "record_updated_at": "2026-12-04"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.08202",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-04; Recorded arXiv version: v1; Recorded version updated: 2026-12-04T19:00:05Z.",
+    "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2612.08248v1",
     "archive": "arXiv",
     "archive_location": "2612.08248",
@@ -218058,6 +218311,91 @@
     },
     "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T18:18:53Z.",
     "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.11711v1",
+    "archive": "arXiv",
+    "archive_location": "2612.11711",
+    "author": [
+      {
+        "literal": "Zixian Ma"
+      },
+      {
+        "literal": "Piotr Teterwak"
+      },
+      {
+        "literal": "David An"
+      },
+      {
+        "literal": "Jiayuan Yan"
+      },
+      {
+        "literal": "Qijia He"
+      },
+      {
+        "literal": "Xunmei Liu"
+      },
+      {
+        "literal": "Arijit Ray"
+      },
+      {
+        "literal": "Shaoxuan Li"
+      },
+      {
+        "literal": "Linxin Song"
+      },
+      {
+        "literal": "Bryan A. Plummer"
+      },
+      {
+        "literal": "Kate Saenko"
+      },
+      {
+        "literal": "Zihan Wang"
+      },
+      {
+        "literal": "Jason Ren"
+      },
+      {
+        "literal": "Ranjay Krishna"
+      }
+    ],
+    "citation-key": "arxiv_2612_11711",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "c8a5844f1bdbef2b158223563134100349662934c12af98fb2c55900ef5dc5a4",
+        "submitted_at": "2026-12-07T18:59:22Z",
+        "updated_at": "2026-12-07T18:59:22Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.11711v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.11711",
+      "catalog_id": "arxiv:2612.11711",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-07",
+      "identifiers": {
+        "arxiv": "2612.11711"
+      },
+      "record_updated_at": "2026-12-07"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.11711",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T18:59:22Z.",
+    "title": "Action Decision Models for Computer Use",
     "type": "article",
     "version": "1"
   },

@@ -1,7 +1,7 @@
 ---
 title: "From 2D Document Interactions into Immersive… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2411-11145/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

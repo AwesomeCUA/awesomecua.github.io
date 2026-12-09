@@ -1,7 +1,7 @@
 ---
 title: "LLaVA-UHD v4: What Makes Efficient Visual… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-08985/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

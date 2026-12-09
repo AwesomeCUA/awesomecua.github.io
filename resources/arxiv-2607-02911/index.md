@@ -1,7 +1,7 @@
 ---
 title: "CoACT: Action-Preserving Observation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-02911/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

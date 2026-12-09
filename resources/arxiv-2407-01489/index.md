@@ -1,7 +1,7 @@
 ---
 title: "Agentless: Demystifying LLM-based Software… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-01489/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

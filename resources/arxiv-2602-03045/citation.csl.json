@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2602.03045",
+  "citation-key": "arxiv_2602_03045",
+  "type": "article",
+  "title": "Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation",
+  "URL": "https://arxiv.org/abs/2602.03045v2",
+  "custom": {
+    "catalog_id": "arxiv:2602.03045",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2602.03045",
+    "identifiers": {
+      "arxiv": "2602.03045"
+    },
+    "first_published_at": "2026-02-03",
+    "record_updated_at": "2026-06-15",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "e336efb3952a247bf75195d1c0ced82d70a915acdf5879a2fe6cb483b8a04261",
+      "submitted_at": "2026-02-03T03:10:27Z",
+      "updated_at": "2026-06-15T22:14:55Z",
+      "version": 2,
+      "versioned_url": "https://arxiv.org/abs/2602.03045v2"
+    }
+  },
+  "note": "First published: 2026-02-03; Recorded arXiv version: v2; Recorded version updated: 2026-06-15T22:14:55Z.",
+  "author": [
+    {
+      "literal": "Bo Yuan"
+    },
+    {
+      "literal": "Zelin Zhao"
+    },
+    {
+      "literal": "Petr Molodyk"
+    },
+    {
+      "literal": "Bin Hu"
+    },
+    {
+      "literal": "Yongxin Chen"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        3
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2602.03045",
+  "genre": "preprint",
+  "version": "2"
+}

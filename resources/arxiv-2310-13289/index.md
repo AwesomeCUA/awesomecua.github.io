@@ -1,7 +1,7 @@
 ---
 title: "SALMONN: Towards Generic Hearing Abilities… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-13289/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

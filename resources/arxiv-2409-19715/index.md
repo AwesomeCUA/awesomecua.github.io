@@ -1,7 +1,7 @@
 ---
 title: "Coffee-Gym: An Environment for Evaluating and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2409-19715/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

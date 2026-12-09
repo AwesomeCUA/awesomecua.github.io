@@ -1,7 +1,7 @@
 ---
 title: "Plan-and-Solve Prompting: Improving Zero-Shot… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-04091/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

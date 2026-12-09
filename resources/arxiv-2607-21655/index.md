@@ -1,7 +1,7 @@
 ---
 title: "Progress Reward Modeling for Robotic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-21655/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

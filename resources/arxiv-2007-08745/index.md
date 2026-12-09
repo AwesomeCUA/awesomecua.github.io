@@ -1,7 +1,7 @@
 ---
 title: "Backdoor Learning: A Survey | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2007-08745/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

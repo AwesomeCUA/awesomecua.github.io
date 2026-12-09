@@ -1,7 +1,7 @@
 ---
 title: "DataStates-LLM: Scalable Checkpointing for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-16956/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

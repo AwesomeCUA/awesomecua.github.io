@@ -1,7 +1,7 @@
 ---
 title: "MemR$^3$: Memory Retrieval via Reflective… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2512-20237/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

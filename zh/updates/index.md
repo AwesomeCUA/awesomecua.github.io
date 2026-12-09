@@ -1,7 +1,7 @@
 ---
 title: "扫描动态 | AwesomeCUA"
 url: https://awesomecua.com/zh/updates/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: zh-CN
 ---
@@ -19,34 +19,37 @@ lang: zh-CN
 
 - **已审阅的论文与综述**: 1,718
 - **其他已审阅资源**: 3,629
-- **待审阅记录**: 1,356
-- **已发现候选**: 207
+- **待审阅记录**: 1,361
+- **已发现候选**: 213
 
 这些数量包含下方扫描之后完成的编辑工作。[浏览已审阅的研究](https://awesomecua.com/zh/papers/)或[查看完整覆盖情况](https://awesomecua.com/zh/coverage/)。
 
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-08T16:16:09Z
-- **结束**: 2026-12-08T16:21:03Z
+- **开始**: 2026-12-09T00:33:06Z
+- **结束**: 2026-12-09T00:38:13Z
 - **成功获取的发现文档**: 103 / 103
-- **新增论文元数据**: 1
-- **新增候选标识**: 1
+- **新增论文元数据**: 5
+- **新增候选标识**: 11
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 25
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/48103725620)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/48196982124)
 
 ### 记录的缺口
 
-- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
-- 1 GitHub candidate requests have no accepted metadata response.
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
 
 ## 新加入书目的记录
 
 以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
 
-- [DeFlowCritic: Dense Latent Reward Alignment for Text-to-Image Flow Matching Models](https://awesomecua.com/resources/arxiv-2611-28265/) · 元数据已核实
+- [SecAlign: Defending Against Prompt Injection with Preference Optimization](https://awesomecua.com/resources/arxiv-2410-05451/) · 元数据已核实
+- [Proc3D: Procedural 3D Generation and Parametric Editing of 3D Shapes with Large Language Models](https://awesomecua.com/resources/arxiv-2601-12234/) · 元数据已核实
+- [Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation](https://awesomecua.com/resources/arxiv-2602-03045/) · 元数据已核实
+- [Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks](https://awesomecua.com/resources/arxiv-2612-08202/) · 元数据已核实
+- [Action Decision Models for Computer Use](https://awesomecua.com/resources/arxiv-2612-11711/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -60,7 +63,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-08T16:17:14Z · 32 / 32 个查询窗口成功 · 1,524 个不重复标识 · 1 个新候选。
+2026-12-09T00:34:24Z · 32 / 32 个查询窗口成功 · 1,525 个不重复标识 · 3 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -82,15 +85,15 @@ lang: zh-CN
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | 成功 |
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | 成功 |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | 成功 |
-| Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 1 | 80 | 成功 |
+| Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | 成功 |
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | 成功 |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | 成功 |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | 成功 |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | 成功 |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 2 | 80 | 成功 |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | 成功 |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | 成功 |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | 成功 |
-| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | 成功 |
+| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 1 | 80 | 成功 |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | 成功 |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | 成功 |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | 成功 |

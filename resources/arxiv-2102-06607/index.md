@@ -1,7 +1,7 @@
 ---
 title: "Intelligent Software Web Agents: A Gap Analysis | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2102-06607/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

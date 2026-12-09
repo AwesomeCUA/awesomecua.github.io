@@ -1,7 +1,7 @@
 ---
 title: "Don't Make Models Guess Security and Safety… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-15579/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

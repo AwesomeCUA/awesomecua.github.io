@@ -1,7 +1,7 @@
 ---
 title: "Prompt Infection: LLM-to-LLM Prompt Injection… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-07283/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

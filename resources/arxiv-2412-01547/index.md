@@ -1,7 +1,7 @@
 ---
 title: "Improved Large Language Model Jailbreak… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-01547/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

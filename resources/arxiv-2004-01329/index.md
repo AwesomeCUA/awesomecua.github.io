@@ -1,7 +1,7 @@
 ---
 title: "How to Compute Using Quantum Walks | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2004-01329/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

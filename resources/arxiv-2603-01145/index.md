@@ -1,7 +1,7 @@
 ---
 title: "AutoSkill: Experience-Driven Lifelong… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-01145/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

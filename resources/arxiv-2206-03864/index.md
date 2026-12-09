@@ -1,7 +1,7 @@
 ---
 title: "Discontinuity Computing using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2206-03864/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

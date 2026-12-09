@@ -1,7 +1,7 @@
 ---
 title: "Agent^2 RL-Bench: Can LLM Agents Engineer… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-10547/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

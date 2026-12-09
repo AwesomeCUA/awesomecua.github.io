@@ -1,7 +1,7 @@
 ---
 title: "Towards Robust Prompts on Vision-Language… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2304-08479/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

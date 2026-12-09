@@ -1,7 +1,7 @@
 ---
 title: "Large Language Models can be Guided to Evade… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-10847/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

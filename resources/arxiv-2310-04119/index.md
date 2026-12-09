@@ -1,7 +1,7 @@
 ---
 title: "Quantum computing using floating electrons on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-04119/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---

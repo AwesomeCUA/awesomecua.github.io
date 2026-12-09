@@ -1,7 +1,7 @@
 ---
 title: "Training Leaves Traces: Centered Residual… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-14929/
-updated: 2026-12-08
+updated: 2026-12-09
 type: page
 lang: en
 ---
