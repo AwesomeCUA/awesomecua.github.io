@@ -1,7 +1,7 @@
 ---
 title: "Tensor Trust: Interpretable Prompt Injection… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-01011/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "InterMimic: Towards Universal Whole-Body… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-20390/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

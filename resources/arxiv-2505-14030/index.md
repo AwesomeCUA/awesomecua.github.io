@@ -1,7 +1,7 @@
 ---
 title: "AutoBio: A Simulation and Benchmark for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-14030/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "CALICO: Self-Supervised Camera-LiDAR… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2306-00349/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Are We There Yet? Exploring the Capabilities… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-25084/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

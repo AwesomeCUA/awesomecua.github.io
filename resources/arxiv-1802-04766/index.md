@@ -1,7 +1,7 @@
 ---
 title: "SNC: A Cloud Service Platform for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1802-04766/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

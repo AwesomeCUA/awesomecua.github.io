@@ -1,7 +1,7 @@
 ---
 title: "Multifunctional synaptic learning and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-11992/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

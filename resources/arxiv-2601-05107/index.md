@@ -1,7 +1,7 @@
 ---
 title: "Controllable Memory Usage: Balancing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-05107/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "VFRTok: Variable Frame Rates Video Tokenizer… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-12053/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

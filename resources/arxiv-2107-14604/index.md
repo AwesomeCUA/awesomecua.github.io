@@ -1,7 +1,7 @@
 ---
 title: "Three-Dimensional Data-Driven Magnetostatic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2107-14604/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

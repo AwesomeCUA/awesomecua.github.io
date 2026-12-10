@@ -1,7 +1,7 @@
 ---
 title: "Gesture recognition with Brownian reservoir… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-01877/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

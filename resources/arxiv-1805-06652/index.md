@@ -1,7 +1,7 @@
 ---
 title: "Affective computing using speech and eye… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1805-06652/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

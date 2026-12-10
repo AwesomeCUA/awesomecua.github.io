@@ -1,7 +1,7 @@
 ---
 title: "ContinuityBench: A Benchmark and Systems… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-15899/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---
@@ -19,23 +19,23 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,629
-- **Records awaiting review**: 1,366
-- **Discovered candidates**: 214
+- **Records awaiting review**: 1,367
+- **Discovered candidates**: 217
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
 
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-09T16:18:31Z
-- **Finished**: 2026-12-09T16:24:38Z
+- **Started**: 2026-12-10T00:38:34Z
+- **Finished**: 2026-12-10T00:42:40Z
 - **Discovery documents fetched**: 103 / 103
 - **New paper metadata**: 1
-- **New candidate identifiers**: 2
+- **New candidate identifiers**: 4
 - **Reviewed papers at scan completion**: 1718
-- **Pending metadata changes**: 25
+- **Pending metadata changes**: 26
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/48347274760)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/48441488805)
 
 ### Recorded gaps
 
@@ -46,7 +46,7 @@ These counts include editorial work completed after the scan below. [Browse revi
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots](https://awesomecua.com/resources/arxiv-2612-09713/) · metadata verified
+- [IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models](https://awesomecua.com/resources/arxiv-2612-13160/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -60,7 +60,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-09T16:19:39Z · 32 / 32 query windows succeeded · 1,528 distinct identifiers · 1 new candidates.
+2026-12-10T00:39:41Z · 32 / 32 query windows succeeded · 1,528 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -90,7 +90,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
-| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 1 | 80 | success |
+| Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |

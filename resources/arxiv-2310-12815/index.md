@@ -1,7 +1,7 @@
 ---
 title: "Formalizing and Benchmarking Prompt Injection… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-12815/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

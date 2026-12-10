@@ -1,7 +1,7 @@
 ---
 title: "Assessing Automated Prompt Injection Attacks… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-10525/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

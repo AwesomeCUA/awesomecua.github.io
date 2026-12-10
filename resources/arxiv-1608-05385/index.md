@@ -1,7 +1,7 @@
 ---
 title: "Regularization of radial solutions of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1608-05385/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

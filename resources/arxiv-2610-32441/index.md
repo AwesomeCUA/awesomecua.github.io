@@ -1,7 +1,7 @@
 ---
 title: "SCI-AGENT-EXAM: Benchmarking Agents on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-32441/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

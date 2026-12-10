@@ -1,7 +1,7 @@
 ---
 title: "Impact of finite squeezing on near-term… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-15955/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

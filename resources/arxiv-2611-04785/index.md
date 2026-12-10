@@ -1,7 +1,7 @@
 ---
 title: "Kierston & KierstonBench: Simulation of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2611-04785/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

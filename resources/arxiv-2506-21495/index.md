@@ -1,7 +1,7 @@
 ---
 title: "Bridging Offline and Online Reinforcement… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-21495/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

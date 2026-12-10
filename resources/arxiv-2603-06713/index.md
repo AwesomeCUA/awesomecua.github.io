@@ -1,7 +1,7 @@
 ---
 title: "Scaling Agentic Capabilities, Not Context… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-06713/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

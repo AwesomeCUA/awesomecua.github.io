@@ -1,7 +1,7 @@
 ---
 title: "MESA meets MURaM: Surface effects in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1606-02713/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

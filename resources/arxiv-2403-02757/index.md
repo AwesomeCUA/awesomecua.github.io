@@ -1,7 +1,7 @@
 ---
 title: "In-Memory Learning: A Declarative Learning… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-02757/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

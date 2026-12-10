@@ -1,7 +1,7 @@
 ---
 title: "Closing the Expression Gap in LLM… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-27410/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

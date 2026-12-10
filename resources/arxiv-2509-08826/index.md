@@ -1,7 +1,7 @@
 ---
 title: "RewardDance: Reward Scaling in Visual… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-08826/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

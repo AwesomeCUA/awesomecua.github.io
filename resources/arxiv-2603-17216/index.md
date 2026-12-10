@@ -1,7 +1,7 @@
 ---
 title: "ML-AutoResearch: Training Machine Learning… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-17216/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

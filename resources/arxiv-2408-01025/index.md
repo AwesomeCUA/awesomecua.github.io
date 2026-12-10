@@ -1,7 +1,7 @@
 ---
 title: "CALA-$n$: A Quantum Library for Realizing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2408-01025/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

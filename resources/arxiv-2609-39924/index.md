@@ -1,7 +1,7 @@
 ---
 title: "CoVisco: Codec-Native Vision Encoder with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-39924/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

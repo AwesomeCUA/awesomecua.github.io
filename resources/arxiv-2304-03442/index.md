@@ -1,7 +1,7 @@
 ---
 title: "Generative Agents: Interactive Simulacra of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2304-03442/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

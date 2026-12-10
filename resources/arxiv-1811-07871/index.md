@@ -1,7 +1,7 @@
 ---
 title: "Scalable agent alignment via reward modeling… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1811-07871/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

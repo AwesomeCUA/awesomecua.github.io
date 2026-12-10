@@ -1,7 +1,7 @@
 ---
 title: "A Safety and Security Framework for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-21990/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

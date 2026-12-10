@@ -1,7 +1,7 @@
 ---
 title: "FlowBench: Revisiting and Benchmarking… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2406-14884/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

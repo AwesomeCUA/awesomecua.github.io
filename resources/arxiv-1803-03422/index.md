@@ -1,7 +1,7 @@
 ---
 title: "MOSQUITO: Covert Ultrasonic Transmissions… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1803-03422/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

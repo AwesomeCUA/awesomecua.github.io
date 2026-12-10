@@ -1,7 +1,7 @@
 ---
 title: "ILION: Deterministic Pre-Execution Safety… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-13247/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

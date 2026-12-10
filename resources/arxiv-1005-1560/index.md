@@ -1,7 +1,7 @@
 ---
 title: "Computation using Noise-based Logic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1005-1560/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

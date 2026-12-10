@@ -1,7 +1,7 @@
 ---
 title: "Just Ask: Curious Code Agents Reveal System… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-21233/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

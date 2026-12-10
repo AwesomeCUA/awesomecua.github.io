@@ -1,7 +1,7 @@
 ---
 title: "Gandalf the Red: Adaptive Security for LLMs | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2501-07927/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

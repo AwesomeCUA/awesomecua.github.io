@@ -1,7 +1,7 @@
 ---
 title: "Energy-Efficient Edge-Facilitated Wireless… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1903-02294/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

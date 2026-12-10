@@ -1,7 +1,7 @@
 ---
 title: "Blind Backdoors in Deep Learning Models | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2005-03823/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

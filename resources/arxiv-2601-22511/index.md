@@ -1,7 +1,7 @@
 ---
 title: "Mock Worlds, Real Skills: Building Small… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-22511/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

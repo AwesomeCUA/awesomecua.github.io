@@ -1,7 +1,7 @@
 ---
 title: "Sufficient condition for universal quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2309-07820/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

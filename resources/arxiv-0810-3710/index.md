@@ -1,7 +1,7 @@
 ---
 title: "Insights into classical irreversible… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-0810-3710/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

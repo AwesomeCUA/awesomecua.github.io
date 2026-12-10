@@ -1,7 +1,7 @@
 ---
 title: "PARCEL: Pool-Anchored Resampling with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-30126/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

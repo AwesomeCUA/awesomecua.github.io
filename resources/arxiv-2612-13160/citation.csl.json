@@ -1,0 +1,52 @@
+{
+  "id": "arxiv:2612.13160",
+  "citation-key": "arxiv_2612_13160",
+  "type": "article",
+  "title": "IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models",
+  "URL": "https://arxiv.org/abs/2612.13160v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.13160",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.13160",
+    "identifiers": {
+      "arxiv": "2612.13160"
+    },
+    "first_published_at": "2026-12-08",
+    "record_updated_at": "2026-12-08",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "e0bf00fad31e2d2aa8336dc32aa6f9d6bdecb61bafeab34b77a5f4e50292e7dd",
+      "submitted_at": "2026-12-08T13:24:55Z",
+      "updated_at": "2026-12-08T13:24:55Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.13160v1"
+    }
+  },
+  "note": "First published: 2026-12-08; Recorded arXiv version: v1; Recorded version updated: 2026-12-08T13:24:55Z.",
+  "author": [
+    {
+      "literal": "Yirui Zhan"
+    },
+    {
+      "literal": "Ji Deng"
+    },
+    {
+      "literal": "Jun Gao"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        8
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.13160",
+  "genre": "preprint",
+  "version": "1"
+}

@@ -1,7 +1,7 @@
 ---
 title: "RECAP: A Resource-Efficient Method for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-15331/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

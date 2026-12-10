@@ -1,7 +1,7 @@
 ---
 title: "Bounds on mean energy in the… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1802-08240/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

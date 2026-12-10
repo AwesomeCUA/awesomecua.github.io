@@ -1,7 +1,7 @@
 ---
 title: "VoLo: A Physical Orchestrator for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-07723/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

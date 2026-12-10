@@ -1,7 +1,7 @@
 ---
 title: "Photonic neuromorphic computing using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2112-08086/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Seeing, Listening, Remembering, and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2508-09736/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

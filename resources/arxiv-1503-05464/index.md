@@ -1,7 +1,7 @@
 ---
 title: "A distributed-memory package for dense… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1503-05464/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

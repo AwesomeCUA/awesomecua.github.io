@@ -1,7 +1,7 @@
 ---
 title: "Computing Using Shallow NV-Center Charges in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-17083/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

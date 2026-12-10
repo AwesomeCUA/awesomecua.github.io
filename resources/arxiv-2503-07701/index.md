@@ -1,7 +1,7 @@
 ---
 title: "Automated Benchmark Generation for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-07701/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

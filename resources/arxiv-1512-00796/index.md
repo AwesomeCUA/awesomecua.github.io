@@ -1,7 +1,7 @@
 ---
 title: "Designing a Million-Qubit Quantum Computer… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1512-00796/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

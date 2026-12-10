@@ -1,7 +1,7 @@
 ---
 title: "FlowBank: Query-Adaptive Agentic Workflows… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-11290/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

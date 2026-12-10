@@ -1,7 +1,7 @@
 ---
 title: "Simulating collider physics on quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2102-05044/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

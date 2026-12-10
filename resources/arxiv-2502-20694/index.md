@@ -1,7 +1,7 @@
 ---
 title: "WorldModelBench: Judging Video Generation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-20694/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

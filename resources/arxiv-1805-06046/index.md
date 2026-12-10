@@ -1,7 +1,7 @@
 ---
 title: "Coded Iterative Computing using Substitute… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1805-06046/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

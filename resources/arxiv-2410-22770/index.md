@@ -1,7 +1,7 @@
 ---
 title: "InjecGuard: Benchmarking and Mitigating… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-22770/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

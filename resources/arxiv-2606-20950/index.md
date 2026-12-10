@@ -1,7 +1,7 @@
 ---
 title: "Power Systems Agent Benchmark: Executable… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-20950/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "The Quantum Abacus: Analog Computing using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1802-08303/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

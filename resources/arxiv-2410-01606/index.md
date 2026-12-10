@@ -1,7 +1,7 @@
 ---
 title: "Automated Red Teaming with GOAT: the… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-01606/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

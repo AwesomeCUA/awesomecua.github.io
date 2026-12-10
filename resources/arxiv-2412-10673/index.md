@@ -1,7 +1,7 @@
 ---
 title: "Proposing and solving olympiad geometry with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-10673/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

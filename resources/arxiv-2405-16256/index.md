@@ -1,7 +1,7 @@
 ---
 title: "HETHUB: A Distributed Training System with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2405-16256/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

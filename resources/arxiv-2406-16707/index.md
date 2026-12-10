@@ -1,7 +1,7 @@
 ---
 title: "Probabilistic Subgoal Representations for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2406-16707/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

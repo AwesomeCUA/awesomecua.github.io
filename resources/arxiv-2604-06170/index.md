@@ -1,7 +1,7 @@
 ---
 title: "Paper Circle: An Open-source Multi-agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-06170/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

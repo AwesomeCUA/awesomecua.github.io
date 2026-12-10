@@ -1,7 +1,7 @@
 ---
 title: "Still There, No Longer Seen: Exposing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2609-35002/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

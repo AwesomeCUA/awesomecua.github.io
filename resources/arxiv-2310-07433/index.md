@@ -1,7 +1,7 @@
 ---
 title: "Imitation Learning from Observation with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-07433/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

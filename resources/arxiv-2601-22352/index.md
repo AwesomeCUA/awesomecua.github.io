@@ -1,7 +1,7 @@
 ---
 title: "Recoverability Has a Law: The ERR Measure for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-22352/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

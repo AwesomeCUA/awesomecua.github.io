@@ -1,7 +1,7 @@
 ---
 title: "Towards Evaluation of Implicit Software World… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-27406/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

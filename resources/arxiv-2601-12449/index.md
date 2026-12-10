@@ -1,7 +1,7 @@
 ---
 title: "AgenTRIM: Tool Risk Mitigation for Agentic AI | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-12449/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

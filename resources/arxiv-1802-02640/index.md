@@ -1,7 +1,7 @@
 ---
 title: "Minimizing Latency for Secure Coded Computing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1802-02640/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "EmeraldMind: A Knowledge Graph-Augmented… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2512-11506/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---

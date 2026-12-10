@@ -1,7 +1,7 @@
 ---
 title: "Parallel photonic reservoir computing using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1612-08606/
-updated: 2026-12-09
+updated: 2026-12-10
 type: page
 lang: en
 ---
