@@ -1,7 +1,7 @@
 ---
 title: "Computer-Use 主题目录 | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---

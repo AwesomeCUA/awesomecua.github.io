@@ -1,7 +1,7 @@
 ---
 title: "Computer-use research topics | AwesomeCUA"
 url: https://awesomecua.com/topics/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---

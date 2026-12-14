@@ -18,7 +18,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 ## Current published catalog
 
 - **Reviewed papers and surveys**: 1,718
-- **Other reviewed resources**: 3,629
+- **Other reviewed resources**: 3,630
 - **Records awaiting review**: 1,367
 - **Discovered candidates**: 217
 

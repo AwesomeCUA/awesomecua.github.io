@@ -1,7 +1,7 @@
 ---
 title: "自我反思：Computer-Use 研究与资源（第 2 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/self-reflection/page/2/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---

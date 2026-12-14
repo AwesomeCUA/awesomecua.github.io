@@ -12489,6 +12489,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesomecua.com/resources/github-openixclab-coda/" />
   </url>
   <url>
+    <loc>https://awesomecua.com/resources/github-openlair-openskill/</loc>
+    <lastmod>2026-12-09T05:34:00Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomecua.com/resources/github-openlair-openskill/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomecua.com/zh/resources/github-openlair-openskill/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://awesomecua.com/resources/github-openlair-openskill/" />
+  </url>
+  <url>
     <loc>https://awesomecua.com/resources/github-openminis-openminis/</loc>
     <lastmod>2026-11-09T19:56:41Z</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomecua.com/resources/github-openminis-openminis/" />
@@ -37890,6 +37897,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomecua.com/resources/github-openixclab-coda/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomecua.com/zh/resources/github-openixclab-coda/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesomecua.com/resources/github-openixclab-coda/" />
+  </url>
+  <url>
+    <loc>https://awesomecua.com/zh/resources/github-openlair-openskill/</loc>
+    <lastmod>2026-12-09T05:34:00Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomecua.com/resources/github-openlair-openskill/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomecua.com/zh/resources/github-openlair-openskill/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://awesomecua.com/resources/github-openlair-openskill/" />
   </url>
   <url>
     <loc>https://awesomecua.com/zh/resources/github-openminis-openminis/</loc>

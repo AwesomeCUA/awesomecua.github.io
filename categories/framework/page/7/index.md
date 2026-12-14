@@ -1,7 +1,7 @@
 ---
 title: "Computer-use agent frameworks, page 7 | AwesomeCUA"
 url: https://awesomecua.com/categories/framework/page/7/
-updated: 2026-11-10
+updated: 2026-12-09
 type: category
 lang: en
 ---
@@ -12,6 +12,7 @@ HTML page: https://awesomecua.com/categories/framework/page/7/
 
 Full category annotations: https://awesomecua.com/categories/framework/index.md
 
+- [TEX (tex-browse-use)](https://awesomecua.com/resources/github-hanzmaulwurf-tex-browse-use/)
 - [THEIA Computer Use](https://awesomecua.com/resources/github-tree-ind-theia-ui-computer-use/)
 - [Threadline WebMCP](https://awesomecua.com/resources/github-jameswirths-threadline/)
 - [TideSurf](https://awesomecua.com/resources/github-tidesurf-core/)

@@ -1,7 +1,7 @@
 ---
 title: "沙箱：Computer-Use 研究与资源（第 6 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/sandbox/page/6/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---
@@ -13,6 +13,7 @@ HTML 页面：https://awesomecua.com/zh/topics/sandbox/page/6/
 完整列表：https://awesomecua.com/zh/topics/sandbox/index.md
 
 - [OpenMobile-2 extended Android AVDs](https://awesomecua.com/zh/resources/url-f039da43799772645c92/)
+- [OpenSkill](https://awesomecua.com/zh/resources/github-openlair-openskill/)
 - [Orbit UI](https://awesomecua.com/zh/resources/github-aadya940-orbit-ui/)
 - [Orchard-Agentic](https://awesomecua.com/zh/resources/github-microsoft-orchard-agentic/)
 - [orion-vm-arm](https://awesomecua.com/zh/resources/url-7e2e6225864f97b5238c/)
@@ -71,4 +72,3 @@ HTML 页面：https://awesomecua.com/zh/topics/sandbox/page/6/
 - [Trope CUA](https://awesomecua.com/zh/resources/github-tropeai-trope-cua/)
 - [Twiko](https://awesomecua.com/zh/resources/github-ezocomp118-source-twiko/)
 - [Undetectable Browser MCP Server](https://awesomecua.com/zh/resources/github-undetectable-io-undetectable-browser-mcp/)
-- [Unraid Camofox Stealth Browser](https://awesomecua.com/zh/resources/github-mircoblitz-unraid-camofox-stealth-browser/)

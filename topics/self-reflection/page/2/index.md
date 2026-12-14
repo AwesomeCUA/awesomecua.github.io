@@ -1,7 +1,7 @@
 ---
 title: "Self-reflection — computer-use research, page 2 | AwesomeCUA"
 url: https://awesomecua.com/topics/self-reflection/page/2/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---

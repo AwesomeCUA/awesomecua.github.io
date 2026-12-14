@@ -1,5 +1,5 @@
 ---
-title: "Awesome CUA 中文主页：5,347 条计算机使用智能体资源"
+title: "Awesome CUA 中文主页：5,348 条计算机使用智能体资源"
 url: https://awesomecua.com/zh/
 updated: 2026-12-10
 type: home
@@ -8,7 +8,7 @@ lang: zh-CN
 
 # Awesome CUA
 
-> 计算机使用、GUI、网页和移动端智能体研究资源目录：5,347 条已审核记录，其中论文与综述 1,718 条，其他资源 3,629 条。每条记录均核对一手来源。
+> 计算机使用、GUI、网页和移动端智能体研究资源目录：5,348 条已审核记录，其中论文与综述 1,718 条，其他资源 3,630 条。每条记录均核对一手来源。
 
 快照：2026-12-10T00:39:42Z。另有 1,367 条书目记录和 217 个已发现标识符待审核。
 
@@ -16,6 +16,7 @@ HTML 页面：https://awesomecua.com/zh/ · [English](https://awesomecua.com/ind
 
 ## 最近审核的资源
 
+- [OpenSkill](https://awesomecua.com/zh/resources/github-openlair-openskill/) — 框架 · 审核于 2026-12-09：面向开放世界智能体自我进化的框架，通过检索公开文档与验证锚点，在隔离 Docker 沙盒中自动构建可复用的 SKILL.md 技能与确定性 pytest 虚拟验证器。
 - [Strawberry](https://awesomecua.com/zh/resources/url-1aa4168c796c15476b97/) — 产品 · 审核于 2026-11-10：面向 macOS 和 Windows 的智能体桌面浏览器，AI 伙伴可打开网站、逐步点击并在用户已登录的账户内工作，发送、付款或删除前会请求批准。
 - [Hermes Jev Skills](https://awesomecua.com/zh/resources/github-kerpopule-hermes-jev-skills/) — 工具 · 审核于 2026-11-10：面向 Hermes、Claude Code 和 Codex 智能体的 SKILL.md 技能集，把细小决策交给 Jev 模型，其中包括桌面与浏览器技能：由 Jev 从调用方构建的动作表中选出每一步动作。
 - [AI GameStore](https://awesomecua.com/zh/resources/github-lance-ying-aigamestore/) — 评测基准 · 审核于 2026-11-10：一个基准，收录 100 款由 App Store 和 Steam 榜单游戏改编的网页版游戏，并配有 Playwright 评测框架，将游戏截图发送给视觉语言模型并执行模型返回的按键。
@@ -35,7 +36,6 @@ HTML 页面：https://awesomecua.com/zh/ · [English](https://awesomecua.com/ind
 - [PTFakeTouch](https://awesomecua.com/zh/resources/github-ret70-ptfaketouch/) — 工具 · 审核于 2026-11-10：一个 iOS 框架，可在应用内部注入模拟触摸事件，提供触摸开始、移动和结束阶段的调用，用于在指定位置点击和滑动。
 - [WebMCP](https://awesomecua.com/zh/resources/github-jasonjmcghee-webmcp/) — 框架 · 审核于 2026-11-10：早期的 WebMCP 提案与代码：网站上的脚本小组件注册其工具、资源和提示词，MCP 客户端通过带令牌验证的本地 WebSocket 服务器访问它们。
 - [AXe](https://awesomecua.com/zh/resources/github-cameroncooke-axe/) — 工具 · 审核于 2026-11-10：一款用于 iOS 模拟器自动化的命令行工具，通过无障碍 API 读取界面，并发送 HID 点击、滑动和文本输入，同时支持截图与视频录制。
-- [SnapEye](https://awesomecua.com/zh/resources/github-zumerlab-snapeye/) — 工具 · 审核于 2026-11-10：一套基于 SnapDOM 的工具，让编码智能体通过命令行、页面内 API 或 URL 触发，对运行中的网页应用元素进行截取、比对和录制，并返回 JSON 结果与退出码。
 
 ## 按资源类型浏览
 
@@ -43,7 +43,7 @@ HTML 页面：https://awesomecua.com/zh/ · [English](https://awesomecua.com/ind
 - [数据集](https://awesomecua.com/zh/categories/dataset/index.md)：278 条已审核记录
 - [评测基准](https://awesomecua.com/zh/categories/benchmark/index.md)：309 条已审核记录
 - [智能体](https://awesomecua.com/zh/categories/agent/index.md)：479 条已审核记录
-- [框架](https://awesomecua.com/zh/categories/framework/index.md)：672 条已审核记录
+- [框架](https://awesomecua.com/zh/categories/framework/index.md)：673 条已审核记录
 - [基础设施](https://awesomecua.com/zh/categories/infrastructure/index.md)：122 条已审核记录
 - [工具](https://awesomecua.com/zh/categories/tool/index.md)：1,162 条已审核记录
 - [产品](https://awesomecua.com/zh/categories/product/index.md)：75 条已审核记录
@@ -63,11 +63,11 @@ HTML 页面：https://awesomecua.com/zh/ · [English](https://awesomecua.com/ind
 
 ### Awesome CUA 是什么？
 
-Awesome CUA 是面向计算机使用、GUI、网页和移动端智能体的资源目录，已审核 5,347 条论文、模型、数据集、评测基准、智能体、框架、工具与产品，每条都链接一手来源。
+Awesome CUA 是面向计算机使用、GUI、网页和移动端智能体的资源目录，已审核 5,348 条论文、模型、数据集、评测基准、智能体、框架、工具与产品，每条都链接一手来源。
 
 ### 目录收录了多少资源？
 
-已审核 5,347 条：论文与综述 1,718 篇，其他资源 3,629 条，其中评测基准 309 个、数据集 278 个、模型 475 个、智能体 479 个、框架 672 个、工具 1,162 个。另有 1,367 条仅有元数据的书目记录和 217 条扫描发现单独列出。
+已审核 5,348 条：论文与综述 1,718 篇，其他资源 3,630 条，其中评测基准 309 个、数据集 278 个、模型 475 个、智能体 479 个、框架 673 个、工具 1,162 个。另有 1,367 条仅有元数据的书目记录和 217 条扫描发现单独列出。
 
 ### 每条记录如何审核？
 

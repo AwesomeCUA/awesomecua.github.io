@@ -1,7 +1,7 @@
 ---
 title: "工作流：Computer-Use 研究与资源 | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/workflow/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---
@@ -910,6 +910,8 @@ Full source records: https://awesomecua.com/downloads/topics/workflow/records.js
   Cloud desktop infrastructure and container sandbox engine paired with the OpenWorker conversational desktop agent.
 - [OpenMuse](https://awesomecua.com/zh/resources/github-copilotkit-openmuse/) — Date not recorded
   OpenMuse is a personal agent application that browses public web pages in persistent Chromium and lets users inspect or take over the session. It also supports terminal, file, and PDF work.
+- [OpenSkill](https://awesomecua.com/zh/resources/github-openlair-openskill/) — Date not recorded
+  Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks.
 - [OpenTeam](https://awesomecua.com/zh/resources/github-raghavpillai-openteam/) — Date not recorded
   Self-hosted multi-agent platform with persistent memory, browser automation, and computer-use execution.
 - [Operant](https://awesomecua.com/zh/resources/github-alpharomerojl-operant/) — Date not recorded

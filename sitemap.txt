@@ -3537,6 +3537,7 @@ https://awesomecua.com/resources/github-openhands-openhands/
 https://awesomecua.com/resources/github-openinterpreter-interpreter-workstation/
 https://awesomecua.com/resources/github-openinterpreter-open-interpreter/
 https://awesomecua.com/resources/github-openixclab-coda/
+https://awesomecua.com/resources/github-openlair-openskill/
 https://awesomecua.com/resources/github-openminis-openminis/
 https://awesomecua.com/resources/github-openmobile2-mobilegym-plusplus/
 https://awesomecua.com/resources/github-openmobile2-openmobile2-code/
@@ -9264,6 +9265,7 @@ https://awesomecua.com/zh/resources/github-openhands-openhands/
 https://awesomecua.com/zh/resources/github-openinterpreter-interpreter-workstation/
 https://awesomecua.com/zh/resources/github-openinterpreter-open-interpreter/
 https://awesomecua.com/zh/resources/github-openixclab-coda/
+https://awesomecua.com/zh/resources/github-openlair-openskill/
 https://awesomecua.com/zh/resources/github-openminis-openminis/
 https://awesomecua.com/zh/resources/github-openmobile2-mobilegym-plusplus/
 https://awesomecua.com/zh/resources/github-openmobile2-openmobile2-code/

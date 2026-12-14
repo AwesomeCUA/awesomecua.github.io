@@ -1,7 +1,7 @@
 ---
 title: "计算机使用智能体框架（第 7 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/categories/framework/page/7/
-updated: 2026-11-10
+updated: 2026-12-09
 type: category
 lang: zh-CN
 ---
@@ -12,6 +12,7 @@ HTML 页面：https://awesomecua.com/zh/categories/framework/page/7/ · [English
 
 完整类别注释：https://awesomecua.com/zh/categories/framework/index.md
 
+- [TEX (tex-browse-use)](https://awesomecua.com/zh/resources/github-hanzmaulwurf-tex-browse-use/)：面向 Claude Code 的自托管浏览器使用引擎，通过操控真实浏览器操作缺少 API 的网页应用。
 - [THEIA Computer Use](https://awesomecua.com/zh/resources/github-tree-ind-theia-ui-computer-use/)：THEIA（The Human Environment Intelligence Aperture）是面向 AI 智能体的视觉感知和 UI 计算机使用插件及框架。
 - [Threadline WebMCP](https://awesomecua.com/zh/resources/github-jameswirths-threadline/)：面向浏览器智能体的 WebMCP 参数调试器和研究工作区，具备人工把关的来源追踪功能。
 - [TideSurf](https://awesomecua.com/zh/resources/github-tidesurf-core/)：TideSurf 通过精简的结构化 DOM 压缩将 Chromium 连接到 LLM 智能体，每个网页只需 50 至 200 个 token。

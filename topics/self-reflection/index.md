@@ -1,7 +1,7 @@
 ---
 title: "Self-reflection — computer-use research | AwesomeCUA"
 url: https://awesomecua.com/topics/self-reflection/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---
@@ -280,6 +280,8 @@ Full source records: https://awesomecua.com/downloads/topics/self-reflection/rec
   Deterministic desktop automation engine for AI agents implementing a capture-recognize-act-verify loop.
 - [OpenAmer Agent](https://awesomecua.com/resources/github-openamer-openamer/) — Date not recorded
   Self-hosted, self-improving AI desktop agent for Windows with native in-process system and UI tools.
+- [OpenSkill](https://awesomecua.com/resources/github-openlair-openskill/) — Date not recorded
+  Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks.
 - [OpenVINO Autonomous GUI Agent](https://awesomecua.com/resources/github-shehrozkashif-openvino-autonomous-gui-agent/) — Date not recorded
   Fully local desktop GUI agent running five INT4 OpenVINO models for screen perception, planning, action execution, and step verification.
 - [Orquestrador de Features](https://awesomecua.com/resources/github-gustavo-em-orchestrator-features/) — Date not recorded

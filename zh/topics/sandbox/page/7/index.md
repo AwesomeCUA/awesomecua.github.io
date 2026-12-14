@@ -1,7 +1,7 @@
 ---
 title: "沙箱：Computer-Use 研究与资源（第 7 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/sandbox/page/7/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---
@@ -12,6 +12,7 @@ HTML 页面：https://awesomecua.com/zh/topics/sandbox/page/7/
 
 完整列表：https://awesomecua.com/zh/topics/sandbox/index.md
 
+- [Unraid Camofox Stealth Browser](https://awesomecua.com/zh/resources/github-mircoblitz-unraid-camofox-stealth-browser/)
 - [UseAgent](https://awesomecua.com/zh/resources/github-useagenthq-useagent/)
 - [vadgr-agent-os](https://awesomecua.com/zh/resources/github-montbrain-vadgr-agent-os/)
 - [Valk](https://awesomecua.com/zh/resources/github-ercbot-valk/)

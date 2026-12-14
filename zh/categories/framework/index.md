@@ -1,7 +1,7 @@
 ---
 title: "计算机使用智能体框架 | AwesomeCUA"
 url: https://awesomecua.com/zh/categories/framework/
-updated: 2026-11-10
+updated: 2026-12-09
 type: category
 lang: zh-CN
 ---
@@ -10,7 +10,7 @@ lang: zh-CN
 
 框架是用于构建、运行、评估或训练计算机使用智能体的库和 SDK，从浏览器自动化智能体库到强化学习训练栈。
 
-> AwesomeCUA 目录收录 672 条已审核框架。每条附有完整注释、一手证据和许可证信息。快照：2026-12-10T00:39:42Z。
+> AwesomeCUA 目录收录 673 条已审核框架。每条附有完整注释、一手证据和许可证信息。快照：2026-12-10T00:39:42Z。
 
 HTML 页面：https://awesomecua.com/zh/categories/framework/ · [English](https://awesomecua.com/categories/framework/index.md) · 目录索引：https://awesomecua.com/llms.txt · API：https://awesomecua.com/api/v1/resources.json
 
@@ -33,15 +33,15 @@ HTML 页面：https://awesomecua.com/zh/categories/framework/ · [English](https
 
 ### 这些框架覆盖哪些平台？
 
-在 672 条已审核框架中，网页 469 条、桌面 309 条、跨平台 152 条、手机 105 条；26 条未记录平台。标注多个平台的条目在每个平台下各计一次。
+在 673 条已审核框架中，网页 469 条、桌面 309 条、跨平台 153 条、手机 105 条；26 条未记录平台。标注多个平台的条目在每个平台下各计一次。
 
 ### 哪些框架有对应的论文？
 
-672 条中有 141 条链接到提出或说明它的 arXiv 论文，例如 [SCALE-CUA (THUDM)](https://awesomecua.com/resources/github-thudm-scale-cua/)、[AgentLab](https://awesomecua.com/resources/github-servicenow-agentlab/) 和 [DigiRL](https://awesomecua.com/resources/github-digirl-agent-digirl/)。
+673 条中有 141 条链接到提出或说明它的 arXiv 论文，例如 [SCALE-CUA (THUDM)](https://awesomecua.com/resources/github-thudm-scale-cua/)、[AgentLab](https://awesomecua.com/resources/github-servicenow-agentlab/) 和 [DigiRL](https://awesomecua.com/resources/github-digirl-agent-digirl/)。
 
 ### 框架使用哪些许可证？
 
-最常见的声明许可证是 MIT（309 条）、Apache-2.0（159 条）和 GPL-3.0（7 条）。672 条中有 180 条未记录声明的许可证。
+最常见的声明许可证是 MIT（309 条）、Apache-2.0（160 条）和 GPL-3.0（7 条）。673 条中有 180 条未记录声明的许可证。
 
 ### 这个列表按什么排序？
 
@@ -15061,6 +15061,40 @@ OpenQA 是开源的智能体浏览器测试框架，通过动态解析选择器�
 ### 一手证据
 
 - https://raw.githubusercontent.com/openqa-labs/openqa/HEAD/README.md（获取于 2026-11-04T15:45:43Z；SHA-256：f300fa0e2695b98695e0498573a1e7f881ffac0a2c1944ebcd901c7f8585e8dd）
+
+---
+
+## OpenSkill
+
+面向开放世界智能体自我进化的框架，通过检索公开文档与验证锚点，在隔离 Docker 沙盒中自动构建可复用的 SKILL.md 技能与确定性 pytest 虚拟验证器。
+
+- 目录页面：https://awesomecua.com/zh/resources/github-openlair-openskill/
+- 原始来源：https://github.com/OpenLAIR/OpenSkill
+- 类型：框架
+- 审核状态：已审核
+- 范围：相关研究
+- 运行环境：跨平台
+- 主题：自我反思、沙箱、评测、工作流
+- 证据核查日期：2026-12-09T05:33:30Z
+- ID：github:openlair/openskill
+
+### 范围记录
+
+Ships pipeline code, 84 SkillsBench tasks, and evolved skill directories under Apache-2.0 for Claude Code, Codex, and terminus-2 in Harbor Docker sandboxes; EMNLP 2026 proceedings at https://aclanthology.org/2026.emnlp-main.1118/ (arXiv:2606.06741).
+
+- 完整记录 JSON：https://awesomecua.com/resources/github-openlair-openskill/record.json
+
+### 许可证信息
+
+- 代码：Apache-2.0 — https://raw.githubusercontent.com/OpenLAIR/OpenSkill/HEAD/LICENSE
+- 数据：未记录
+- 文档：未记录
+- 权重：未记录
+
+### 一手证据
+
+- https://raw.githubusercontent.com/OpenLAIR/OpenSkill/84ca182da055fafb6453dcec4a6defdbbfd987c1/README.md（获取于 2026-12-09T05:33:30Z；SHA-256：27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b）
+- https://raw.githubusercontent.com/OpenLAIR/OpenSkill/HEAD/LICENSE（获取于 2026-12-09T05:33:56Z；SHA-256：c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4）
 
 ---
 

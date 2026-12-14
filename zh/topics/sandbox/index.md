@@ -1,7 +1,7 @@
 ---
 title: "沙箱：Computer-Use 研究与资源 | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/sandbox/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---
@@ -625,6 +625,8 @@ Full source records: https://awesomecua.com/downloads/topics/sandbox/records.jso
   An open-source mobile agent for iOS and Android that interacts with websites and device tools while running scripts in an on-device Linux sandbox.
 - [OpenMobile-2 extended Android AVDs](https://awesomecua.com/zh/resources/url-f039da43799772645c92/) — Date not recorded
   Seven preconfigured Pixel 6 emulator images for Android API 33 (arm64) with an Apple Silicon install script, listed in the OpenMobile-2 release as its extended Android AVDs.
+- [OpenSkill](https://awesomecua.com/zh/resources/github-openlair-openskill/) — Date not recorded
+  Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks.
 - [Orbit UI](https://awesomecua.com/zh/resources/github-aadya940-orbit-ui/) — Date not recorded
   Self-hosted visual workflow builder for authoring and running desktop computer-use automation inside Docker containers.
 - [Orchard-Agentic](https://awesomecua.com/zh/resources/github-microsoft-orchard-agentic/) — Date not recorded

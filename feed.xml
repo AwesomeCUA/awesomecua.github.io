@@ -3,7 +3,7 @@
   <title>AwesomeCUA: newly reviewed resources</title>
   <subtitle>Computer-use agent papers, models, datasets, benchmarks and tools as they pass source review, newest review first. Metadata-only bibliography records and unreviewed candidates are not included.</subtitle>
   <id>https://awesomecua.com/feed.xml</id>
-  <updated>2026-11-10T08:13:23Z</updated>
+  <updated>2026-12-09T05:34:00Z</updated>
   <link href="https://awesomecua.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://awesomecua.com/" rel="alternate" type="text/html" />
   <link href="https://awesomecua.com/feed.json" rel="alternate" type="application/feed+json" />
@@ -12,6 +12,17 @@
     <uri>https://awesomecua.com/</uri>
   </author>
   <rights>Catalog annotations: MIT. Linked resources keep their own terms.</rights>
+  <entry>
+    <title>OpenSkill</title>
+    <id>https://awesomecua.com/resources/github-openlair-openskill/</id>
+    <link href="https://awesomecua.com/resources/github-openlair-openskill/" rel="alternate" type="text/html" />
+    <link href="https://github.com/OpenLAIR/OpenSkill" rel="related" />
+    <link href="https://awesomecua.com/resources/github-openlair-openskill/index.md" rel="alternate" type="text/markdown" />
+    <published>2026-12-09T05:34:00Z</published>
+    <updated>2026-12-09T05:34:00Z</updated>
+    <category term="framework" label="Frameworks" />
+    <summary>Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks.</summary>
+  </entry>
   <entry>
     <title>Strawberry</title>
     <id>https://awesomecua.com/resources/url-1aa4168c796c15476b97/</id>
@@ -1100,16 +1111,5 @@
     <updated>2026-11-10T06:29:23Z</updated>
     <category term="tool" label="Tools" />
     <summary>A Python package with pyppeteer's Puppeteer API that drives an anti-detect Firefox, setting the browser fingerprint inside the engine and moving the mouse along humanized paths.</summary>
-  </entry>
-  <entry>
-    <title>invisible_selenium</title>
-    <id>https://awesomecua.com/resources/github-feder-cr-invisible-selenium/</id>
-    <link href="https://awesomecua.com/resources/github-feder-cr-invisible-selenium/" rel="alternate" type="text/html" />
-    <link href="https://github.com/feder-cr/invisible_selenium" rel="related" />
-    <link href="https://awesomecua.com/resources/github-feder-cr-invisible-selenium/index.md" rel="alternate" type="text/markdown" />
-    <published>2026-11-10T05:17:39Z</published>
-    <updated>2026-11-10T06:29:23Z</updated>
-    <category term="tool" label="Tools" />
-    <summary>A Python package with Selenium's webdriver API that drives an anti-detect Firefox without geckodriver, setting the browser fingerprint inside the engine and moving the mouse along humanized paths.</summary>
   </entry>
 </feed>

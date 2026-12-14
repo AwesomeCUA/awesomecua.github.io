@@ -1,7 +1,7 @@
 ---
 title: "Workflows — computer-use research, page 8 | AwesomeCUA"
 url: https://awesomecua.com/topics/workflow/page/8/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---
@@ -34,6 +34,7 @@ Full list: https://awesomecua.com/topics/workflow/index.md
 - [opencli-plugin-x-article-publisher](https://awesomecua.com/resources/github-genoooool-opencli-plugin-x-article-publisher/)
 - [OpenDesktop & OpenWorker](https://awesomecua.com/resources/github-chrisschouk-open-desktop/)
 - [OpenMuse](https://awesomecua.com/resources/github-copilotkit-openmuse/)
+- [OpenSkill](https://awesomecua.com/resources/github-openlair-openskill/)
 - [OpenTeam](https://awesomecua.com/resources/github-raghavpillai-openteam/)
 - [Operant](https://awesomecua.com/resources/github-alpharomerojl-operant/)
 - [Oracle E-Business Suite Browser Automation](https://awesomecua.com/resources/github-browser-automation-hub-oracle-ebs-browser-automation/)
@@ -71,4 +72,3 @@ Full list: https://awesomecua.com/topics/workflow/index.md
 - [RecordAgent (ButvanAgent)](https://awesomecua.com/resources/github-kavanio-recordagent/)
 - [Recruit Auto-Reply](https://awesomecua.com/resources/github-kxc7558-recruit-auto-reply/)
 - [Replay (Teach-by-Demonstration)](https://awesomecua.com/resources/github-misb74-replay/)
-- [Replay AI](https://awesomecua.com/resources/github-bryansbtian-replay-ai/)

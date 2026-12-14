@@ -1,5 +1,5 @@
 ---
-title: "Awesome CUA: 5,347 computer-use agent resources"
+title: "Awesome CUA: 5,348 computer-use agent resources"
 url: https://awesomecua.com/
 updated: 2026-12-10
 type: home
@@ -8,7 +8,7 @@ lang: en
 
 # Awesome CUA
 
-> Awesome CUA (Awesome Computer-Use Agents) is a source-backed catalog of computer-use, GUI, browser and mobile agent research and resources: 5,347 curated records (1,718 papers and surveys, 3,629 models, datasets, benchmarks, agents, frameworks, tools and products), each reviewed against a primary source.
+> Awesome CUA (Awesome Computer-Use Agents) is a source-backed catalog of computer-use, GUI, browser and mobile agent research and resources: 5,348 curated records (1,718 papers and surveys, 3,630 models, datasets, benchmarks, agents, frameworks, tools and products), each reviewed against a primary source.
 
 Snapshot 2026-12-10T00:39:42Z. Awaiting review and not counted above: 1,367 metadata-only bibliography records and 217 discovered identifiers. Headline counts use curated, source-reviewed records. Metadata-only bibliography records and discovered candidates await relevance review.
 
@@ -16,6 +16,7 @@ HTML page: https://awesomecua.com/ · 中文: https://awesomecua.com/zh/ · Agen
 
 ## Newest reviewed resources
 
+- [OpenSkill](https://awesomecua.com/resources/github-openlair-openskill/) — Frameworks · reviewed 2026-12-09: Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks.
 - [Strawberry](https://awesomecua.com/resources/url-1aa4168c796c15476b97/) — Products · reviewed 2026-11-10: Agentic desktop browser for macOS and Windows whose AI companions open sites, click through flows and work inside the user's signed-in accounts, asking for approval before sending, paying or deleting.
 - [Hermes Jev Skills](https://awesomecua.com/resources/github-kerpopule-hermes-jev-skills/) — Tools · reviewed 2026-11-10: SKILL.md skills for Hermes, Claude Code and Codex agents that pass small decisions to the Jev model, including desktop and browser skills in which Jev picks each next action from a caller-built table.
 - [AI GameStore](https://awesomecua.com/resources/github-lance-ying-aigamestore/) — Benchmarks · reviewed 2026-11-10: A benchmark of 100 games adapted from App Store and Steam charts into web-playable versions, with a Playwright harness that sends game screenshots to vision-language models and executes their key presses.
@@ -35,7 +36,6 @@ HTML page: https://awesomecua.com/ · 中文: https://awesomecua.com/zh/ · Agen
 - [PTFakeTouch](https://awesomecua.com/resources/github-ret70-ptfaketouch/) — Tools · reviewed 2026-11-10: An iOS framework that injects simulated touch events from inside an app, with calls for touch begin, move and end phases that produce taps at a point and swipes.
 - [WebMCP](https://awesomecua.com/resources/github-jasonjmcghee-webmcp/) — Frameworks · reviewed 2026-11-10: An early WebMCP proposal and code: a script widget on a website registers its tools, resources and prompts, which MCP clients reach through a token-secured localhost WebSocket server.
 - [AXe](https://awesomecua.com/resources/github-cameroncooke-axe/) — Tools · reviewed 2026-11-10: A command-line tool for iOS Simulator automation that reads the UI through accessibility APIs and sends HID taps, swipes and text input, with screenshot and video capture.
-- [SnapEye](https://awesomecua.com/resources/github-zumerlab-snapeye/) — Tools · reviewed 2026-11-10: A SnapDOM-based toolkit that lets coding agents capture, diff and record elements of a running web app through a CLI, an in-page API or URL triggers, with JSON results and exit codes.
 
 ## Browse by kind
 
@@ -43,7 +43,7 @@ HTML page: https://awesomecua.com/ · 中文: https://awesomecua.com/zh/ · Agen
 - [Datasets](https://awesomecua.com/categories/dataset/index.md): 278 curated records
 - [Benchmarks](https://awesomecua.com/categories/benchmark/index.md): 309 curated records
 - [Agents](https://awesomecua.com/categories/agent/index.md): 479 curated records
-- [Frameworks](https://awesomecua.com/categories/framework/index.md): 672 curated records
+- [Frameworks](https://awesomecua.com/categories/framework/index.md): 673 curated records
 - [Infrastructure](https://awesomecua.com/categories/infrastructure/index.md): 122 curated records
 - [Tools](https://awesomecua.com/categories/tool/index.md): 1,162 curated records
 - [Products](https://awesomecua.com/categories/product/index.md): 75 curated records
@@ -63,11 +63,11 @@ HTML page: https://awesomecua.com/ · 中文: https://awesomecua.com/zh/ · Agen
 
 ### What is Awesome CUA?
 
-Awesome CUA is a source-backed catalog of computer-use, GUI, browser and mobile agents: 5,347 reviewed papers, models, datasets, benchmarks, agents, frameworks, tools and products, each linked to its primary source.
+Awesome CUA is a source-backed catalog of computer-use, GUI, browser and mobile agents: 5,348 reviewed papers, models, datasets, benchmarks, agents, frameworks, tools and products, each linked to its primary source.
 
 ### How many resources does it list?
 
-5,347 reviewed records: 1,718 papers and surveys and 3,629 other resources, including 309 benchmarks, 278 datasets, 475 models, 479 agents, 672 frameworks and 1,162 tools. 1,367 metadata-only bibliography records and 217 scan finds are listed separately.
+5,348 reviewed records: 1,718 papers and surveys and 3,630 other resources, including 309 benchmarks, 278 datasets, 475 models, 479 agents, 673 frameworks and 1,162 tools. 1,367 metadata-only bibliography records and 217 scan finds are listed separately.
 
 ### How is each record reviewed?
 

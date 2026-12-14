@@ -16,10 +16,10 @@ lang: zh-CN
 
 | JSON | CSV | 条目数 | 大小 | 内容 |
 | --- | --- | --- | --- | --- |
-| [resources.json](https://awesomecua.com/api/v1/resources.json) | [resources.csv](https://awesomecua.com/api/v1/resources.csv) | 3,629 | 2.6 MiB | 论文以外的已审阅资源：模型、数据集、评测基准、智能体、框架、基础设施、工具、产品、发布者与学习资源。 |
+| [resources.json](https://awesomecua.com/api/v1/resources.json) | [resources.csv](https://awesomecua.com/api/v1/resources.csv) | 3,630 | 2.6 MiB | 论文以外的已审阅资源：模型、数据集、评测基准、智能体、框架、基础设施、工具、产品、发布者与学习资源。 |
 | [papers.json](https://awesomecua.com/api/v1/papers.json) | [papers.csv](https://awesomecua.com/api/v1/papers.csv) | 1,718 | 1.6 MiB | 已审阅的研究论文与综述，含作者、记录的发表日期、arXiv 版本与引用文件。 |
 | [categories.json](https://awesomecua.com/api/v1/categories.json) | [categories.csv](https://awesomecua.com/api/v1/categories.csv) | 47 | 16 KiB | 资源类型与研究主题，附已审阅数量，以及对应页面、Markdown 与数据的链接。 |
-| [changes.json](https://awesomecua.com/api/v1/changes.json) | [changes.csv](https://awesomecua.com/api/v1/changes.csv) | 338 | 105 KiB | 快照前 30 天内的目录事件：编辑审阅、新增书目记录与范围排除。 |
+| [changes.json](https://awesomecua.com/api/v1/changes.json) | [changes.csv](https://awesomecua.com/api/v1/changes.csv) | 339 | 106 KiB | 快照前 30 天内的目录事件：编辑审阅、新增书目记录与范围排除。 |
 | [candidates.json](https://awesomecua.com/api/v1/candidates.json) | [candidates.csv](https://awesomecua.com/api/v1/candidates.csv) | 1,605 | 767 KiB | 待审阅记录，逐条标注：等待相关性审阅的书目记录，以及等待审阅的已发现标识。 |
 
 ## 标识

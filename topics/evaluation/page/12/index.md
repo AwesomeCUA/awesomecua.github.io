@@ -1,7 +1,7 @@
 ---
 title: "Evaluation — computer-use research, page 12 | AwesomeCUA"
 url: https://awesomecua.com/topics/evaluation/page/12/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---

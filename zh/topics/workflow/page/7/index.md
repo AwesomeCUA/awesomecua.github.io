@@ -1,7 +1,7 @@
 ---
 title: "工作流：Computer-Use 研究与资源（第 7 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/workflow/page/7/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---

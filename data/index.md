@@ -8,23 +8,23 @@ lang: en
 
 # Download the data
 
-Reviewed records: 5,347 · Catalog records awaiting review: 1,367 · Updated: 2026-12-10 · [File list as JSON](https://awesomecua.com/downloads/manifest.json) · [中文](https://awesomecua.com/zh/data/index.md)
+Reviewed records: 5,348 · Catalog records awaiting review: 1,367 · Updated: 2026-12-10 · [File list as JSON](https://awesomecua.com/downloads/manifest.json) · [中文](https://awesomecua.com/zh/data/index.md)
 
-- [Hugging Face](https://huggingface.co/datasets/TIGER-Lab/AwesomeCUA) · Format: datasets · Records: 5,347 · Config: resources · Updated: Every scan
+- [Hugging Face](https://huggingface.co/datasets/TIGER-Lab/AwesomeCUA) · Format: datasets · Records: 5,348 · Config: resources · Updated: Every scan
 
 ## All files: 32 files
 
 ### Complete catalog: 3 files
 
-- [Full catalog](https://awesomecua.com/downloads/catalog.jsonl) · JSONL · 6,714 resources · 15.1 MiB · SHA-256: 3d825ef74eccbb0ee63ccdea382a0d7db01f5728cc10e50c6beb7763597fa40d
-- [Full catalog as a JSON array](https://awesomecua.com/data/records.json) · JSON · 6,714 resources · 14.5 MiB · SHA-256: 18f178dc5d12e67c9e7b8dbb04e754e864e66d771b419759c8f07a82201e3f47
-- [Queryable database](https://awesomecua.com/downloads/catalog.sqlite) · SQLite · 6,714 resources · 29.8 MiB · SHA-256: 76bc7e1c21a44221575d9cdfa68b08d857b3b793acda8941ea14e63621f73ffb
+- [Full catalog](https://awesomecua.com/downloads/catalog.jsonl) · JSONL · 6,715 resources · 15.1 MiB · SHA-256: c5d180db70d8aab521587f8493caa278a6f0129602a6e0877fbbe19e8a66e7f2
+- [Full catalog as a JSON array](https://awesomecua.com/data/records.json) · JSON · 6,715 resources · 14.5 MiB · SHA-256: 219722825d3f6655d6a2dcb768b0aaaa02c8f86f8b2f3ac5946e13113a26a9ae
+- [Queryable database](https://awesomecua.com/downloads/catalog.sqlite) · SQLite · 6,715 resources · 29.8 MiB · SHA-256: cb374b8d1ddba2e204e1591ebdea31665b99f306e770926a8209a4698b73bce0
 
 ### RAG documents: 3 files
 
-- [Reviewed retrieval documents](https://awesomecua.com/downloads/rag-documents.jsonl) · JSONL · 5,347 documents · 17.4 MiB · SHA-256: 084902b38f61ce58073772070ce6cee461f1e0f47354315d5ed807b21b1542dc
-- [All retrieval documents](https://awesomecua.com/downloads/rag-all-records.jsonl) · JSONL · 6,714 documents · 21.8 MiB · SHA-256: 3b1473ac1ed9f2ac82303dc0c5c91eb408887953a1359d0f6bb9f4371306d81c
-- [RAG export manifest](https://awesomecua.com/downloads/rag-manifest.json) · JSON · 2 export files · 958 B · SHA-256: 1a32ec6f0cde634f00871b5d79bef6e495bfcdf0cafe8a9ec9458541f96a80e8
+- [Reviewed retrieval documents](https://awesomecua.com/downloads/rag-documents.jsonl) · JSONL · 5,348 documents · 17.4 MiB · SHA-256: 07042a3968e9598b2c3c289a48ec71fe929f0a0083f67ebba07f9a92113c389f
+- [All retrieval documents](https://awesomecua.com/downloads/rag-all-records.jsonl) · JSONL · 6,715 documents · 21.8 MiB · SHA-256: 16cf7fc2bbb22b6ddf8b46314bee7e4a1470b1380cbae5dfbffadba2fad84479
+- [RAG export manifest](https://awesomecua.com/downloads/rag-manifest.json) · JSON · 2 export files · 958 B · SHA-256: 99db1b99588fab95afc513296c6a87a3ed4dfcc5b78e5828862f2e1d368db730
 
 ### Citations: 7 files
 
@@ -34,25 +34,25 @@ Reviewed records: 5,347 · Catalog records awaiting review: 1,367 · Updated: 20
 - [All bibliography citations](https://awesomecua.com/downloads/citations-all.csl.json) · CSL JSON · 3,085 citations · 5.6 MiB · SHA-256: 612fb585da092d683938e26268d1ae6f12778d28337393640c93a38889430ad3
 - [Publication citations](https://awesomecua.com/downloads/publication-citations.bib) · BibTeX · 126 citations · 267.3 KiB · SHA-256: 8d4c49b534098e3038f34c892f5ccc8ee4b81f171e2de33e01bdecb912ff7040
 - [Publication citations](https://awesomecua.com/downloads/publication-citations.csl.json) · CSL JSON · 126 citations · 404.8 KiB · SHA-256: 77293a6516dfafefef3ea34e355d26590c5aa44975d2cdc62dc6821efb6ff0a2
-- [Citation export manifest](https://awesomecua.com/downloads/citations-manifest.json) · JSON · 6 export files · 3.5 KiB · SHA-256: 2f487a48c2ae6daa875ff7a1e8cc5f9aa10c18dacbbc253804482e28da0d757c
+- [Citation export manifest](https://awesomecua.com/downloads/citations-manifest.json) · JSON · 6 export files · 3.5 KiB · SHA-256: 3451d8c638fc5d59559da2eff518ca3bdaf85f24748cac0389616d8600031656
 
 ### Topics and comparisons: 4 files
 
-- [Topic subsets](https://awesomecua.com/downloads/topics.json) · JSON · 35 topics · 628.6 KiB · SHA-256: 23101561e253b91c529b61676c442d3a7c731ebb647058462c06d9a640fb4f3d
+- [Topic subsets](https://awesomecua.com/downloads/topics.json) · JSON · 35 topics · 628.7 KiB · SHA-256: efc8c2c76aaee5ef60ac227a25b68daaa3d1aeb2c4882ae88a6a7130c804d096
 - [Benchmark protocols](https://awesomecua.com/downloads/benchmarks-profiles.json) · JSON · 94 profiles · 417.5 KiB · SHA-256: f144cd3b90a0d74b53fd87cc7d66d1e4723895aa81916b738e757bc153374cac
 - [Dataset profiles](https://awesomecua.com/downloads/datasets-profiles.json) · JSON · 125 profiles · 489.4 KiB · SHA-256: 9d2244781ecda134816efd46ed84dfa7fa5a45d3a2736a92bbeec856006b02e1
 - [Reviewed relationships](https://awesomecua.com/downloads/relationships.json) · JSON · 1,155 relations · 354.0 KiB · SHA-256: 725fbe6afda6d43d9d8084c39695ee9ca514b352b31c64eaacde0d4fdb138aa5
 
 ### Sources and review status: 8 files
 
-- [Coverage ledger](https://awesomecua.com/downloads/coverage.json) · JSON · 1 report · 491.1 KiB · SHA-256: 5f0369255310463b00c4668c070058a01a3d9641cfb2f0b27693d482aae3aa6a
+- [Coverage ledger](https://awesomecua.com/downloads/coverage.json) · JSON · 1 report · 491.1 KiB · SHA-256: da2371eed8eb8d5759253abc809429eab8b77b1149b73c662a15fcda00b309b2
 - [Where the scans look](https://awesomecua.com/downloads/sources.json) · JSON · 104 discovery documents · 61.5 KiB · SHA-256: 9d35eecbcec89f6b35e956a78c7b72bd287c0ff9862a2882584c54b017762d94
 - [Scope decisions](https://awesomecua.com/downloads/exclusions.json) · JSON · 1,308 decisions · 1.8 MiB · SHA-256: d41bcb9cd09d8524c7d6279d3d4ccd39915ce9174cbffd33dfffb2086118dabd
 - [Raw arXiv harvest](https://awesomecua.com/downloads/arxiv-archive.jsonl) · JSONL · 4,340 arXiv records · 8.6 MiB · SHA-256: c8480dfd0304106a5eb3fa26fb85906722101f87dfaec6cd5994f9d3530dd821
 - [Published editions of papers](https://awesomecua.com/downloads/publications.jsonl) · JSONL · 127 publication editions · 271.1 KiB · SHA-256: 81da93605d65100e2839d47eaa4d7b0eb41ff6cf0edfe8db105cc22c8e8687bf
 - [Former repository names](https://awesomecua.com/downloads/repository-aliases.json) · JSON · 61 former repository names · 73.1 KiB · SHA-256: bd464331fc4967dc6054cb595d4a1b6d6055266d565a74f595c7d1ed5b2c5452
 - [GitHub candidate repositories](https://awesomecua.com/downloads/github-candidates.jsonl) · JSONL · 10,260 repositories · 27.0 MiB · SHA-256: e64922d467783c0e45fdd0cdf6539e265223bf03a19a445995b972c2b9d350f7
-- [Candidate observation manifest](https://awesomecua.com/downloads/github-candidates-manifest.json) · JSON · 1 report · 441.8 KiB · SHA-256: cab9ee30e260cfda3c36502490c4df8a1f3cb320a0e44dbe1cfef744a24b8032
+- [Candidate observation manifest](https://awesomecua.com/downloads/github-candidates-manifest.json) · JSON · 1 report · 441.8 KiB · SHA-256: acc87c36fdc93d91a25144ea7ed60a0f267f9b357d5eefa3ac1650c48c0bf484
 
 ### File schemas: 7 files
 
@@ -64,4 +64,4 @@ Reviewed records: 5,347 · Catalog records awaiting review: 1,367 · Updated: 20
 - [Candidate observation schema](https://awesomecua.com/schemas/github-candidate-observation.schema.json) · JSON Schema · 1 schema · 5.1 KiB · SHA-256: 092193106b87ca7f3d9d259232a0f19d603256c7f5c3dafea4f11fd1ab772f24
 - [Candidate manifest schema](https://awesomecua.com/schemas/github-candidate-observation-manifest.schema.json) · JSON Schema · 1 schema · 24.6 KiB · SHA-256: f4043c13c780ede7901a13f6a588764e640b0fb4402d8fe0c8748b3673d9a959
 
-Source catalog SHA-256: 3d825ef74eccbb0ee63ccdea382a0d7db01f5728cc10e50c6beb7763597fa40d
+Source catalog SHA-256: c5d180db70d8aab521587f8493caa278a6f0129602a6e0877fbbe19e8a66e7f2

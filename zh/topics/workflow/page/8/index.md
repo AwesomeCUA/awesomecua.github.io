@@ -1,7 +1,7 @@
 ---
 title: "工作流：Computer-Use 研究与资源（第 8 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/workflow/page/8/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---
@@ -34,6 +34,7 @@ HTML 页面：https://awesomecua.com/zh/topics/workflow/page/8/
 - [opencli-plugin-x-article-publisher](https://awesomecua.com/zh/resources/github-genoooool-opencli-plugin-x-article-publisher/)
 - [OpenDesktop & OpenWorker](https://awesomecua.com/zh/resources/github-chrisschouk-open-desktop/)
 - [OpenMuse](https://awesomecua.com/zh/resources/github-copilotkit-openmuse/)
+- [OpenSkill](https://awesomecua.com/zh/resources/github-openlair-openskill/)
 - [OpenTeam](https://awesomecua.com/zh/resources/github-raghavpillai-openteam/)
 - [Operant](https://awesomecua.com/zh/resources/github-alpharomerojl-operant/)
 - [Oracle E-Business Suite Browser Automation](https://awesomecua.com/zh/resources/github-browser-automation-hub-oracle-ebs-browser-automation/)
@@ -71,4 +72,3 @@ HTML 页面：https://awesomecua.com/zh/topics/workflow/page/8/
 - [RecordAgent (ButvanAgent)](https://awesomecua.com/zh/resources/github-kavanio-recordagent/)
 - [Recruit Auto-Reply](https://awesomecua.com/zh/resources/github-kxc7558-recruit-auto-reply/)
 - [Replay (Teach-by-Demonstration)](https://awesomecua.com/zh/resources/github-misb74-replay/)
-- [Replay AI](https://awesomecua.com/zh/resources/github-bryansbtian-replay-ai/)

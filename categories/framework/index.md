@@ -1,7 +1,7 @@
 ---
 title: "Computer-use agent frameworks | AwesomeCUA"
 url: https://awesomecua.com/categories/framework/
-updated: 2026-11-10
+updated: 2026-12-09
 type: category
 lang: en
 ---
@@ -10,7 +10,7 @@ lang: en
 
 Frameworks are libraries and SDKs for building, running, evaluating or training computer-use agents, from browser-automation agent libraries to reinforcement-learning training stacks.
 
-> 672 curated records of this kind in the AwesomeCUA catalog, each with its complete annotation, primary evidence and license declarations. Snapshot 2026-12-10T00:39:42Z.
+> 673 curated records of this kind in the AwesomeCUA catalog, each with its complete annotation, primary evidence and license declarations. Snapshot 2026-12-10T00:39:42Z.
 
 HTML page: https://awesomecua.com/categories/framework/ · Catalog index: https://awesomecua.com/llms.txt · API: https://awesomecua.com/api/v1/resources.json
 
@@ -35,15 +35,15 @@ Each record is reviewed against its primary sources. Code, data, weights and doc
 
 ### Which platforms do these frameworks cover?
 
-Of 672 reviewed frameworks, 469 are tagged web, 309 desktop, 152 cross-platform and 105 mobile; 26 have no platform recorded. An entry tagged with several platforms counts under each.
+Of 673 reviewed frameworks, 469 are tagged web, 309 desktop, 153 cross-platform and 105 mobile; 26 have no platform recorded. An entry tagged with several platforms counts under each.
 
 ### Which frameworks come with a research paper?
 
-141 of 672 link the arXiv paper that introduces or documents them, for example [SCALE-CUA (THUDM)](https://awesomecua.com/resources/github-thudm-scale-cua/), [AgentLab](https://awesomecua.com/resources/github-servicenow-agentlab/) and [DigiRL](https://awesomecua.com/resources/github-digirl-agent-digirl/).
+141 of 673 link the arXiv paper that introduces or documents them, for example [SCALE-CUA (THUDM)](https://awesomecua.com/resources/github-thudm-scale-cua/), [AgentLab](https://awesomecua.com/resources/github-servicenow-agentlab/) and [DigiRL](https://awesomecua.com/resources/github-digirl-agent-digirl/).
 
 ### Which licenses do frameworks declare?
 
-The most common declared licenses are MIT (309), Apache-2.0 (159) and GPL-3.0 (7). 180 of 672 have no declared license in their record.
+The most common declared licenses are MIT (309), Apache-2.0 (160) and GPL-3.0 (7). 180 of 673 have no declared license in their record.
 
 ### How is this list ordered?
 
@@ -15063,6 +15063,40 @@ OpenQA is an open-source agentic browser testing harness that executes natural-l
 ### Primary evidence
 
 - https://raw.githubusercontent.com/openqa-labs/openqa/HEAD/README.md (retrieved 2026-11-04T15:45:43Z; SHA-256 f300fa0e2695b98695e0498573a1e7f881ffac0a2c1944ebcd901c7f8585e8dd)
+
+---
+
+## OpenSkill
+
+Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks.
+
+- Catalog URL: https://awesomecua.com/resources/github-openlair-openskill/
+- Original source: https://github.com/OpenLAIR/OpenSkill
+- Kind: framework
+- Review: curated
+- Scope: adjacent
+- Environments: cross-platform
+- Topics: self-reflection, sandbox, evaluation, workflow
+- Evidence checked: 2026-12-09T05:33:30Z
+- ID: github:openlair/openskill
+
+### Limitations
+
+Ships pipeline code, 84 SkillsBench tasks, and evolved skill directories under Apache-2.0 for Claude Code, Codex, and terminus-2 in Harbor Docker sandboxes; EMNLP 2026 proceedings at https://aclanthology.org/2026.emnlp-main.1118/ (arXiv:2606.06741).
+
+- Record JSON: https://awesomecua.com/resources/github-openlair-openskill/record.json
+
+### License declarations
+
+- code: Apache-2.0 — https://raw.githubusercontent.com/OpenLAIR/OpenSkill/HEAD/LICENSE
+- data: not recorded
+- document: not recorded
+- weights: not recorded
+
+### Primary evidence
+
+- https://raw.githubusercontent.com/OpenLAIR/OpenSkill/84ca182da055fafb6453dcec4a6defdbbfd987c1/README.md (retrieved 2026-12-09T05:33:30Z; SHA-256 27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b)
+- https://raw.githubusercontent.com/OpenLAIR/OpenSkill/HEAD/LICENSE (retrieved 2026-12-09T05:33:56Z; SHA-256 c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4)
 
 ---
 

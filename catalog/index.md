@@ -8,7 +8,7 @@ lang: en
 
 # AwesomeCUA resource directory
 
-> 5,347 curated computer-use agent resources: 1,718 papers and surveys and 3,629 other resources. 1,367 metadata-only bibliography records await relevance review and are not counted.
+> 5,348 curated computer-use agent resources: 1,718 papers and surveys and 3,630 other resources. 1,367 metadata-only bibliography records await relevance review and are not counted.
 
 HTML page: https://awesomecua.com/catalog/ · Catalog index: https://awesomecua.com/llms.txt
 
@@ -18,7 +18,7 @@ HTML page: https://awesomecua.com/catalog/ · Catalog index: https://awesomecua.
 - [Datasets](https://awesomecua.com/categories/dataset/index.md): 278 curated records
 - [Benchmarks](https://awesomecua.com/categories/benchmark/index.md): 309 curated records
 - [Agents](https://awesomecua.com/categories/agent/index.md): 479 curated records
-- [Frameworks](https://awesomecua.com/categories/framework/index.md): 672 curated records
+- [Frameworks](https://awesomecua.com/categories/framework/index.md): 673 curated records
 - [Infrastructure](https://awesomecua.com/categories/infrastructure/index.md): 122 curated records
 - [Tools](https://awesomecua.com/categories/tool/index.md): 1,162 curated records
 - [Products](https://awesomecua.com/categories/product/index.md): 75 curated records
@@ -34,7 +34,7 @@ HTML page: https://awesomecua.com/catalog/ · Catalog index: https://awesomecua.
 - [Cross-app](https://awesomecua.com/topics/cross-app/index.md): 100 reviewed resources
 - [Data generation](https://awesomecua.com/topics/data-generation/index.md): 641 reviewed resources
 - [Efficiency](https://awesomecua.com/topics/efficiency/index.md): 554 reviewed resources
-- [Evaluation](https://awesomecua.com/topics/evaluation/index.md): 1,541 reviewed resources
+- [Evaluation](https://awesomecua.com/topics/evaluation/index.md): 1,542 reviewed resources
 - [GUI grounding](https://awesomecua.com/topics/grounding/index.md): 1,014 reviewed resources
 - [Historical](https://awesomecua.com/topics/history/index.md): 30 reviewed resources
 - [Human in the loop](https://awesomecua.com/topics/human-in-the-loop/index.md): 355 reviewed resources
@@ -51,10 +51,10 @@ HTML page: https://awesomecua.com/catalog/ · Catalog index: https://awesomecua.
 - [Reward models](https://awesomecua.com/topics/reward-models/index.md): 114 reviewed resources
 - [Robustness](https://awesomecua.com/topics/robustness/index.md): 306 reviewed resources
 - [Safety & security](https://awesomecua.com/topics/safety-security/index.md): 559 reviewed resources
-- [Sandboxes](https://awesomecua.com/topics/sandbox/index.md): 381 reviewed resources
+- [Sandboxes](https://awesomecua.com/topics/sandbox/index.md): 382 reviewed resources
 - [Scientific workflows](https://awesomecua.com/topics/science/index.md): 60 reviewed resources
 - [Screen understanding](https://awesomecua.com/topics/screen-understanding/index.md): 1,018 reviewed resources
-- [Self-reflection](https://awesomecua.com/topics/self-reflection/index.md): 156 reviewed resources
+- [Self-reflection](https://awesomecua.com/topics/self-reflection/index.md): 157 reviewed resources
 - [State tracking](https://awesomecua.com/topics/state-tracking/index.md): 160 reviewed resources
 - [Survey](https://awesomecua.com/topics/survey/index.md): 53 reviewed resources
 - [Tool integration](https://awesomecua.com/topics/tool-integration/index.md): 1,402 reviewed resources
@@ -62,5 +62,5 @@ HTML page: https://awesomecua.com/catalog/ · Catalog index: https://awesomecua.
 - [UI design](https://awesomecua.com/topics/ui-design/index.md): 141 reviewed resources
 - [Video](https://awesomecua.com/topics/video/index.md): 86 reviewed resources
 - [Web navigation](https://awesomecua.com/topics/web-navigation/index.md): 1,767 reviewed resources
-- [Workflows](https://awesomecua.com/topics/workflow/index.md): 563 reviewed resources
+- [Workflows](https://awesomecua.com/topics/workflow/index.md): 564 reviewed resources
 - [World models](https://awesomecua.com/topics/world-models/index.md): 91 reviewed resources

@@ -1,7 +1,7 @@
 ---
 title: "计算机使用智能体框架（第 5 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/categories/framework/page/5/
-updated: 2026-11-10
+updated: 2026-12-09
 type: category
 lang: zh-CN
 ---
@@ -93,6 +93,7 @@ HTML 页面：https://awesomecua.com/zh/categories/framework/page/5/ · [English
 - [OpenMemory (LongMemory)](https://awesomecua.com/zh/resources/github-caviraoss-openmemory/)：OpenMemory 为长时程 AI 智能体提供本地优先的时序图记忆、衰减评分和 MCP 集成。
 - [OpenMobile code](https://awesomecua.com/zh/resources/github-njucckevin-openmobile-code/)：面向 AndroidWorld 的 OpenMobile 流程：随机游走探索、基于记忆合成任务指令、学习者与专家策略切换采样、转换为 LLaMA-Factory SFT 数据及 AndroidWorld 评估。
 - [OpenQA](https://awesomecua.com/zh/resources/github-openqa-labs-openqa/)：OpenQA 是开源的智能体浏览器测试框架，通过动态解析选择器来执行自然语言测试断言。
+- [OpenSkill](https://awesomecua.com/zh/resources/github-openlair-openskill/)：面向开放世界智能体自我进化的框架，通过检索公开文档与验证锚点，在隔离 Docker 沙盒中自动构建可复用的 SKILL.md 技能与确定性 pytest 虚拟验证器。
 - [OpenTeam](https://awesomecua.com/zh/resources/github-raghavpillai-openteam/)：可自行托管的多智能体平台，具备持久记忆、浏览器自动化和计算机使用执行能力。
 - [OpenTiny NEXT-SDKs (WebMCP)](https://awesomecua.com/zh/resources/github-opentiny-webmcp-sdk/)：OpenTiny NEXT-SDKs 实现了页面内 WebMCP 服务器、polyfill 和 WebSkills，使 AI 智能体能够直接调用网页应用的功能。
 - [Operant](https://awesomecua.com/zh/resources/github-alpharomerojl-operant/)：本地优先的桌面智能体运行时，将探索性 AI 轨迹编译为由不变条件约束的确定性技能。
@@ -111,4 +112,3 @@ HTML 页面：https://awesomecua.com/zh/categories/framework/page/5/ · [English
 - [Pactora](https://awesomecua.com/zh/resources/github-mrnetwork0001-pactora/)：WebMCP 市场与验证测试框架，配有闭环自修复浏览器验证器。
 - [page-agent-sdk](https://awesomecua.com/zh/resources/github-whyymj-page-agent-sdk/)：页面内 AI 助手 SDK，可挂载聊天组件，并让 LLM 通过经过模式验证的工具安全地读取和修改网页状态。
 - [PageRunner](https://awesomecua.com/zh/resources/github-say-5-pagerunner/)：PageRunner 是浏览器智能体编排平台，提供有界执行循环、确定性重放和标准轨迹验证。
-- [Paragent](https://awesomecua.com/zh/resources/github-myselfsiddharth-paragent/)：有状态的浏览器执行层，只需记录一次智能体任务，即可在无需调用 LLM 的情况下重放，并在选择器变化时自行修复。

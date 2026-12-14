@@ -1,7 +1,7 @@
 ---
 title: "Evaluation — computer-use research, page 24 | AwesomeCUA"
 url: https://awesomecua.com/topics/evaluation/page/24/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---
@@ -58,6 +58,7 @@ Full list: https://awesomecua.com/topics/evaluation/index.md
 - [openadapt-viewer](https://awesomecua.com/resources/github-openadaptai-openadapt-viewer/)
 - [OpenMobile-2 code](https://awesomecua.com/resources/github-openmobile2-openmobile2-code/)
 - [OpenQA](https://awesomecua.com/resources/github-openqa-labs-openqa/)
+- [OpenSkill](https://awesomecua.com/resources/github-openlair-openskill/)
 - [Optics Framework](https://awesomecua.com/resources/github-mozarkai-optics-framework/)
 - [ora webmcp](https://awesomecua.com/resources/github-ora-webmcp/)
 - [ORBIT framework](https://awesomecua.com/resources/github-wlanderson0-orbit/)
@@ -71,4 +72,3 @@ Full list: https://awesomecua.com/topics/evaluation/index.md
 - [Pactora](https://awesomecua.com/resources/github-mrnetwork0001-pactora/)
 - [periscope-mcp](https://awesomecua.com/resources/github-segentic-lab-periscope-mcp/)
 - [PhantomJS](https://awesomecua.com/resources/github-ariya-phantomjs/)
-- [PixelCheck](https://awesomecua.com/resources/github-xcodethink-pixelcheck/)

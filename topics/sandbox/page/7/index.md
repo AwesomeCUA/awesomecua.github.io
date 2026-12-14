@@ -1,7 +1,7 @@
 ---
 title: "Sandboxes — computer-use research, page 7 | AwesomeCUA"
 url: https://awesomecua.com/topics/sandbox/page/7/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---
@@ -12,6 +12,7 @@ HTML page: https://awesomecua.com/topics/sandbox/page/7/
 
 Full list: https://awesomecua.com/topics/sandbox/index.md
 
+- [Unraid Camofox Stealth Browser](https://awesomecua.com/resources/github-mircoblitz-unraid-camofox-stealth-browser/)
 - [UseAgent](https://awesomecua.com/resources/github-useagenthq-useagent/)
 - [vadgr-agent-os](https://awesomecua.com/resources/github-montbrain-vadgr-agent-os/)
 - [Valk](https://awesomecua.com/resources/github-ercbot-valk/)

@@ -1,7 +1,7 @@
 ---
 title: "Workflows — computer-use research, page 5 | AwesomeCUA"
 url: https://awesomecua.com/topics/workflow/page/5/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---

@@ -14,6 +14,32 @@
   ],
   "items": [
     {
+      "id": "https://awesomecua.com/resources/github-openlair-openskill/",
+      "url": "https://awesomecua.com/resources/github-openlair-openskill/",
+      "external_url": "https://github.com/OpenLAIR/OpenSkill",
+      "title": "OpenSkill",
+      "content_text": "Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks.",
+      "summary": "Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks.",
+      "date_published": "2026-12-09T05:34:00Z",
+      "date_modified": "2026-12-09T05:34:00Z",
+      "tags": [
+        "framework",
+        "self-reflection",
+        "sandbox",
+        "evaluation",
+        "workflow"
+      ],
+      "_awesomecua": {
+        "kind": "framework",
+        "review_status": "curated",
+        "environments": [
+          "cross-platform"
+        ],
+        "record_json": "https://awesomecua.com/resources/github-openlair-openskill/record.json",
+        "markdown": "https://awesomecua.com/resources/github-openlair-openskill/index.md"
+      }
+    },
+    {
       "id": "https://awesomecua.com/resources/url-1aa4168c796c15476b97/",
       "url": "https://awesomecua.com/resources/url-1aa4168c796c15476b97/",
       "external_url": "https://www.strawberrybrowser.com",
@@ -2478,30 +2504,6 @@
         ],
         "record_json": "https://awesomecua.com/resources/github-feder-cr-invisible-puppeteer/record.json",
         "markdown": "https://awesomecua.com/resources/github-feder-cr-invisible-puppeteer/index.md"
-      }
-    },
-    {
-      "id": "https://awesomecua.com/resources/github-feder-cr-invisible-selenium/",
-      "url": "https://awesomecua.com/resources/github-feder-cr-invisible-selenium/",
-      "external_url": "https://github.com/feder-cr/invisible_selenium",
-      "title": "invisible_selenium",
-      "content_text": "A Python package with Selenium's webdriver API that drives an anti-detect Firefox without geckodriver, setting the browser fingerprint inside the engine and moving the mouse along humanized paths.",
-      "summary": "A Python package with Selenium's webdriver API that drives an anti-detect Firefox without geckodriver, setting the browser fingerprint inside the engine and moving the mouse along humanized paths.",
-      "date_published": "2026-11-10T05:17:39Z",
-      "date_modified": "2026-11-10T06:29:23Z",
-      "tags": [
-        "tool",
-        "automation",
-        "web-navigation"
-      ],
-      "_awesomecua": {
-        "kind": "tool",
-        "review_status": "curated",
-        "environments": [
-          "web"
-        ],
-        "record_json": "https://awesomecua.com/resources/github-feder-cr-invisible-selenium/record.json",
-        "markdown": "https://awesomecua.com/resources/github-feder-cr-invisible-selenium/index.md"
       }
     }
   ]

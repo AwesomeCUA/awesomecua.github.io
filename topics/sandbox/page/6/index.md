@@ -1,7 +1,7 @@
 ---
 title: "Sandboxes — computer-use research, page 6 | AwesomeCUA"
 url: https://awesomecua.com/topics/sandbox/page/6/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---
@@ -13,6 +13,7 @@ HTML page: https://awesomecua.com/topics/sandbox/page/6/
 Full list: https://awesomecua.com/topics/sandbox/index.md
 
 - [OpenMobile-2 extended Android AVDs](https://awesomecua.com/resources/url-f039da43799772645c92/)
+- [OpenSkill](https://awesomecua.com/resources/github-openlair-openskill/)
 - [Orbit UI](https://awesomecua.com/resources/github-aadya940-orbit-ui/)
 - [Orchard-Agentic](https://awesomecua.com/resources/github-microsoft-orchard-agentic/)
 - [orion-vm-arm](https://awesomecua.com/resources/url-7e2e6225864f97b5238c/)
@@ -71,4 +72,3 @@ Full list: https://awesomecua.com/topics/sandbox/index.md
 - [Trope CUA](https://awesomecua.com/resources/github-tropeai-trope-cua/)
 - [Twiko](https://awesomecua.com/resources/github-ezocomp118-source-twiko/)
 - [Undetectable Browser MCP Server](https://awesomecua.com/resources/github-undetectable-io-undetectable-browser-mcp/)
-- [Unraid Camofox Stealth Browser](https://awesomecua.com/resources/github-mircoblitz-unraid-camofox-stealth-browser/)

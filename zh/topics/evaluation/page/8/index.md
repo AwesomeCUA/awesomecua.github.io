@@ -1,7 +1,7 @@
 ---
 title: "评测：Computer-Use 研究与资源（第 8 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/evaluation/page/8/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---

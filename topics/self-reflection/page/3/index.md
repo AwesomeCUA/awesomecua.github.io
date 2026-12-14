@@ -1,7 +1,7 @@
 ---
 title: "Self-reflection — computer-use research, page 3 | AwesomeCUA"
 url: https://awesomecua.com/topics/self-reflection/page/3/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---
@@ -19,6 +19,7 @@ Full list: https://awesomecua.com/topics/self-reflection/index.md
 - [NORTHTEK Ghost](https://awesomecua.com/resources/github-northtekdevs-ghost/)
 - [Open Frame](https://awesomecua.com/resources/github-off-camber-open-frame/)
 - [OpenAmer Agent](https://awesomecua.com/resources/github-openamer-openamer/)
+- [OpenSkill](https://awesomecua.com/resources/github-openlair-openskill/)
 - [OpenVINO Autonomous GUI Agent](https://awesomecua.com/resources/github-shehrozkashif-openvino-autonomous-gui-agent/)
 - [Orquestrador de Features](https://awesomecua.com/resources/github-gustavo-em-orchestrator-features/)
 - [OS-Symphony](https://awesomecua.com/resources/github-os-copilot-os-symphony/)

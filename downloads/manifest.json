@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "3d825ef74eccbb0ee63ccdea382a0d7db01f5728cc10e50c6beb7763597fa40d",
+  "catalog_sha256": "c5d180db70d8aab521587f8493caa278a6f0129602a6e0877fbbe19e8a66e7f2",
   "source_repository": "https://github.com/reacher-z/Awesome-CUA",
   "source_catalog": "/downloads/catalog.jsonl",
   "publication_build_info": "/data/build-info.json",
@@ -22,12 +22,12 @@
       "format": "JSONL",
       "media_type": "application/x-ndjson",
       "count": {
-        "value": 6714,
+        "value": 6715,
         "unit": "resources"
       },
       "scope": "active",
-      "bytes": 15860285,
-      "sha256": "3d825ef74eccbb0ee63ccdea382a0d7db01f5728cc10e50c6beb7763597fa40d"
+      "bytes": 15862277,
+      "sha256": "c5d180db70d8aab521587f8493caa278a6f0129602a6e0877fbbe19e8a66e7f2"
     },
     {
       "id": "catalog-json",
@@ -44,12 +44,12 @@
       "format": "JSON",
       "media_type": "application/json",
       "count": {
-        "value": 6714,
+        "value": 6715,
         "unit": "resources"
       },
       "scope": "active",
-      "bytes": 15175597,
-      "sha256": "18f178dc5d12e67c9e7b8dbb04e754e864e66d771b419759c8f07a82201e3f47"
+      "bytes": 15177497,
+      "sha256": "219722825d3f6655d6a2dcb768b0aaaa02c8f86f8b2f3ac5946e13113a26a9ae"
     },
     {
       "id": "catalog-sqlite",
@@ -66,12 +66,12 @@
       "format": "SQLite",
       "media_type": "application/vnd.sqlite3",
       "count": {
-        "value": 6714,
+        "value": 6715,
         "unit": "resources"
       },
       "scope": "active",
-      "bytes": 31240192,
-      "sha256": "76bc7e1c21a44221575d9cdfa68b08d857b3b793acda8941ea14e63621f73ffb"
+      "bytes": 31248384,
+      "sha256": "cb374b8d1ddba2e204e1591ebdea31665b99f306e770926a8209a4698b73bce0"
     },
     {
       "id": "rag-reviewed",
@@ -88,12 +88,12 @@
       "format": "JSONL",
       "media_type": "application/x-ndjson",
       "count": {
-        "value": 5347,
+        "value": 5348,
         "unit": "documents"
       },
       "scope": "reviewed",
-      "bytes": 18249425,
-      "sha256": "084902b38f61ce58073772070ce6cee461f1e0f47354315d5ed807b21b1542dc"
+      "bytes": 18252162,
+      "sha256": "07042a3968e9598b2c3c289a48ec71fe929f0a0083f67ebba07f9a92113c389f"
     },
     {
       "id": "rag-all",
@@ -110,12 +110,12 @@
       "format": "JSONL",
       "media_type": "application/x-ndjson",
       "count": {
-        "value": 6714,
+        "value": 6715,
         "unit": "documents"
       },
       "scope": "active",
-      "bytes": 22823531,
-      "sha256": "3b1473ac1ed9f2ac82303dc0c5c91eb408887953a1359d0f6bb9f4371306d81c"
+      "bytes": 22826268,
+      "sha256": "16cf7fc2bbb22b6ddf8b46314bee7e4a1470b1380cbae5dfbffadba2fad84479"
     },
     {
       "id": "rag-manifest",
@@ -137,7 +137,7 @@
       },
       "scope": "provenance",
       "bytes": 958,
-      "sha256": "1a32ec6f0cde634f00871b5d79bef6e495bfcdf0cafe8a9ec9458541f96a80e8"
+      "sha256": "99db1b99588fab95afc513296c6a87a3ed4dfcc5b78e5828862f2e1d368db730"
     },
     {
       "id": "citations-bib",
@@ -291,7 +291,7 @@
       },
       "scope": "provenance",
       "bytes": 3596,
-      "sha256": "2f487a48c2ae6daa875ff7a1e8cc5f9aa10c18dacbbc253804482e28da0d757c"
+      "sha256": "3451d8c638fc5d59559da2eff518ca3bdaf85f24748cac0389616d8600031656"
     },
     {
       "id": "topics",
@@ -312,8 +312,8 @@
         "unit": "topics"
       },
       "scope": "reviewed",
-      "bytes": 643677,
-      "sha256": "23101561e253b91c529b61676c442d3a7c731ebb647058462c06d9a640fb4f3d"
+      "bytes": 643825,
+      "sha256": "efc8c2c76aaee5ef60ac227a25b68daaa3d1aeb2c4882ae88a6a7130c804d096"
     },
     {
       "id": "benchmarks-profiles",
@@ -401,7 +401,7 @@
       },
       "scope": "provenance",
       "bytes": 502877,
-      "sha256": "5f0369255310463b00c4668c070058a01a3d9641cfb2f0b27693d482aae3aa6a"
+      "sha256": "da2371eed8eb8d5759253abc809429eab8b77b1149b73c662a15fcda00b309b2"
     },
     {
       "id": "sources",
@@ -555,7 +555,7 @@
       },
       "scope": "candidate-observations",
       "bytes": 452411,
-      "sha256": "cab9ee30e260cfda3c36502490c4df8a1f3cb320a0e44dbe1cfef744a24b8032"
+      "sha256": "acc87c36fdc93d91a25144ea7ed60a0f267f9b357d5eefa3ac1650c48c0bf484"
     },
     {
       "id": "resource-schema-json",

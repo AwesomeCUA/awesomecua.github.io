@@ -1,7 +1,7 @@
 ---
 title: "Sandboxes — computer-use research, page 2 | AwesomeCUA"
 url: https://awesomecua.com/topics/sandbox/page/2/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---

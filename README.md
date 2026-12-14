@@ -43,7 +43,7 @@ python3 scripts/catalog.py get arxiv:2404.07972 --related --json
 
 </details>
 
-**5,347 curated resources** · **1,718 reviewed papers and surveys** · **104 discovery documents**
+**5,348 curated resources** · **1,718 reviewed papers and surveys** · **104 discovery documents**
 
 Evidence snapshot: 2026-12-10T00:39:42Z. 1,367 records awaiting review and 217 discovered candidates are listed in the [coverage ledger](https://awesomecua.com/coverage/).
 
@@ -62,7 +62,7 @@ A computer-use agent observes software interfaces, chooses and executes actions,
 | Datasets | 278 | [Open directory](https://awesomecua.com/categories/dataset/) |
 | Benchmarks | 309 | [Open directory](https://awesomecua.com/categories/benchmark/) |
 | Agents | 479 | [Open directory](https://awesomecua.com/categories/agent/) |
-| Frameworks | 672 | [Open directory](https://awesomecua.com/categories/framework/) |
+| Frameworks | 673 | [Open directory](https://awesomecua.com/categories/framework/) |
 | Infrastructure | 122 | [Open directory](https://awesomecua.com/categories/infrastructure/) |
 | Tools | 1,162 | [Open directory](https://awesomecua.com/categories/tool/) |
 | Products | 75 | [Open directory](https://awesomecua.com/categories/product/) |

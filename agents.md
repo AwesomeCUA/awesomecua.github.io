@@ -1,6 +1,6 @@
 # Awesome CUA for agents
 
-Awesome CUA (Awesome Computer-Use Agents, https://awesomecua.com/) is a source-backed catalog of computer-use, GUI, browser and mobile agents: 5,347 curated resources (1,718 papers and surveys, 3,629 models, datasets, benchmarks, agents, frameworks, tools and products), each reviewed against a primary source. 1,367 metadata-only bibliography records are labeled separately. Snapshot 2026-12-10T00:39:42Z.
+Awesome CUA (Awesome Computer-Use Agents, https://awesomecua.com/) is a source-backed catalog of computer-use, GUI, browser and mobile agents: 5,348 curated resources (1,718 papers and surveys, 3,630 models, datasets, benchmarks, agents, frameworks, tools and products), each reviewed against a primary source. 1,367 metadata-only bibliography records are labeled separately. Snapshot 2026-12-10T00:39:42Z.
 
 ## Read one item
 
@@ -70,11 +70,11 @@ Hugging Face mirror: `load_dataset("TIGER-Lab/AwesomeCUA", "resources")`.
 
 ### What is Awesome CUA?
 
-Awesome CUA is a source-backed catalog of computer-use, GUI, browser and mobile agents: 5,347 reviewed papers, models, datasets, benchmarks, agents, frameworks, tools and products, each linked to its primary source.
+Awesome CUA is a source-backed catalog of computer-use, GUI, browser and mobile agents: 5,348 reviewed papers, models, datasets, benchmarks, agents, frameworks, tools and products, each linked to its primary source.
 
 ### How many resources does it list?
 
-5,347 reviewed records: 1,718 papers and surveys and 3,629 other resources, including 309 benchmarks, 278 datasets, 475 models, 479 agents, 672 frameworks and 1,162 tools. 1,367 metadata-only bibliography records and 217 scan finds are listed separately.
+5,348 reviewed records: 1,718 papers and surveys and 3,630 other resources, including 309 benchmarks, 278 datasets, 475 models, 479 agents, 673 frameworks and 1,162 tools. 1,367 metadata-only bibliography records and 217 scan finds are listed separately.
 
 ### How is each record reviewed?
 

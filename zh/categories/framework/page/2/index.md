@@ -1,7 +1,7 @@
 ---
 title: "计算机使用智能体框架（第 2 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/categories/framework/page/2/
-updated: 2026-11-10
+updated: 2026-12-09
 type: category
 lang: zh-CN
 ---

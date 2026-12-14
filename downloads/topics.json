@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "3d825ef74eccbb0ee63ccdea382a0d7db01f5728cc10e50c6beb7763597fa40d",
+  "catalog_sha256": "c5d180db70d8aab521587f8493caa278a6f0129602a6e0877fbbe19e8a66e7f2",
   "membership_policy": "Explicit reviewed topic tags only; curated core/adjacent resources. No title-based inference.",
   "count_policy": "A resource can belong to several topics.",
   "citation_policy": "Default retained-source edition; source-specific author/date precision and paper versions are preserved.",
-  "reviewed_resources": 5347,
-  "resources_with_topics": 5347,
+  "reviewed_resources": 5348,
+  "resources_with_topics": 5348,
   "reviewed_resources_without_topics": 0,
   "topics": [
     {
@@ -3465,12 +3465,12 @@
         "zh": "评测"
       },
       "counts": {
-        "total": 1541,
+        "total": 1542,
         "papers": 835,
         "benchmarks": 307,
         "datasets": 101,
         "models": 29,
-        "systems": 257,
+        "systems": 258,
         "learning": 12
       },
       "resource_ids": [
@@ -4589,6 +4589,7 @@
         "github:openautocoder/agentless",
         "github:openbmb/tell_me_more",
         "github:openhands/open-operator",
+        "github:openlair/openskill",
         "github:openmobile2/mobilegym-plusplus",
         "github:openmobile2/openmobile2-code",
         "github:openqa-cn/codexqa",
@@ -5023,9 +5024,9 @@
       "exports": [
         {
           "url": "/downloads/topics/evaluation/records.jsonl",
-          "records": 1541,
-          "bytes": 4358411,
-          "sha256": "fe82cc59ca25d02dce660ea811039e71bf5f5d7d489735c6c4721687b82e1d3e"
+          "records": 1542,
+          "bytes": 4360403,
+          "sha256": "4896ff1f3de50cd49cf71f8845d3264f32d2140ecfbf2afea40629e4a0c71b81"
         },
         {
           "url": "/downloads/topics/evaluation/citations.bib",
@@ -11236,12 +11237,12 @@
         "zh": "沙箱"
       },
       "counts": {
-        "total": 381,
+        "total": 382,
         "papers": 69,
         "benchmarks": 32,
         "datasets": 1,
         "models": 0,
-        "systems": 276,
+        "systems": 277,
         "learning": 3
       },
       "resource_ids": [
@@ -11508,6 +11509,7 @@
         "github:openai/codex",
         "github:opencodexlabs/open-codex-computer-use",
         "github:openhands/openhands",
+        "github:openlair/openskill",
         "github:openminis/openminis",
         "github:orvii/doppel",
         "github:osu-nlp-group/redteamcua",
@@ -11634,9 +11636,9 @@
       "exports": [
         {
           "url": "/downloads/topics/sandbox/records.jsonl",
-          "records": 381,
-          "bytes": 769286,
-          "sha256": "08715f0e669954d297d7577954109bc3e8943def5e220542921a83eb5f0e9cbb"
+          "records": 382,
+          "bytes": 771278,
+          "sha256": "1dd48088bacdd13a7668ab6056a2331e8afb77646e42775d8598ba9d93d0992c"
         },
         {
           "url": "/downloads/topics/sandbox/citations.bib",
@@ -12821,12 +12823,12 @@
         "zh": "自我反思"
       },
       "counts": {
-        "total": 156,
+        "total": 157,
         "papers": 55,
         "benchmarks": 7,
         "datasets": 2,
         "models": 8,
-        "systems": 84,
+        "systems": 85,
         "learning": 0
       },
       "resource_ids": [
@@ -12942,6 +12944,7 @@
         "github:oosuhada/browser-reliability-runtime",
         "github:openamer/openamer",
         "github:opendfm/moba",
+        "github:openlair/openskill",
         "github:os-copilot/os-symphony",
         "github:penghao-wu/gui_reflection",
         "github:pockyitachi/q-reflector",
@@ -12994,9 +12997,9 @@
       "exports": [
         {
           "url": "/downloads/topics/self-reflection/records.jsonl",
-          "records": 156,
-          "bytes": 369136,
-          "sha256": "bf79bfc1c93ff1def2396468e5aa7536ca4a19f695d22c06c79459b8e56c5179"
+          "records": 157,
+          "bytes": 371128,
+          "sha256": "75a41f04fef740ecd00e9746893ea1a1f73295533ffe720d2a4b87845726f693"
         },
         {
           "url": "/downloads/topics/self-reflection/citations.bib",
@@ -16988,12 +16991,12 @@
         "zh": "工作流"
       },
       "counts": {
-        "total": 563,
+        "total": 564,
         "papers": 142,
         "benchmarks": 30,
         "datasets": 9,
         "models": 3,
-        "systems": 369,
+        "systems": 370,
         "learning": 10
       },
       "resource_ids": [
@@ -17374,6 +17377,7 @@
         "github:openbmb/ioa",
         "github:openclaw/openclaw",
         "github:openclawcity/city-webmcp",
+        "github:openlair/openskill",
         "github:openqa-cn/codexqa",
         "github:openvuser/vuser",
         "github:orgoai/bops",
@@ -17568,9 +17572,9 @@
       "exports": [
         {
           "url": "/downloads/topics/workflow/records.jsonl",
-          "records": 563,
-          "bytes": 1203130,
-          "sha256": "59c2403de31944682998476962f600a2dce1b8cc5dadb85517dda05c9c298881"
+          "records": 564,
+          "bytes": 1205122,
+          "sha256": "ca079d36f7595db5ee940a8ce853b6ba16b82573bbb65934bf93ee20b0c653ac"
         },
         {
           "url": "/downloads/topics/workflow/citations.bib",

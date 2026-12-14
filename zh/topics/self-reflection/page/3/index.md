@@ -1,7 +1,7 @@
 ---
 title: "自我反思：Computer-Use 研究与资源（第 3 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/self-reflection/page/3/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---
@@ -19,6 +19,7 @@ HTML 页面：https://awesomecua.com/zh/topics/self-reflection/page/3/
 - [NORTHTEK Ghost](https://awesomecua.com/zh/resources/github-northtekdevs-ghost/)
 - [Open Frame](https://awesomecua.com/zh/resources/github-off-camber-open-frame/)
 - [OpenAmer Agent](https://awesomecua.com/zh/resources/github-openamer-openamer/)
+- [OpenSkill](https://awesomecua.com/zh/resources/github-openlair-openskill/)
 - [OpenVINO Autonomous GUI Agent](https://awesomecua.com/zh/resources/github-shehrozkashif-openvino-autonomous-gui-agent/)
 - [Orquestrador de Features](https://awesomecua.com/zh/resources/github-gustavo-em-orchestrator-features/)
 - [OS-Symphony](https://awesomecua.com/zh/resources/github-os-copilot-os-symphony/)

@@ -1,7 +1,7 @@
 ---
 title: "沙箱：Computer-Use 研究与资源（第 4 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/sandbox/page/4/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---

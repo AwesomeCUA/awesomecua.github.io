@@ -1,7 +1,7 @@
 ---
 title: "Computer-use agent frameworks, page 6 | AwesomeCUA"
 url: https://awesomecua.com/categories/framework/page/6/
-updated: 2026-11-10
+updated: 2026-12-09
 type: category
 lang: en
 ---
@@ -12,6 +12,7 @@ HTML page: https://awesomecua.com/categories/framework/page/6/
 
 Full category annotations: https://awesomecua.com/categories/framework/index.md
 
+- [Paragent](https://awesomecua.com/resources/github-myselfsiddharth-paragent/)
 - [PatchBridge Agent](https://awesomecua.com/resources/github-hanhan666666-patchbridge-agent/)
 - [Peerframe OpenBot](https://awesomecua.com/resources/github-peerframe-openbot/)
 - [perceive](https://awesomecua.com/resources/github-gauthierpiarrette-perceive/)
@@ -111,4 +112,3 @@ Full category annotations: https://awesomecua.com/categories/framework/index.md
 - [taproot](https://awesomecua.com/resources/github-shivampkumar-taproot/)
 - [taskforge](https://awesomecua.com/resources/github-huzjie-taskforge/)
 - [TestDriver SDK](https://awesomecua.com/resources/github-testdriverai-testdriverai/)
-- [TEX (tex-browse-use)](https://awesomecua.com/resources/github-hanzmaulwurf-tex-browse-use/)

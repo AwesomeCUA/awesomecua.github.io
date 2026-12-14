@@ -8,7 +8,7 @@ lang: en
 
 # Coverage and verification ledger
 
-5,347 curated resources and 1,367 records with verified bibliographic metadata awaiting review.
+5,348 curated resources and 1,367 records with verified bibliographic metadata awaiting review.
 
 Evidence snapshot: 2026-12-10T00:39:42Z. Resource types can refer to different parts of the same project.
 

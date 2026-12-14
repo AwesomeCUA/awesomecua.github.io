@@ -1,7 +1,7 @@
 ---
 title: "Computer-use agent frameworks, page 3 | AwesomeCUA"
 url: https://awesomecua.com/categories/framework/page/3/
-updated: 2026-11-10
+updated: 2026-12-09
 type: category
 lang: en
 ---

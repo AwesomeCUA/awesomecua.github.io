@@ -1,7 +1,7 @@
 ---
 title: "Computer-use agent frameworks, page 5 | AwesomeCUA"
 url: https://awesomecua.com/categories/framework/page/5/
-updated: 2026-11-10
+updated: 2026-12-09
 type: category
 lang: en
 ---
@@ -93,6 +93,7 @@ Full category annotations: https://awesomecua.com/categories/framework/index.md
 - [OpenMemory (LongMemory)](https://awesomecua.com/resources/github-caviraoss-openmemory/)
 - [OpenMobile code](https://awesomecua.com/resources/github-njucckevin-openmobile-code/)
 - [OpenQA](https://awesomecua.com/resources/github-openqa-labs-openqa/)
+- [OpenSkill](https://awesomecua.com/resources/github-openlair-openskill/)
 - [OpenTeam](https://awesomecua.com/resources/github-raghavpillai-openteam/)
 - [OpenTiny NEXT-SDKs (WebMCP)](https://awesomecua.com/resources/github-opentiny-webmcp-sdk/)
 - [Operant](https://awesomecua.com/resources/github-alpharomerojl-operant/)
@@ -111,4 +112,3 @@ Full category annotations: https://awesomecua.com/categories/framework/index.md
 - [Pactora](https://awesomecua.com/resources/github-mrnetwork0001-pactora/)
 - [page-agent-sdk](https://awesomecua.com/resources/github-whyymj-page-agent-sdk/)
 - [PageRunner](https://awesomecua.com/resources/github-say-5-pagerunner/)
-- [Paragent](https://awesomecua.com/resources/github-myselfsiddharth-paragent/)

@@ -1,7 +1,7 @@
 ---
 title: "Evaluation — computer-use research | AwesomeCUA"
 url: https://awesomecua.com/topics/evaluation/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: en
 ---
@@ -2878,6 +2878,8 @@ Full source records: https://awesomecua.com/downloads/topics/evaluation/records.
   Evaluation adapters and training guidance for OpenMobile-2 across Android emulators and browser-rendered mobile simulation.
 - [OpenQA](https://awesomecua.com/resources/github-openqa-labs-openqa/) — Date not recorded
   OpenQA is an open-source agentic browser testing harness that executes natural-language test assertions with dynamic selector resolution.
+- [OpenSkill](https://awesomecua.com/resources/github-openlair-openskill/) — Date not recorded
+  Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks.
 - [Optics Framework](https://awesomecua.com/resources/github-mozarkai-optics-framework/) — Date not recorded
   Optics Framework is a self-healing test automation engine for mobile, web, and TV interfaces with Vision/OCR fallback and an MCP server.
 - [ora webmcp](https://awesomecua.com/resources/github-ora-webmcp/) — Date not recorded

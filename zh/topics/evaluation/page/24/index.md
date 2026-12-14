@@ -1,7 +1,7 @@
 ---
 title: "评测：Computer-Use 研究与资源（第 24 页） | AwesomeCUA"
 url: https://awesomecua.com/zh/topics/evaluation/page/24/
-updated: 2026-11-10
+updated: 2026-12-09
 type: topic
 lang: zh-CN
 ---
@@ -58,6 +58,7 @@ HTML 页面：https://awesomecua.com/zh/topics/evaluation/page/24/
 - [openadapt-viewer](https://awesomecua.com/zh/resources/github-openadaptai-openadapt-viewer/)
 - [OpenMobile-2 code](https://awesomecua.com/zh/resources/github-openmobile2-openmobile2-code/)
 - [OpenQA](https://awesomecua.com/zh/resources/github-openqa-labs-openqa/)
+- [OpenSkill](https://awesomecua.com/zh/resources/github-openlair-openskill/)
 - [Optics Framework](https://awesomecua.com/zh/resources/github-mozarkai-optics-framework/)
 - [ora webmcp](https://awesomecua.com/zh/resources/github-ora-webmcp/)
 - [ORBIT framework](https://awesomecua.com/zh/resources/github-wlanderson0-orbit/)
@@ -71,4 +72,3 @@ HTML 页面：https://awesomecua.com/zh/topics/evaluation/page/24/
 - [Pactora](https://awesomecua.com/zh/resources/github-mrnetwork0001-pactora/)
 - [periscope-mcp](https://awesomecua.com/zh/resources/github-segentic-lab-periscope-mcp/)
 - [PhantomJS](https://awesomecua.com/zh/resources/github-ariya-phantomjs/)
-- [PixelCheck](https://awesomecua.com/zh/resources/github-xcodethink-pixelcheck/)
