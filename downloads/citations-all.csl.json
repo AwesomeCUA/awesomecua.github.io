@@ -219399,6 +219399,79 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.11499v1",
+    "archive": "arXiv",
+    "archive_location": "2612.11499",
+    "author": [
+      {
+        "literal": "Hanlin Chen"
+      },
+      {
+        "literal": "Chung-Ching Lin"
+      },
+      {
+        "literal": "Yuyang Zhao"
+      },
+      {
+        "literal": "Dongyue Lu"
+      },
+      {
+        "literal": "Zhengyuan Yang"
+      },
+      {
+        "literal": "Xiaofei Wang"
+      },
+      {
+        "literal": "Kevin Lin"
+      },
+      {
+        "literal": "Zhendong Wang"
+      },
+      {
+        "literal": "Yu Yang"
+      },
+      {
+        "literal": "Lijuan Wang"
+      }
+    ],
+    "citation-key": "arxiv_2612_11499",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "a3cc74b34c2e64dc0a43a90495ae030e2e804ebfabd3a70c93cd810f339c5a19",
+        "submitted_at": "2026-12-07T17:05:07Z",
+        "updated_at": "2026-12-07T17:05:07Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.11499v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.11499",
+      "catalog_id": "arxiv:2612.11499",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-07",
+      "identifiers": {
+        "arxiv": "2612.11499"
+      },
+      "record_updated_at": "2026-12-07"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.11499",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T17:05:07Z.",
+    "title": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2612.11614v1",
     "archive": "arXiv",
     "archive_location": "2612.11614",
@@ -221103,6 +221176,396 @@
     },
     "note": "First published: 2026-12-11; Recorded arXiv version: v1; Recorded version updated: 2026-12-11T10:50:41Z.",
     "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.19426v1",
+    "archive": "arXiv",
+    "archive_location": "2612.19426",
+    "author": [
+      {
+        "literal": "Sergio Valderrama"
+      },
+      {
+        "literal": "Taya Ambrose"
+      },
+      {
+        "literal": "Sebastian Castro"
+      },
+      {
+        "literal": "Nancy Lau"
+      },
+      {
+        "literal": "Graham Klingler"
+      },
+      {
+        "literal": "Alvaro A. Cardenas"
+      }
+    ],
+    "citation-key": "arxiv_2612_19426",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "8a04afd78196b99ac9fdc7cc35e0ccbada276575e2d84014e2717d7df3c10824",
+        "submitted_at": "2026-12-11T21:41:48Z",
+        "updated_at": "2026-12-11T21:41:48Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.19426v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.19426",
+      "catalog_id": "arxiv:2612.19426",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-11",
+      "identifiers": {
+        "arxiv": "2612.19426"
+      },
+      "record_updated_at": "2026-12-11"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.19426",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          11
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-11; Recorded arXiv version: v1; Recorded version updated: 2026-12-11T21:41:48Z.",
+    "title": "ShellSleuth: A Pipeline and Dataset for Command Line Behavior Analysis",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.19785v1",
+    "archive": "arXiv",
+    "archive_location": "2612.19785",
+    "author": [
+      {
+        "literal": "Mingjing Yi"
+      },
+      {
+        "literal": "Yu Zhu"
+      },
+      {
+        "literal": "Baolin Liu"
+      },
+      {
+        "literal": "Zongyuan Yang"
+      },
+      {
+        "literal": "Yuke Lou"
+      },
+      {
+        "literal": "Yang Han"
+      },
+      {
+        "literal": "Shimu Wang"
+      },
+      {
+        "literal": "Zhengdong Guo"
+      }
+    ],
+    "citation-key": "arxiv_2612_19785",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "ea6b789f1e57542f7e5889dfae5da78a0ab35ebd301c17302a7fe29c9c6c14a4",
+        "submitted_at": "2026-12-12T09:09:50Z",
+        "updated_at": "2026-12-12T09:09:50Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.19785v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.19785",
+      "catalog_id": "arxiv:2612.19785",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-12",
+      "identifiers": {
+        "arxiv": "2612.19785"
+      },
+      "record_updated_at": "2026-12-12"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.19785",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-12; Recorded arXiv version: v1; Recorded version updated: 2026-12-12T09:09:50Z.",
+    "title": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.20095v1",
+    "archive": "arXiv",
+    "archive_location": "2612.20095",
+    "author": [
+      {
+        "literal": "Hannuo Zhang"
+      },
+      {
+        "literal": "Zhixiang Chi"
+      },
+      {
+        "literal": "Seyed Mehdi Ayyoubzadeh"
+      },
+      {
+        "literal": "Yuanhao Yu"
+      },
+      {
+        "literal": "Yang Wang"
+      },
+      {
+        "literal": "Xinxin Zuo"
+      }
+    ],
+    "citation-key": "arxiv_2612_20095",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "f353adff9e40a52089c549d3d94c816522fecaf3f71e454d4e70b271db57b931",
+        "submitted_at": "2026-12-12T16:19:32Z",
+        "updated_at": "2026-12-12T16:19:32Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.20095v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.20095",
+      "catalog_id": "arxiv:2612.20095",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-12",
+      "identifiers": {
+        "arxiv": "2612.20095"
+      },
+      "record_updated_at": "2026-12-12"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.20095",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-12; Recorded arXiv version: v1; Recorded version updated: 2026-12-12T16:19:32Z.",
+    "title": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.20963v1",
+    "archive": "arXiv",
+    "archive_location": "2612.20963",
+    "author": [
+      {
+        "literal": "Thibault Neveu"
+      },
+      {
+        "literal": "Andrea Loy"
+      },
+      {
+        "literal": "Lucy Paureau"
+      },
+      {
+        "literal": "Maëlys Jusseaux"
+      },
+      {
+        "literal": "Glenn Avezoux"
+      },
+      {
+        "literal": "Fadwa Qorchi"
+      },
+      {
+        "literal": "July Rabot"
+      }
+    ],
+    "citation-key": "arxiv_2612_20963",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "7b2444fbf4e093c7e3e37670940f664536d056682ad5ff7dedb37ab136a03df4",
+        "submitted_at": "2026-12-13T16:54:19Z",
+        "updated_at": "2026-12-13T16:54:19Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.20963v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.20963",
+      "catalog_id": "arxiv:2612.20963",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-13",
+      "identifiers": {
+        "arxiv": "2612.20963"
+      },
+      "record_updated_at": "2026-12-13"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.20963",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          13
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-13; Recorded arXiv version: v1; Recorded version updated: 2026-12-13T16:54:19Z.",
+    "title": "Dust: Small Open Models That Write 3D Assets as Code",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.21689v1",
+    "archive": "arXiv",
+    "archive_location": "2612.21689",
+    "author": [
+      {
+        "literal": "Zerui Wang"
+      },
+      {
+        "literal": "Qinghao Hu"
+      },
+      {
+        "literal": "Hanjing Wang"
+      },
+      {
+        "literal": "Haojie Duanmu"
+      },
+      {
+        "literal": "Haoran Xu"
+      },
+      {
+        "literal": "Jihu Guo"
+      },
+      {
+        "literal": "Xingcheng Zhang"
+      },
+      {
+        "literal": "Dahua Lin"
+      },
+      {
+        "literal": "Peng Sun"
+      },
+      {
+        "literal": "Rong Chen"
+      }
+    ],
+    "citation-key": "arxiv_2612_21689",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "aaa377b9ef170214ca42f751b97647aea7ddddde0a6873ffd1d2d81584c6265e",
+        "submitted_at": "2026-12-14T07:49:23Z",
+        "updated_at": "2026-12-14T07:49:23Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.21689v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.21689",
+      "catalog_id": "arxiv:2612.21689",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-14",
+      "identifiers": {
+        "arxiv": "2612.21689"
+      },
+      "record_updated_at": "2026-12-14"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.21689",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-14; Recorded arXiv version: v1; Recorded version updated: 2026-12-14T07:49:23Z.",
+    "title": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.22634v1",
+    "archive": "arXiv",
+    "archive_location": "2612.22634",
+    "author": [
+      {
+        "literal": "Zifei Shan"
+      },
+      {
+        "literal": "Yao Zhou"
+      },
+      {
+        "literal": "Haolin Yan"
+      },
+      {
+        "literal": "Dahai Peng"
+      },
+      {
+        "literal": "Lifan Zhao"
+      },
+      {
+        "literal": "Jizhan Fang"
+      },
+      {
+        "literal": "Qian Chen"
+      }
+    ],
+    "citation-key": "arxiv_2612_22634",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "e0afd22a92739f7c23d5edaf349a97718d36400c91180be520ad966238896a36",
+        "submitted_at": "2026-12-14T16:34:10Z",
+        "updated_at": "2026-12-14T16:34:10Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.22634v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.22634",
+      "catalog_id": "arxiv:2612.22634",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-14",
+      "identifiers": {
+        "arxiv": "2612.22634"
+      },
+      "record_updated_at": "2026-12-14"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.22634",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-14; Recorded arXiv version: v1; Recorded version updated: 2026-12-14T16:34:10Z.",
+    "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
     "type": "article",
     "version": "1"
   },

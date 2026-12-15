@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2612.20095",
+  "citation-key": "arxiv_2612_20095",
+  "type": "article",
+  "title": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
+  "URL": "https://arxiv.org/abs/2612.20095v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.20095",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.20095",
+    "identifiers": {
+      "arxiv": "2612.20095"
+    },
+    "first_published_at": "2026-12-12",
+    "record_updated_at": "2026-12-12",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "f353adff9e40a52089c549d3d94c816522fecaf3f71e454d4e70b271db57b931",
+      "submitted_at": "2026-12-12T16:19:32Z",
+      "updated_at": "2026-12-12T16:19:32Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.20095v1"
+    }
+  },
+  "note": "First published: 2026-12-12; Recorded arXiv version: v1; Recorded version updated: 2026-12-12T16:19:32Z.",
+  "author": [
+    {
+      "literal": "Hannuo Zhang"
+    },
+    {
+      "literal": "Zhixiang Chi"
+    },
+    {
+      "literal": "Seyed Mehdi Ayyoubzadeh"
+    },
+    {
+      "literal": "Yuanhao Yu"
+    },
+    {
+      "literal": "Yang Wang"
+    },
+    {
+      "literal": "Xinxin Zuo"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        12
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.20095",
+  "genre": "preprint",
+  "version": "1"
+}

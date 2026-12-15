@@ -1,0 +1,64 @@
+{
+  "id": "arxiv:2612.20963",
+  "citation-key": "arxiv_2612_20963",
+  "type": "article",
+  "title": "Dust: Small Open Models That Write 3D Assets as Code",
+  "URL": "https://arxiv.org/abs/2612.20963v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.20963",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.20963",
+    "identifiers": {
+      "arxiv": "2612.20963"
+    },
+    "first_published_at": "2026-12-13",
+    "record_updated_at": "2026-12-13",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "7b2444fbf4e093c7e3e37670940f664536d056682ad5ff7dedb37ab136a03df4",
+      "submitted_at": "2026-12-13T16:54:19Z",
+      "updated_at": "2026-12-13T16:54:19Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.20963v1"
+    }
+  },
+  "note": "First published: 2026-12-13; Recorded arXiv version: v1; Recorded version updated: 2026-12-13T16:54:19Z.",
+  "author": [
+    {
+      "literal": "Thibault Neveu"
+    },
+    {
+      "literal": "Andrea Loy"
+    },
+    {
+      "literal": "Lucy Paureau"
+    },
+    {
+      "literal": "Maëlys Jusseaux"
+    },
+    {
+      "literal": "Glenn Avezoux"
+    },
+    {
+      "literal": "Fadwa Qorchi"
+    },
+    {
+      "literal": "July Rabot"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        13
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.20963",
+  "genre": "preprint",
+  "version": "1"
+}

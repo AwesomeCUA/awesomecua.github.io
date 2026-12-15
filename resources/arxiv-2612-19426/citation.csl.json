@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2612.19426",
+  "citation-key": "arxiv_2612_19426",
+  "type": "article",
+  "title": "ShellSleuth: A Pipeline and Dataset for Command Line Behavior Analysis",
+  "URL": "https://arxiv.org/abs/2612.19426v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.19426",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.19426",
+    "identifiers": {
+      "arxiv": "2612.19426"
+    },
+    "first_published_at": "2026-12-11",
+    "record_updated_at": "2026-12-11",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "8a04afd78196b99ac9fdc7cc35e0ccbada276575e2d84014e2717d7df3c10824",
+      "submitted_at": "2026-12-11T21:41:48Z",
+      "updated_at": "2026-12-11T21:41:48Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.19426v1"
+    }
+  },
+  "note": "First published: 2026-12-11; Recorded arXiv version: v1; Recorded version updated: 2026-12-11T21:41:48Z.",
+  "author": [
+    {
+      "literal": "Sergio Valderrama"
+    },
+    {
+      "literal": "Taya Ambrose"
+    },
+    {
+      "literal": "Sebastian Castro"
+    },
+    {
+      "literal": "Nancy Lau"
+    },
+    {
+      "literal": "Graham Klingler"
+    },
+    {
+      "literal": "Alvaro A. Cardenas"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        11
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.19426",
+  "genre": "preprint",
+  "version": "1"
+}

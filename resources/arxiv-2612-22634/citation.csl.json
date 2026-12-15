@@ -1,0 +1,64 @@
+{
+  "id": "arxiv:2612.22634",
+  "citation-key": "arxiv_2612_22634",
+  "type": "article",
+  "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+  "URL": "https://arxiv.org/abs/2612.22634v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.22634",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.22634",
+    "identifiers": {
+      "arxiv": "2612.22634"
+    },
+    "first_published_at": "2026-12-14",
+    "record_updated_at": "2026-12-14",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "e0afd22a92739f7c23d5edaf349a97718d36400c91180be520ad966238896a36",
+      "submitted_at": "2026-12-14T16:34:10Z",
+      "updated_at": "2026-12-14T16:34:10Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.22634v1"
+    }
+  },
+  "note": "First published: 2026-12-14; Recorded arXiv version: v1; Recorded version updated: 2026-12-14T16:34:10Z.",
+  "author": [
+    {
+      "literal": "Zifei Shan"
+    },
+    {
+      "literal": "Yao Zhou"
+    },
+    {
+      "literal": "Haolin Yan"
+    },
+    {
+      "literal": "Dahai Peng"
+    },
+    {
+      "literal": "Lifan Zhao"
+    },
+    {
+      "literal": "Jizhan Fang"
+    },
+    {
+      "literal": "Qian Chen"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.22634",
+  "genre": "preprint",
+  "version": "1"
+}
