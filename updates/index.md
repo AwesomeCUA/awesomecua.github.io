@@ -19,39 +19,33 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
-- **Records awaiting review**: 1,409
-- **Discovered candidates**: 228
+- **Records awaiting review**: 1,410
+- **Discovered candidates**: 229
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
 
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-15T08:21:40Z
-- **Finished**: 2026-12-15T08:27:21Z
+- **Started**: 2026-12-15T16:18:21Z
+- **Finished**: 2026-12-15T16:23:35Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 7
-- **New candidate identifiers**: 8
+- **New paper metadata**: 1
+- **New candidate identifiers**: 5
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 27
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/49496504940)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/49587374774)
 
 ### Recorded gaps
 
-- github_candidates: Stage exceeded 220 seconds; last verified records retained.
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
 
 ## New to the bibliography
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](https://awesomecua.com/resources/arxiv-2612-11499/) · metadata verified
-- [ShellSleuth: A Pipeline and Dataset for Command Line Behavior Analysis](https://awesomecua.com/resources/arxiv-2612-19426/) · metadata verified
-- [BlenderArena: A Professional-Pipeline Benchmark for 3D Agents](https://awesomecua.com/resources/arxiv-2612-19785/) · metadata verified
-- [PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents](https://awesomecua.com/resources/arxiv-2612-20095/) · metadata verified
-- [Dust: Small Open Models That Write 3D Assets as Code](https://awesomecua.com/resources/arxiv-2612-20963/) · metadata verified
-- [Eidolon: Accelerating OS Agent Serving with Speculative Action Execution](https://awesomecua.com/resources/arxiv-2612-21689/) · metadata verified
-- [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://awesomecua.com/resources/arxiv-2612-22634/) · metadata verified
+- [I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens](https://awesomecua.com/resources/arxiv-2612-21000/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -65,7 +59,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-15T08:22:48Z · 32 / 32 query windows succeeded · 1,524 distinct identifiers · 4 new candidates.
+2026-12-15T16:19:22Z · 32 / 32 query windows succeeded · 1,524 distinct identifiers · 1 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -74,7 +68,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | General computer use<br>computer use agents | 80 | 0 | 80 | success |
 | Grounding evaluation<br>GUI grounding benchmark | 80 | 0 | 80 | success |
 | Mobile learning<br>mobile GUI agent reinforcement learning | 80 | 0 | 80 | success |
-| Web data and evaluation<br>web agent dataset benchmark | 80 | 1 | 80 | success |
+| Web data and evaluation<br>web agent dataset benchmark | 80 | 0 | 80 | success |
 | Safety and security<br>computer use agent safety | 80 | 0 | 80 | success |
 | Memory and planning<br>GUI agent memory planning | 80 | 0 | 80 | success |
 | Desktop platforms<br>desktop computer use agent Windows macOS Linux | 80 | 0 | 80 | success |
@@ -88,10 +82,10 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | success |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | success |
 | Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | success |
-| Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
+| Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 1 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 3 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |

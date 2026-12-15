@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2612.21000",
+  "citation-key": "arxiv_2612_21000",
+  "type": "article",
+  "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+  "URL": "https://arxiv.org/abs/2612.21000v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.21000",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.21000",
+    "identifiers": {
+      "arxiv": "2612.21000"
+    },
+    "first_published_at": "2026-12-13",
+    "record_updated_at": "2026-12-13",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "39972e1294114f81268c971fdd6f1e7fa216b0533e705c540ecf97c7507eb3dc",
+      "submitted_at": "2026-12-13T17:48:03Z",
+      "updated_at": "2026-12-13T17:48:03Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.21000v1"
+    }
+  },
+  "note": "First published: 2026-12-13; Recorded arXiv version: v1; Recorded version updated: 2026-12-13T17:48:03Z.",
+  "author": [
+    {
+      "literal": "Wenzhen Li"
+    },
+    {
+      "literal": "Haojian Huang"
+    },
+    {
+      "literal": "Chenxu Zhang"
+    },
+    {
+      "literal": "Xiaofang Wu"
+    },
+    {
+      "literal": "Pingrui Zhang"
+    },
+    {
+      "literal": "Yanrui Liu"
+    },
+    {
+      "literal": "Li Zhang"
+    },
+    {
+      "literal": "Dongfu Yin"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        13
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.21000",
+  "genre": "preprint",
+  "version": "1"
+}
