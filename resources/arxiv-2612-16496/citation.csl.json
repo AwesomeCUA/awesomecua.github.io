@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2612.16496",
+  "citation-key": "arxiv_2612_16496",
+  "type": "article",
+  "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+  "URL": "https://arxiv.org/abs/2612.16496v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.16496",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.16496",
+    "identifiers": {
+      "arxiv": "2612.16496"
+    },
+    "first_published_at": "2026-12-10",
+    "record_updated_at": "2026-12-10",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "1d429aed4ac1ff72cad361bae334c0535505ecbe4933af6b2f59f4ee69d6012d",
+      "submitted_at": "2026-12-10T10:22:48Z",
+      "updated_at": "2026-12-10T10:22:48Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.16496v1"
+    }
+  },
+  "note": "First published: 2026-12-10; Recorded arXiv version: v1; Recorded version updated: 2026-12-10T10:22:48Z.",
+  "author": [
+    {
+      "literal": "Jialuo Li"
+    },
+    {
+      "literal": "Chieh-Yun Chen"
+    },
+    {
+      "literal": "Jiannan Huang"
+    },
+    {
+      "literal": "Min Shi"
+    },
+    {
+      "literal": "Fengzhe Zhou"
+    },
+    {
+      "literal": "Humphrey Shi"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        10
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.16496",
+  "genre": "preprint",
+  "version": "1"
+}

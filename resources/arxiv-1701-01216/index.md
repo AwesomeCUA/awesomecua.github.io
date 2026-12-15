@@ -1,7 +1,7 @@
 ---
 title: "Crowdsourcing with Tullock contests: A new… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1701-01216/
-updated: 2026-12-10
+updated: 2026-12-15
 type: page
 lang: en
 ---

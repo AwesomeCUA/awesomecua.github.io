@@ -1,7 +1,7 @@
 ---
 title: "LabVLA: Grounding Vision-Language-Action… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-13578/
-updated: 2026-12-10
+updated: 2026-12-15
 type: page
 lang: en
 ---

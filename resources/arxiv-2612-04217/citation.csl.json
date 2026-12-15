@@ -1,0 +1,79 @@
+{
+  "id": "arxiv:2612.04217",
+  "citation-key": "arxiv_2612_04217",
+  "type": "article",
+  "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+  "URL": "https://arxiv.org/abs/2612.04217v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.04217",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.04217",
+    "identifiers": {
+      "arxiv": "2612.04217"
+    },
+    "first_published_at": "2026-12-02",
+    "record_updated_at": "2026-12-02",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "4acad8efa2bbca691589c00888624c9ac9a6a030374a0dbb30665485558726c8",
+      "submitted_at": "2026-12-02T17:39:03Z",
+      "updated_at": "2026-12-02T17:39:03Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.04217v1"
+    }
+  },
+  "note": "First published: 2026-12-02; Recorded arXiv version: v1; Recorded version updated: 2026-12-02T17:39:03Z.",
+  "author": [
+    {
+      "literal": "Kangjia Zhao"
+    },
+    {
+      "literal": "Chenglong Li"
+    },
+    {
+      "literal": "Xingwei Qu"
+    },
+    {
+      "literal": "Wei Chow"
+    },
+    {
+      "literal": "Haozhan Shen"
+    },
+    {
+      "literal": "Yuhao Xia"
+    },
+    {
+      "literal": "Jiajun Li"
+    },
+    {
+      "literal": "Lingdong Kong"
+    },
+    {
+      "literal": "Songhua Liu"
+    },
+    {
+      "literal": "Tiancheng Zhao"
+    },
+    {
+      "literal": "Chen Zhi"
+    },
+    {
+      "literal": "Jianwei Yin"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        2
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.04217",
+  "genre": "preprint",
+  "version": "1"
+}

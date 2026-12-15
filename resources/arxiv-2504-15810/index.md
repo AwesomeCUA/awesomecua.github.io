@@ -1,7 +1,7 @@
 ---
 title: "Multilevel lattice-based kernel approximation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2504-15810/
-updated: 2026-12-10
+updated: 2026-12-15
 type: page
 lang: en
 ---

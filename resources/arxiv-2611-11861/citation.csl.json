@@ -1,0 +1,76 @@
+{
+  "id": "arxiv:2611.11861",
+  "citation-key": "arxiv_2611_11861",
+  "type": "article",
+  "title": "Scaling Adaptive Prompt Injection Attacks with Agent Swarms",
+  "URL": "https://arxiv.org/abs/2611.11861v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.11861",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.11861",
+    "identifiers": {
+      "arxiv": "2611.11861"
+    },
+    "first_published_at": "2026-11-09",
+    "record_updated_at": "2026-11-09",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "9c7bd39ccc868ac10bff9f65c4e2466fb6b434cebf22c0f78540905e2c792347",
+      "submitted_at": "2026-11-09T04:34:14Z",
+      "updated_at": "2026-11-09T04:34:14Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.11861v1"
+    }
+  },
+  "note": "First published: 2026-11-09; Recorded arXiv version: v1; Recorded version updated: 2026-11-09T04:34:14Z.",
+  "author": [
+    {
+      "literal": "Alexey Kurakin"
+    },
+    {
+      "literal": "Vishal Karande"
+    },
+    {
+      "literal": "Alex Bie"
+    },
+    {
+      "literal": "Chongyang Shi"
+    },
+    {
+      "literal": "Shuang Song"
+    },
+    {
+      "literal": "Saeed Mahloujifar"
+    },
+    {
+      "literal": "Abdullatif Köksal"
+    },
+    {
+      "literal": "Jamie Hayes"
+    },
+    {
+      "literal": "Juliette Pluto"
+    },
+    {
+      "literal": "Yinghao Sun"
+    },
+    {
+      "literal": "Kamalika Chaudhuri"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        9
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.11861",
+  "genre": "preprint",
+  "version": "1"
+}

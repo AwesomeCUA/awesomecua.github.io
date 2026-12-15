@@ -1,0 +1,49 @@
+{
+  "id": "arxiv:2612.08483",
+  "citation-key": "arxiv_2612_08483",
+  "type": "article",
+  "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
+  "URL": "https://arxiv.org/abs/2612.08483v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.08483",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.08483",
+    "identifiers": {
+      "arxiv": "2612.08483"
+    },
+    "first_published_at": "2026-12-05",
+    "record_updated_at": "2026-12-05",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "4c08790e818652b26874aba23bcc5579b4e19ab67bae6fa278987e4b8892ae3d",
+      "submitted_at": "2026-12-05T02:03:18Z",
+      "updated_at": "2026-12-05T02:03:18Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.08483v1"
+    }
+  },
+  "note": "First published: 2026-12-05; Recorded arXiv version: v1; Recorded version updated: 2026-12-05T02:03:18Z.",
+  "author": [
+    {
+      "literal": "Bhavani Kalisetty"
+    },
+    {
+      "literal": "Arjun Chintapalli"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        5
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.08483",
+  "genre": "preprint",
+  "version": "1"
+}

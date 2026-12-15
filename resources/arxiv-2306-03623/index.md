@@ -1,7 +1,7 @@
 ---
 title: "Spike-based computation using classical… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2306-03623/
-updated: 2026-12-10
+updated: 2026-12-15
 type: page
 lang: en
 ---

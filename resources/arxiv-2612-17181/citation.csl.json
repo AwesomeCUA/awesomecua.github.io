@@ -1,0 +1,130 @@
+{
+  "id": "arxiv:2612.17181",
+  "citation-key": "arxiv_2612_17181",
+  "type": "article",
+  "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+  "URL": "https://arxiv.org/abs/2612.17181v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.17181",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.17181",
+    "identifiers": {
+      "arxiv": "2612.17181"
+    },
+    "first_published_at": "2026-12-10",
+    "record_updated_at": "2026-12-10",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "659d7509ed32c2b9d5aaae786604b1a24d2a0e23c6ca5ae9ce4441d7a2ff7dae",
+      "submitted_at": "2026-12-10T17:42:03Z",
+      "updated_at": "2026-12-10T17:42:03Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.17181v1"
+    }
+  },
+  "note": "First published: 2026-12-10; Recorded arXiv version: v1; Recorded version updated: 2026-12-10T17:42:03Z.",
+  "author": [
+    {
+      "literal": "Junwei He"
+    },
+    {
+      "literal": "Hongbo Ma"
+    },
+    {
+      "literal": "Qinfeng Xiao"
+    },
+    {
+      "literal": "Jiakui Hu"
+    },
+    {
+      "literal": "Heyuan Li"
+    },
+    {
+      "literal": "Xiangchen Yin"
+    },
+    {
+      "literal": "Meng Luo"
+    },
+    {
+      "literal": "Runyi Yang"
+    },
+    {
+      "literal": "Liaoyuan Fan"
+    },
+    {
+      "literal": "Yapeng Mi"
+    },
+    {
+      "literal": "Song Wang"
+    },
+    {
+      "literal": "Yanjun Zhao"
+    },
+    {
+      "literal": "Yuanhao Su"
+    },
+    {
+      "literal": "Xiao Cui"
+    },
+    {
+      "literal": "Jie Huang"
+    },
+    {
+      "literal": "Zhe Cao"
+    },
+    {
+      "literal": "Dubing Chen"
+    },
+    {
+      "literal": "Sibo Wang"
+    },
+    {
+      "literal": "Shuangkang Fang"
+    },
+    {
+      "literal": "Guanting Dong"
+    },
+    {
+      "literal": "Guanyu Jiang"
+    },
+    {
+      "literal": "Rui Huang"
+    },
+    {
+      "literal": "Yiwu Zhong"
+    },
+    {
+      "literal": "Xiaoguang Han"
+    },
+    {
+      "literal": "Chenfanfu Jiang"
+    },
+    {
+      "literal": "Houqiang Li"
+    },
+    {
+      "literal": "Ping Luo"
+    },
+    {
+      "literal": "Marc Pollefeys"
+    },
+    {
+      "literal": "Luc Van Gool"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        10
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.17181",
+  "genre": "preprint",
+  "version": "1"
+}

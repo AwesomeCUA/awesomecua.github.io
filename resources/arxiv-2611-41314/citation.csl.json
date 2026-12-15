@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2611.41314",
+  "citation-key": "arxiv_2611_41314",
+  "type": "article",
+  "title": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
+  "URL": "https://arxiv.org/abs/2611.41314v2",
+  "custom": {
+    "catalog_id": "arxiv:2611.41314",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.41314",
+    "identifiers": {
+      "arxiv": "2611.41314"
+    },
+    "first_published_at": "2026-11-30",
+    "record_updated_at": "2026-12-01",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "aaee5a2028d9c5cdb5d130bd6a318008ea9b371e8555557d5aa848b63550b890",
+      "submitted_at": "2026-11-30T14:45:25Z",
+      "updated_at": "2026-12-01T16:59:09Z",
+      "version": 2,
+      "versioned_url": "https://arxiv.org/abs/2611.41314v2"
+    }
+  },
+  "note": "First published: 2026-11-30; Recorded arXiv version: v2; Recorded version updated: 2026-12-01T16:59:09Z.",
+  "author": [
+    {
+      "literal": "Junhao Wu"
+    },
+    {
+      "literal": "Haoyun Yang"
+    },
+    {
+      "literal": "Yixiao Huo"
+    },
+    {
+      "literal": "Alex Zhou"
+    },
+    {
+      "literal": "Yongchao Chen"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        30
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.41314",
+  "genre": "preprint",
+  "version": "2"
+}

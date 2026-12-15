@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2611.35481",
+  "citation-key": "arxiv_2611_35481",
+  "type": "article",
+  "title": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
+  "URL": "https://arxiv.org/abs/2611.35481v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.35481",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.35481",
+    "identifiers": {
+      "arxiv": "2611.35481"
+    },
+    "first_published_at": "2026-11-26",
+    "record_updated_at": "2026-11-26",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "477817cee177084e71422bdfa01b00ea7abfcfad43fc251ef552e8015a8774d4",
+      "submitted_at": "2026-11-26T03:41:42Z",
+      "updated_at": "2026-11-26T03:41:42Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.35481v1"
+    }
+  },
+  "note": "First published: 2026-11-26; Recorded arXiv version: v1; Recorded version updated: 2026-11-26T03:41:42Z.",
+  "author": [
+    {
+      "literal": "Jiangrong Wu"
+    },
+    {
+      "literal": "Yiteng Peng"
+    },
+    {
+      "literal": "Liwen Wang"
+    },
+    {
+      "literal": "Ruixuan Huang"
+    },
+    {
+      "literal": "Yuhong Nan"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        26
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.35481",
+  "genre": "preprint",
+  "version": "1"
+}

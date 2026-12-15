@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2612.15715",
+  "citation-key": "arxiv_2612_15715",
+  "type": "article",
+  "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+  "URL": "https://arxiv.org/abs/2612.15715v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.15715",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.15715",
+    "identifiers": {
+      "arxiv": "2612.15715"
+    },
+    "first_published_at": "2026-12-09",
+    "record_updated_at": "2026-12-09",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "1bc65eb1fc38163236eb9297ad3166cf6f316dd408f4b0672a1093f2e1d9944a",
+      "submitted_at": "2026-12-09T19:24:36Z",
+      "updated_at": "2026-12-09T19:24:36Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.15715v1"
+    }
+  },
+  "note": "First published: 2026-12-09; Recorded arXiv version: v1; Recorded version updated: 2026-12-09T19:24:36Z.",
+  "author": [
+    {
+      "literal": "Hyejun Jeong"
+    },
+    {
+      "literal": "Peter Snyder"
+    },
+    {
+      "literal": "Yan Zhu"
+    },
+    {
+      "literal": "Hamed Haddadi"
+    },
+    {
+      "literal": "Ali Shahin Shamsabadi"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        9
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.15715",
+  "genre": "preprint",
+  "version": "1"
+}

@@ -1,7 +1,7 @@
 ---
 title: "Synthesizing Number Generators for Stochastic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1902-05971/
-updated: 2026-12-10
+updated: 2026-12-15
 type: page
 lang: en
 ---

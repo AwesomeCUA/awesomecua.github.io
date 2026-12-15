@@ -1,7 +1,7 @@
 ---
 title: "Adaptive Multi-Resolution Procedural… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-12203/
-updated: 2026-12-10
+updated: 2026-12-15
 type: page
 lang: en
 ---

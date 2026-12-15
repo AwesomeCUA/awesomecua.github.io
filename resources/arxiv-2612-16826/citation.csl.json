@@ -1,0 +1,52 @@
+{
+  "id": "arxiv:2612.16826",
+  "citation-key": "arxiv_2612_16826",
+  "type": "article",
+  "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+  "URL": "https://arxiv.org/abs/2612.16826v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.16826",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.16826",
+    "identifiers": {
+      "arxiv": "2612.16826"
+    },
+    "first_published_at": "2026-12-10",
+    "record_updated_at": "2026-12-10",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "362a5c748c8d04bb7d81c4dddecdf8637f044631a421769137df52cc25858526",
+      "submitted_at": "2026-12-10T14:25:45Z",
+      "updated_at": "2026-12-10T14:25:45Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.16826v1"
+    }
+  },
+  "note": "First published: 2026-12-10; Recorded arXiv version: v1; Recorded version updated: 2026-12-10T14:25:45Z.",
+  "author": [
+    {
+      "literal": "Nicholas Kluge Corrêa"
+    },
+    {
+      "literal": "Anna Höpfner"
+    },
+    {
+      "literal": "Aniket Sen"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        10
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.16826",
+  "genre": "preprint",
+  "version": "1"
+}

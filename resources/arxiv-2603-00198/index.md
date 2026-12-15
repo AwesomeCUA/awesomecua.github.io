@@ -1,7 +1,7 @@
 ---
 title: "Stateful Token Reduction for Long-Video… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-00198/
-updated: 2026-12-10
+updated: 2026-12-15
 type: page
 lang: en
 ---

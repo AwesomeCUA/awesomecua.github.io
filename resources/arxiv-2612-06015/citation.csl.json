@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2612.06015",
+  "citation-key": "arxiv_2612_06015",
+  "type": "article",
+  "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+  "URL": "https://arxiv.org/abs/2612.06015v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.06015",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.06015",
+    "identifiers": {
+      "arxiv": "2612.06015"
+    },
+    "first_published_at": "2026-12-03",
+    "record_updated_at": "2026-12-03",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "8de2403c23e1f8752625f3a871652c8485dd30982e88ce0e6f30328118ad5d18",
+      "submitted_at": "2026-12-03T16:26:33Z",
+      "updated_at": "2026-12-03T16:26:33Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.06015v1"
+    }
+  },
+  "note": "First published: 2026-12-03; Recorded arXiv version: v1; Recorded version updated: 2026-12-03T16:26:33Z.",
+  "author": [
+    {
+      "literal": "Jiale Liu"
+    },
+    {
+      "literal": "Guanguan Ke"
+    },
+    {
+      "literal": "Shaokun Zhang"
+    },
+    {
+      "literal": "Xinchen Zhang"
+    },
+    {
+      "literal": "Huazheng Wang"
+    },
+    {
+      "literal": "Qingyun Wu"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        3
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.06015",
+  "genre": "preprint",
+  "version": "1"
+}

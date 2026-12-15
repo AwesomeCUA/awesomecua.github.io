@@ -1,0 +1,109 @@
+{
+  "id": "arxiv:2612.18323",
+  "citation-key": "arxiv_2612_18323",
+  "type": "article",
+  "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+  "URL": "https://arxiv.org/abs/2612.18323v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.18323",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.18323",
+    "identifiers": {
+      "arxiv": "2612.18323"
+    },
+    "first_published_at": "2026-12-11",
+    "record_updated_at": "2026-12-11",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "608682fe48803a2a6b8a99dd55339fa225f15d20e38f35a0f3417d23ae722f22",
+      "submitted_at": "2026-12-11T10:50:41Z",
+      "updated_at": "2026-12-11T10:50:41Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.18323v1"
+    }
+  },
+  "note": "First published: 2026-12-11; Recorded arXiv version: v1; Recorded version updated: 2026-12-11T10:50:41Z.",
+  "author": [
+    {
+      "literal": "Teng Wang"
+    },
+    {
+      "literal": "Qiqiang Lin"
+    },
+    {
+      "literal": "Hongjiang Chen"
+    },
+    {
+      "literal": "Jinxiang Xia"
+    },
+    {
+      "literal": "Jiamu Zhou"
+    },
+    {
+      "literal": "Xiaoyun Mo"
+    },
+    {
+      "literal": "Junjie Wu"
+    },
+    {
+      "literal": "Jiaye Wang"
+    },
+    {
+      "literal": "Yingyun Cui"
+    },
+    {
+      "literal": "Heyuan Huang"
+    },
+    {
+      "literal": "Jihong Wang"
+    },
+    {
+      "literal": "Xiangmou Qu"
+    },
+    {
+      "literal": "Jiaxin Yin"
+    },
+    {
+      "literal": "Mingzhi Wang"
+    },
+    {
+      "literal": "Jiadeng Huang"
+    },
+    {
+      "literal": "Yin Zhao"
+    },
+    {
+      "literal": "Haoyu Zhang"
+    },
+    {
+      "literal": "Weiwen Liu"
+    },
+    {
+      "literal": "Zhuosheng Zhang"
+    },
+    {
+      "literal": "Weinan Zhang"
+    },
+    {
+      "literal": "Xingyu Lou"
+    },
+    {
+      "literal": "Jun Wang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        11
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.18323",
+  "genre": "preprint",
+  "version": "1"
+}

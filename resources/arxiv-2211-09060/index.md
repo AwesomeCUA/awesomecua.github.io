@@ -1,7 +1,7 @@
 ---
 title: "All-optical quantum computing using cubic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2211-09060/
-updated: 2026-12-10
+updated: 2026-12-15
 type: page
 lang: en
 ---

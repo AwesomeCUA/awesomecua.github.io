@@ -1,7 +1,7 @@
 ---
 title: "Curriculum-RLAIF: Curriculum Alignment with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-20075/
-updated: 2026-12-10
+updated: 2026-12-15
 type: page
 lang: en
 ---

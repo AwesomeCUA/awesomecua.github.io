@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.02142",
+  "citation-key": "arxiv_2612_02142",
+  "type": "article",
+  "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
+  "URL": "https://arxiv.org/abs/2612.02142v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.02142",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.02142",
+    "identifiers": {
+      "arxiv": "2612.02142"
+    },
+    "first_published_at": "2026-12-01",
+    "record_updated_at": "2026-12-01",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "327f53fdd6e5ad2953223c29dfe71615b54304327cb2f5d78c227070a3bb2a9c",
+      "submitted_at": "2026-12-01T16:18:17Z",
+      "updated_at": "2026-12-01T16:18:17Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.02142v1"
+    }
+  },
+  "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T16:18:17Z.",
+  "author": [
+    {
+      "literal": "Runguo Li"
+    },
+    {
+      "literal": "Zijia Wang"
+    },
+    {
+      "literal": "Minglei Wang"
+    },
+    {
+      "literal": "Aizierjiang Aiersilan"
+    },
+    {
+      "literal": "Liang He"
+    },
+    {
+      "literal": "Xi Xiao"
+    },
+    {
+      "literal": "Zixia Wang"
+    },
+    {
+      "literal": "Dezhen Lu"
+    },
+    {
+      "literal": "Qingpo Wu"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.02142",
+  "genre": "preprint",
+  "version": "1"
+}

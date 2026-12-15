@@ -1,0 +1,94 @@
+{
+  "id": "arxiv:2612.09104",
+  "citation-key": "arxiv_2612_09104",
+  "type": "article",
+  "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+  "URL": "https://arxiv.org/abs/2612.09104v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.09104",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.09104",
+    "identifiers": {
+      "arxiv": "2612.09104"
+    },
+    "first_published_at": "2026-12-05",
+    "record_updated_at": "2026-12-05",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "3ed8b957fa9a424e56e96395355fad52e476e6e5278b49f3495e925bcf727929",
+      "submitted_at": "2026-12-05T18:28:36Z",
+      "updated_at": "2026-12-05T18:28:36Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.09104v1"
+    }
+  },
+  "note": "First published: 2026-12-05; Recorded arXiv version: v1; Recorded version updated: 2026-12-05T18:28:36Z.",
+  "author": [
+    {
+      "literal": "Wenzhen Li"
+    },
+    {
+      "literal": "Weitao Ma"
+    },
+    {
+      "literal": "Chenxu Zhang"
+    },
+    {
+      "literal": "Xiaofang Wu"
+    },
+    {
+      "literal": "Haojian Huang"
+    },
+    {
+      "literal": "Qiang Huang"
+    },
+    {
+      "literal": "Qichao Zhao"
+    },
+    {
+      "literal": "Yixing Song"
+    },
+    {
+      "literal": "Lei Zhang"
+    },
+    {
+      "literal": "Heng Cao"
+    },
+    {
+      "literal": "Qunyou Liu"
+    },
+    {
+      "literal": "Dongfu Yin"
+    },
+    {
+      "literal": "Haoye Dong"
+    },
+    {
+      "literal": "Shengran Guo"
+    },
+    {
+      "literal": "Wei Zhai"
+    },
+    {
+      "literal": "Chenpeng Wang"
+    },
+    {
+      "literal": "Yuhu Shan"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        5
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.09104",
+  "genre": "preprint",
+  "version": "1"
+}

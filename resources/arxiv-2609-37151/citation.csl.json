@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2609.37151",
+  "citation-key": "arxiv_2609_37151",
+  "type": "article",
+  "title": "FlowMAS: Learning Multi-Agent Workflow Topology via Information-guided Generative Flow Network",
+  "URL": "https://arxiv.org/abs/2609.37151v2",
+  "custom": {
+    "catalog_id": "arxiv:2609.37151",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2609.37151",
+    "identifiers": {
+      "arxiv": "2609.37151"
+    },
+    "first_published_at": "2026-09-29",
+    "record_updated_at": "2026-11-07",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "d4c9dcd00bfb4727247c15b87d959f06a1273ba4610af6c937c12c573df5d53f",
+      "submitted_at": "2026-09-29T09:43:26Z",
+      "updated_at": "2026-11-07T03:48:00Z",
+      "version": 2,
+      "versioned_url": "https://arxiv.org/abs/2609.37151v2"
+    }
+  },
+  "note": "First published: 2026-09-29; Recorded arXiv version: v2; Recorded version updated: 2026-11-07T03:48:00Z.",
+  "author": [
+    {
+      "literal": "Haitao Wang"
+    },
+    {
+      "literal": "Chenjing Liang"
+    },
+    {
+      "literal": "Haipeng Zhang"
+    },
+    {
+      "literal": "Jiawei Hu"
+    },
+    {
+      "literal": "Sicheng Wang"
+    },
+    {
+      "literal": "Songzhu Mei"
+    },
+    {
+      "literal": "Chenglu Wen"
+    },
+    {
+      "literal": "Siqi Shen"
+    },
+    {
+      "literal": "Cheng Wang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        29
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2609.37151",
+  "genre": "preprint",
+  "version": "2"
+}
