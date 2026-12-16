@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
-- **Records awaiting review**: 1,416
+- **Records awaiting review**: 1,418
 - **Discovered candidates**: 229
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,15 +27,15 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-16T08:18:55Z
-- **Finished**: 2026-12-16T08:24:51Z
+- **Started**: 2026-12-16T16:12:07Z
+- **Finished**: 2026-12-16T16:17:51Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 3
-- **New candidate identifiers**: 3
+- **New paper metadata**: 2
+- **New candidate identifiers**: 2
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 29
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/49751942911)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/49842732286)
 
 ### Recorded gaps
 
@@ -45,9 +45,8 @@ These counts include editorial work completed after the scan below. [Browse revi
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://awesomecua.com/resources/arxiv-2612-22981/) · metadata verified
-- [SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents](https://awesomecua.com/resources/arxiv-2612-23840/) · metadata verified
-- [WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval](https://awesomecua.com/resources/arxiv-2612-24260/) · metadata verified
+- [Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction](https://awesomecua.com/resources/arxiv-2612-10899/) · metadata verified
+- [Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap](https://awesomecua.com/resources/arxiv-2612-20089/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -61,7 +60,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-16T08:20:03Z · 32 / 32 query windows succeeded · 1,526 distinct identifiers · 1 new candidates.
+2026-12-16T16:13:17Z · 32 / 32 query windows succeeded · 1,526 distinct identifiers · 1 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -87,7 +86,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 1 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
@@ -97,7 +96,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | success |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | success |
-| Testing and exploration<br>GUI agent software testing interface exploration | 80 | 1 | 80 | success |
+| Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | success |
 | Chinese language discovery<br>图形界面 智能体 手机 电脑操作 | 10 | 0 | 80 | success |
 
 Per-query new counts depend on query order and count first discovery in this pass. [Query registry](https://awesomecua.com/downloads/paper-discovery-queries.json) · [Results and source receipts](https://awesomecua.com/downloads/paper-discovery-status.json)

@@ -219341,6 +219341,79 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.10899v1",
+    "archive": "arXiv",
+    "archive_location": "2612.10899",
+    "author": [
+      {
+        "literal": "Cheng Wan"
+      },
+      {
+        "literal": "Yongsen Mao"
+      },
+      {
+        "literal": "Zhiyang Dou"
+      },
+      {
+        "literal": "Haiping Wang"
+      },
+      {
+        "literal": "Yiheng Zhang"
+      },
+      {
+        "literal": "Guanghui Ma"
+      },
+      {
+        "literal": "Minhua Xu"
+      },
+      {
+        "literal": "Yuanzhi Gan"
+      },
+      {
+        "literal": "Yuan Liu"
+      },
+      {
+        "literal": "Wenping Wang"
+      }
+    ],
+    "citation-key": "arxiv_2612_10899",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "422cb4e96a9f02ca2867e405a022f96d89075f238d2344b582c36139ff481618",
+        "submitted_at": "2026-12-07T11:59:22Z",
+        "updated_at": "2026-12-07T11:59:22Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.10899v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.10899",
+      "catalog_id": "arxiv:2612.10899",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-07",
+      "identifiers": {
+        "arxiv": "2612.10899"
+      },
+      "record_updated_at": "2026-12-07"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.10899",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T11:59:22Z.",
+    "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2612.11116v1",
     "archive": "arXiv",
     "archive_location": "2612.11116",
@@ -221417,6 +221490,94 @@
     },
     "note": "First published: 2026-12-12; Recorded arXiv version: v1; Recorded version updated: 2026-12-12T14:20:38Z.",
     "title": "Accelerating Brinkman flow computations using dual-space kernel splitting",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.20089v1",
+    "archive": "arXiv",
+    "archive_location": "2612.20089",
+    "author": [
+      {
+        "literal": "Xu Lin"
+      },
+      {
+        "literal": "Zhifeng Shen"
+      },
+      {
+        "literal": "Weifu Fu"
+      },
+      {
+        "literal": "Jinlong Peng"
+      },
+      {
+        "literal": "Zixu Wang"
+      },
+      {
+        "literal": "Zehai Niu"
+      },
+      {
+        "literal": "Yanfei Zhang"
+      },
+      {
+        "literal": "Ming Ma"
+      },
+      {
+        "literal": "Ruilin Yao"
+      },
+      {
+        "literal": "Haoran Xu"
+      },
+      {
+        "literal": "Zixiang Wang"
+      },
+      {
+        "literal": "Chonghan Liu"
+      },
+      {
+        "literal": "Yunhang Shen"
+      },
+      {
+        "literal": "Xiawu Zheng"
+      },
+      {
+        "literal": "Yong Liu"
+      }
+    ],
+    "citation-key": "arxiv_2612_20089",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "d97a62e62f97305ef57f95efe4fb60ca2562497629ea42fabb2b89adc1dc5671",
+        "submitted_at": "2026-12-12T16:13:42Z",
+        "updated_at": "2026-12-12T16:13:42Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.20089v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.20089",
+      "catalog_id": "arxiv:2612.20089",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-12",
+      "identifiers": {
+        "arxiv": "2612.20089"
+      },
+      "record_updated_at": "2026-12-12"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.20089",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-12; Recorded arXiv version: v1; Recorded version updated: 2026-12-12T16:13:42Z.",
+    "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
     "type": "article",
     "version": "1"
   },
