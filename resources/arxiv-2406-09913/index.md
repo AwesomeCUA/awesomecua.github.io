@@ -1,7 +1,7 @@
 ---
 title: "OpenECAD: An Efficient Visual Language Model… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2406-09913/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Defending Against Indirect Prompt Injection… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-14720/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

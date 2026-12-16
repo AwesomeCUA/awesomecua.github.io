@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "460a6e23207fb5036021665d3ae9c663bd73827c30aaae3f5c632f6dc772ea19",
+  "catalog_sha256": "fa5e898e45abb1d549a70983ef510f3f836f857c0a3864457164398be670fc30",
   "membership_policy": "Explicit reviewed topic tags only; curated core/adjacent resources. No title-based inference.",
   "count_policy": "A resource can belong to several topics.",
   "citation_policy": "Default retained-source edition; source-specific author/date precision and paper versions are preserved.",

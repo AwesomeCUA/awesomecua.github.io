@@ -1,7 +1,7 @@
 ---
 title: "Mitigating Leakage from Data Dependent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2112-12411/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

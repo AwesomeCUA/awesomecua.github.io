@@ -1,7 +1,7 @@
 ---
 title: "RoboChemist: Long-Horizon and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-08820/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

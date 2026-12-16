@@ -221180,6 +221180,70 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.19140v1",
+    "archive": "arXiv",
+    "archive_location": "2612.19140",
+    "author": [
+      {
+        "literal": "Weiming Zhang"
+      },
+      {
+        "literal": "Haocheng Yang"
+      },
+      {
+        "literal": "Disheng Xiao"
+      },
+      {
+        "literal": "Haiming Jin"
+      },
+      {
+        "literal": "Kai Zhang"
+      },
+      {
+        "literal": "Yuling Wang"
+      },
+      {
+        "literal": "Kai Ying"
+      }
+    ],
+    "citation-key": "arxiv_2612_19140",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "7c1cb6658f2a0dd3ed326273d289d28ad13e188d0117e045f8682e971a483be5",
+        "submitted_at": "2026-12-07T03:24:05Z",
+        "updated_at": "2026-12-07T03:24:05Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.19140v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.19140",
+      "catalog_id": "arxiv:2612.19140",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-07",
+      "identifiers": {
+        "arxiv": "2612.19140"
+      },
+      "record_updated_at": "2026-12-07"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.19140",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T03:24:05Z.",
+    "title": "GUI-TELL: Explaining Actions from GUI Interaction Logs",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2612.19426v1",
     "archive": "arXiv",
     "archive_location": "2612.19426",
@@ -221304,6 +221368,55 @@
     },
     "note": "First published: 2026-12-12; Recorded arXiv version: v1; Recorded version updated: 2026-12-12T09:09:50Z.",
     "title": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.19989v1",
+    "archive": "arXiv",
+    "archive_location": "2612.19989",
+    "author": [
+      {
+        "literal": "Erik Boström"
+      },
+      {
+        "literal": "Ludvig af Klinteberg"
+      }
+    ],
+    "citation-key": "arxiv_2612_19989",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "4d2406ddf819fb821d465a896518ca892f60456adc093d422f3088dce4fff63d",
+        "submitted_at": "2026-12-12T14:20:38Z",
+        "updated_at": "2026-12-12T14:20:38Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.19989v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.19989",
+      "catalog_id": "arxiv:2612.19989",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-12",
+      "identifiers": {
+        "arxiv": "2612.19989"
+      },
+      "record_updated_at": "2026-12-12"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.19989",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          12
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-12; Recorded arXiv version: v1; Recorded version updated: 2026-12-12T14:20:38Z.",
+    "title": "Accelerating Brinkman flow computations using dual-space kernel splitting",
     "type": "article",
     "version": "1"
   },
@@ -221569,6 +221682,88 @@
     },
     "note": "First published: 2026-12-14; Recorded arXiv version: v1; Recorded version updated: 2026-12-14T07:49:23Z.",
     "title": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.21970v1",
+    "archive": "arXiv",
+    "archive_location": "2612.21970",
+    "author": [
+      {
+        "literal": "Yichuan Wang"
+      },
+      {
+        "literal": "Zhifei Li"
+      },
+      {
+        "literal": "Fangzhou Zhao"
+      },
+      {
+        "literal": "Jiacheng Zhu"
+      },
+      {
+        "literal": "Shuhua Yu"
+      },
+      {
+        "literal": "Tianyu Liu"
+      },
+      {
+        "literal": "Davide Italiano"
+      },
+      {
+        "literal": "Ravi Netravali"
+      },
+      {
+        "literal": "Tri Dao"
+      },
+      {
+        "literal": "Alex Dimakis"
+      },
+      {
+        "literal": "Ion Stoica"
+      },
+      {
+        "literal": "Matei Zaharia"
+      },
+      {
+        "literal": "Joseph E. Gonzalez"
+      }
+    ],
+    "citation-key": "arxiv_2612_21970",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "6f4648eb6be0c74af46be0f9fea0ee1b88a013f80a5ba2fd854a6b20234431eb",
+        "submitted_at": "2026-12-14T10:56:54Z",
+        "updated_at": "2026-12-14T10:56:54Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.21970v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.21970",
+      "catalog_id": "arxiv:2612.21970",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-14",
+      "identifiers": {
+        "arxiv": "2612.21970"
+      },
+      "record_updated_at": "2026-12-14"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.21970",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-14; Recorded arXiv version: v1; Recorded version updated: 2026-12-14T10:56:54Z.",
+    "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
     "type": "article",
     "version": "1"
   },

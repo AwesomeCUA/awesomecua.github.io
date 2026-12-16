@@ -1,7 +1,7 @@
 ---
 title: "Performance Portable Gradient Computations… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-13204/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

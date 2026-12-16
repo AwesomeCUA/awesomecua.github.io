@@ -1,7 +1,7 @@
 ---
 title: "Towards Verifiably Safe Tool Use for LLM Agents | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-08012/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

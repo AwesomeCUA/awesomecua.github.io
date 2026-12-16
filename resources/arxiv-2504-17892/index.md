@@ -1,7 +1,7 @@
 ---
 title: "Token Sequence Compression for Efficient… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2504-17892/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

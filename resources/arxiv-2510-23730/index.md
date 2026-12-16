@@ -1,7 +1,7 @@
 ---
 title: "Evaluating Long-Term Memory for Long-Context… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-23730/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

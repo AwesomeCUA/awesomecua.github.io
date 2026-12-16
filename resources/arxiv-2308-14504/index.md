@@ -1,7 +1,7 @@
 ---
 title: "Fiber optic computing using distributed… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2308-14504/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

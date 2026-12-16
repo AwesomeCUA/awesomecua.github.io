@@ -1,7 +1,7 @@
 ---
 title: "Sakura: An Approach for Generating Complex… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-00530/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

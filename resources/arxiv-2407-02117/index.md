@@ -1,7 +1,7 @@
 ---
 title: "SOA-based reservoir computing using up-sampling | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-02117/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

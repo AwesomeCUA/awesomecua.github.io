@@ -1,0 +1,49 @@
+{
+  "id": "arxiv:2612.19989",
+  "citation-key": "arxiv_2612_19989",
+  "type": "article",
+  "title": "Accelerating Brinkman flow computations using dual-space kernel splitting",
+  "URL": "https://arxiv.org/abs/2612.19989v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.19989",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.19989",
+    "identifiers": {
+      "arxiv": "2612.19989"
+    },
+    "first_published_at": "2026-12-12",
+    "record_updated_at": "2026-12-12",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "4d2406ddf819fb821d465a896518ca892f60456adc093d422f3088dce4fff63d",
+      "submitted_at": "2026-12-12T14:20:38Z",
+      "updated_at": "2026-12-12T14:20:38Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.19989v1"
+    }
+  },
+  "note": "First published: 2026-12-12; Recorded arXiv version: v1; Recorded version updated: 2026-12-12T14:20:38Z.",
+  "author": [
+    {
+      "literal": "Erik Boström"
+    },
+    {
+      "literal": "Ludvig af Klinteberg"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        12
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.19989",
+  "genre": "preprint",
+  "version": "1"
+}

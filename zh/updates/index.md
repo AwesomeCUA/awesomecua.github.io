@@ -1,7 +1,7 @@
 ---
 title: "扫描动态 | AwesomeCUA"
 url: https://awesomecua.com/zh/updates/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: zh-CN
 ---
@@ -19,7 +19,7 @@ lang: zh-CN
 
 - **已审阅的论文与综述**: 1,718
 - **其他已审阅资源**: 3,630
-- **待审阅记录**: 1,410
+- **待审阅记录**: 1,413
 - **已发现候选**: 229
 
 这些数量包含下方扫描之后完成的编辑工作。[浏览已审阅的研究](https://awesomecua.com/zh/papers/)或[查看完整覆盖情况](https://awesomecua.com/zh/coverage/)。
@@ -27,15 +27,15 @@ lang: zh-CN
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-15T16:18:21Z
-- **结束**: 2026-12-15T16:23:35Z
+- **开始**: 2026-12-16T00:32:47Z
+- **结束**: 2026-12-16T00:37:45Z
 - **成功获取的发现文档**: 103 / 103
-- **新增论文元数据**: 1
-- **新增候选标识**: 5
+- **新增论文元数据**: 3
+- **新增候选标识**: 3
 - **扫描完成时的已审阅论文**: 1,718
-- **待处理的元数据变更**: 27
+- **待处理的元数据变更**: 29
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/49587374774)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/49684351925)
 
 ### 记录的缺口
 
@@ -45,7 +45,9 @@ lang: zh-CN
 
 以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
 
-- [I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens](https://awesomecua.com/resources/arxiv-2612-21000/) · 元数据已核实
+- [GUI-TELL: Explaining Actions from GUI Interaction Logs](https://awesomecua.com/resources/arxiv-2612-19140/) · 元数据已核实
+- [Accelerating Brinkman flow computations using dual-space kernel splitting](https://awesomecua.com/resources/arxiv-2612-19989/) · 元数据已核实
+- [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://awesomecua.com/resources/arxiv-2612-21970/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -59,7 +61,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-15T16:19:22Z · 32 / 32 个查询窗口成功 · 1,524 个不重复标识 · 1 个新候选。
+2026-12-16T00:33:39Z · 32 / 32 个查询窗口成功 · 1,524 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -82,7 +84,7 @@ lang: zh-CN
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | 成功 |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | 成功 |
 | Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | 成功 |
-| Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 1 | 80 | 成功 |
+| Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | 成功 |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | 成功 |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | 成功 |
 | Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | 成功 |

@@ -1,7 +1,7 @@
 ---
 title: "Can LLM Agents Be CFOs? Benchmarking… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-23638/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

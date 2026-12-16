@@ -1,7 +1,7 @@
 ---
 title: "PresentAgent: Multimodal Agent for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-04036/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

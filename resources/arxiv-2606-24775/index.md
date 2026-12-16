@@ -1,7 +1,7 @@
 ---
 title: "Are We Ready For An Agent-Native Memory System? | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-24775/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

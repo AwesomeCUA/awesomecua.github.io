@@ -1,7 +1,7 @@
 ---
 title: "Universal quantum computation using Ising… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-14860/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

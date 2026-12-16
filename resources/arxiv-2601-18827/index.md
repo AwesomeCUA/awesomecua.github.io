@@ -1,7 +1,7 @@
 ---
 title: "Automated structural testing of LLM-based… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-18827/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

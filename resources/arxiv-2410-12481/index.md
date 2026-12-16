@@ -1,7 +1,7 @@
 ---
 title: "SAC-GLAM: Improving Online RL for LLM agents… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-12481/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

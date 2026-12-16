@@ -1,7 +1,7 @@
 ---
 title: "Stream3D-VLM: Online 3D Spatial Understanding… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-06891/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

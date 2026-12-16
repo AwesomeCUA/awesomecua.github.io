@@ -1,7 +1,7 @@
 ---
 title: "STEP3-VL-10B Technical Report | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-09668/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

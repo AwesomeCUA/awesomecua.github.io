@@ -1,7 +1,7 @@
 ---
 title: "QUILT: Effective Multi-Class Classification… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2309-15056/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

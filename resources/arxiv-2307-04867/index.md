@@ -1,7 +1,7 @@
 ---
 title: "Measurement Noise Mitigation in a Quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2307-04867/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

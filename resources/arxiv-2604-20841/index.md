@@ -1,7 +1,7 @@
 ---
 title: "DeVI: Physics-based Dexterous Human-Object… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2604-20841/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

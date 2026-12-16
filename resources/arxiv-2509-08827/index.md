@@ -1,7 +1,7 @@
 ---
 title: "A Survey of Reinforcement Learning for Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-08827/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

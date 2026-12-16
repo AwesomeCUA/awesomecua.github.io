@@ -1,7 +1,7 @@
 ---
 title: "A Better Loss for Visual-Textual Grounding | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2108-05308/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

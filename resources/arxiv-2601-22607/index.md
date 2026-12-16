@@ -1,7 +1,7 @@
 ---
 title: "From Self-Evolving Synthetic Data to… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-22607/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

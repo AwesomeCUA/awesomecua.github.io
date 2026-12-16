@@ -1,7 +1,7 @@
 ---
 title: "A Multi-Timescale Recursive Self-Improvement… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-08252/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

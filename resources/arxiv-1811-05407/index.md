@@ -1,7 +1,7 @@
 ---
 title: "Autonomic Intrusion Response in Distributed… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1811-05407/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "IDAT: A Multi-Modal Dataset and Toolkit for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-08898/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

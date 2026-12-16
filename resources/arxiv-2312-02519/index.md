@@ -1,7 +1,7 @@
 ---
 title: "Creative Agents: Empowering Agents with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2312-02519/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

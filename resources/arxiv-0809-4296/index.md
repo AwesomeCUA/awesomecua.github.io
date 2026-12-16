@@ -1,7 +1,7 @@
 ---
 title: "State dependent computation using coupled… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-0809-4296/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

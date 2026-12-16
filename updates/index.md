@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---
@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
-- **Records awaiting review**: 1,410
+- **Records awaiting review**: 1,413
 - **Discovered candidates**: 229
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,15 +27,15 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-15T16:18:21Z
-- **Finished**: 2026-12-15T16:23:35Z
+- **Started**: 2026-12-16T00:32:47Z
+- **Finished**: 2026-12-16T00:37:45Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 1
-- **New candidate identifiers**: 5
+- **New paper metadata**: 3
+- **New candidate identifiers**: 3
 - **Reviewed papers at scan completion**: 1718
-- **Pending metadata changes**: 27
+- **Pending metadata changes**: 29
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/49587374774)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/49684351925)
 
 ### Recorded gaps
 
@@ -45,7 +45,9 @@ These counts include editorial work completed after the scan below. [Browse revi
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens](https://awesomecua.com/resources/arxiv-2612-21000/) · metadata verified
+- [GUI-TELL: Explaining Actions from GUI Interaction Logs](https://awesomecua.com/resources/arxiv-2612-19140/) · metadata verified
+- [Accelerating Brinkman flow computations using dual-space kernel splitting](https://awesomecua.com/resources/arxiv-2612-19989/) · metadata verified
+- [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://awesomecua.com/resources/arxiv-2612-21970/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -59,7 +61,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-15T16:19:22Z · 32 / 32 query windows succeeded · 1,524 distinct identifiers · 1 new candidates.
+2026-12-16T00:33:39Z · 32 / 32 query windows succeeded · 1,524 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -82,7 +84,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | success |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | success |
 | Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | success |
-| Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 1 | 80 | success |
+| Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
 | Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |

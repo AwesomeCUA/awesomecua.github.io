@@ -1,7 +1,7 @@
 ---
 title: "Genie: Generative Interactive Environments | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-15391/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "2T1R Regulated Memristor Conductance Control… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-12830/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

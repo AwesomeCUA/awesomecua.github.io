@@ -1,7 +1,7 @@
 ---
 title: "A Dual Process VLA: Efficient Robotic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-15549/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

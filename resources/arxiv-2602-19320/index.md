@@ -1,7 +1,7 @@
 ---
 title: "Anatomy of Agentic Memory: Taxonomy and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2602-19320/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

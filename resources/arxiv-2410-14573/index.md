@@ -1,7 +1,7 @@
 ---
 title: "Building Trust in Black-box Optimization: A… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-14573/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

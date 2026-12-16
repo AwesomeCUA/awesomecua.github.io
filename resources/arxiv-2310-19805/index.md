@@ -1,7 +1,7 @@
 ---
 title: "Improving Offline-to-Online Reinforcement… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-19805/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

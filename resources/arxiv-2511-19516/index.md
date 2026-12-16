@@ -1,7 +1,7 @@
 ---
 title: "Connecting the Dots: Training-Free Visual… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-19516/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "ETC: Extreme Token Compression via Task-aware… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-00543/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "On the Modeling Capabilities of Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-05656/
-updated: 2026-12-15
+updated: 2026-12-16
 type: page
 lang: en
 ---

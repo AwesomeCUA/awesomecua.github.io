@@ -1,0 +1,82 @@
+{
+  "id": "arxiv:2612.21970",
+  "citation-key": "arxiv_2612_21970",
+  "type": "article",
+  "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+  "URL": "https://arxiv.org/abs/2612.21970v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.21970",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.21970",
+    "identifiers": {
+      "arxiv": "2612.21970"
+    },
+    "first_published_at": "2026-12-14",
+    "record_updated_at": "2026-12-14",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "6f4648eb6be0c74af46be0f9fea0ee1b88a013f80a5ba2fd854a6b20234431eb",
+      "submitted_at": "2026-12-14T10:56:54Z",
+      "updated_at": "2026-12-14T10:56:54Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.21970v1"
+    }
+  },
+  "note": "First published: 2026-12-14; Recorded arXiv version: v1; Recorded version updated: 2026-12-14T10:56:54Z.",
+  "author": [
+    {
+      "literal": "Yichuan Wang"
+    },
+    {
+      "literal": "Zhifei Li"
+    },
+    {
+      "literal": "Fangzhou Zhao"
+    },
+    {
+      "literal": "Jiacheng Zhu"
+    },
+    {
+      "literal": "Shuhua Yu"
+    },
+    {
+      "literal": "Tianyu Liu"
+    },
+    {
+      "literal": "Davide Italiano"
+    },
+    {
+      "literal": "Ravi Netravali"
+    },
+    {
+      "literal": "Tri Dao"
+    },
+    {
+      "literal": "Alex Dimakis"
+    },
+    {
+      "literal": "Ion Stoica"
+    },
+    {
+      "literal": "Matei Zaharia"
+    },
+    {
+      "literal": "Joseph E. Gonzalez"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.21970",
+  "genre": "preprint",
+  "version": "1"
+}
