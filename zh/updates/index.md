@@ -19,7 +19,7 @@ lang: zh-CN
 
 - **已审阅的论文与综述**: 1,718
 - **其他已审阅资源**: 3,630
-- **待审阅记录**: 1,413
+- **待审阅记录**: 1,416
 - **已发现候选**: 229
 
 这些数量包含下方扫描之后完成的编辑工作。[浏览已审阅的研究](https://awesomecua.com/zh/papers/)或[查看完整覆盖情况](https://awesomecua.com/zh/coverage/)。
@@ -27,27 +27,27 @@ lang: zh-CN
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-16T00:32:47Z
-- **结束**: 2026-12-16T00:37:45Z
+- **开始**: 2026-12-16T08:18:55Z
+- **结束**: 2026-12-16T08:24:51Z
 - **成功获取的发现文档**: 103 / 103
 - **新增论文元数据**: 3
 - **新增候选标识**: 3
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 29
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/49684351925)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/49751942911)
 
 ### 记录的缺口
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
 
 ## 新加入书目的记录
 
 以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
 
-- [GUI-TELL: Explaining Actions from GUI Interaction Logs](https://awesomecua.com/resources/arxiv-2612-19140/) · 元数据已核实
-- [Accelerating Brinkman flow computations using dual-space kernel splitting](https://awesomecua.com/resources/arxiv-2612-19989/) · 元数据已核实
-- [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://awesomecua.com/resources/arxiv-2612-21970/) · 元数据已核实
+- [Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://awesomecua.com/resources/arxiv-2612-22981/) · 元数据已核实
+- [SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents](https://awesomecua.com/resources/arxiv-2612-23840/) · 元数据已核实
+- [WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval](https://awesomecua.com/resources/arxiv-2612-24260/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -61,7 +61,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-16T00:33:39Z · 32 / 32 个查询窗口成功 · 1,524 个不重复标识 · 0 个新候选。
+2026-12-16T08:20:03Z · 32 / 32 个查询窗口成功 · 1,526 个不重复标识 · 1 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -97,7 +97,7 @@ lang: zh-CN
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | 成功 |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | 成功 |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | 成功 |
-| Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | 成功 |
+| Testing and exploration<br>GUI agent software testing interface exploration | 80 | 1 | 80 | 成功 |
 | Chinese language discovery<br>图形界面 智能体 手机 电脑操作 | 10 | 0 | 80 | 成功 |
 
 各查询的新增数取决于查询顺序，按本轮首次发现计数。[查询登记表](https://awesomecua.com/downloads/paper-discovery-queries.json) · [结果与来源记录](https://awesomecua.com/downloads/paper-discovery-status.json)

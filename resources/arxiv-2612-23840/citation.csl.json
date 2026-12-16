@@ -1,0 +1,103 @@
+{
+  "id": "arxiv:2612.23840",
+  "citation-key": "arxiv_2612_23840",
+  "type": "article",
+  "title": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+  "URL": "https://arxiv.org/abs/2612.23840v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.23840",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.23840",
+    "identifiers": {
+      "arxiv": "2612.23840"
+    },
+    "first_published_at": "2026-12-15",
+    "record_updated_at": "2026-12-15",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "54aedbee4e59eee0e51c493e5b3ae75f837468f998d568615cd246e23a795e07",
+      "submitted_at": "2026-12-15T06:28:19Z",
+      "updated_at": "2026-12-15T06:28:19Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.23840v1"
+    }
+  },
+  "note": "First published: 2026-12-15; Recorded arXiv version: v1; Recorded version updated: 2026-12-15T06:28:19Z.",
+  "author": [
+    {
+      "literal": "Xiangyang Wang"
+    },
+    {
+      "literal": "Deyao Hong"
+    },
+    {
+      "literal": "Yizhe Chi"
+    },
+    {
+      "literal": "Bingxiang He"
+    },
+    {
+      "literal": "Cheng Qian"
+    },
+    {
+      "literal": "Shulin Tian"
+    },
+    {
+      "literal": "Junxiao Yang"
+    },
+    {
+      "literal": "Erle Zhu"
+    },
+    {
+      "literal": "Bo Zhang"
+    },
+    {
+      "literal": "Jiayu Liu"
+    },
+    {
+      "literal": "Yixuan Shi"
+    },
+    {
+      "literal": "Bo Peng"
+    },
+    {
+      "literal": "Fangzhou Xiong"
+    },
+    {
+      "literal": "Zheng Jiang"
+    },
+    {
+      "literal": "Mingju Gao"
+    },
+    {
+      "literal": "Qiran Liu"
+    },
+    {
+      "literal": "Kaisen Yang"
+    },
+    {
+      "literal": "Calvin Xiao"
+    },
+    {
+      "literal": "Chun Yu"
+    },
+    {
+      "literal": "Huan-ang Gao"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        15
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.23840",
+  "genre": "preprint",
+  "version": "1"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_sha256": "fa5e898e45abb1d549a70983ef510f3f836f857c0a3864457164398be670fc30",
+  "catalog_sha256": "fba19c9e148173b67ab5676d6be7437730831f44c68319b8a82bbe180fd5fa57",
   "document_grain": "One resource per document; related papers, code, models, and datasets remain separate resources.",
   "text_policy": "Catalog metadata and original annotations; no paper full text, copied full abstracts, weights, or training examples.",
   "review_policy": "Use review_status=curated for reviewed retrieval. metadata_verified records require an editorial relevance decision and can include source-reviewed holds.",
@@ -13,9 +13,9 @@
     },
     {
       "file": "rag-all-records.jsonl",
-      "records": 6761,
+      "records": 6764,
       "includes_metadata_only": true,
-      "sha256": "83b27699a36f834ffe787a21b8e6118af068c24414b216b5ebac56cc105096f8"
+      "sha256": "e24335d1f705c62e9ec658b4b321f5555b1f2cba8bef6931bc4d9386b1604e4f"
     }
   ]
 }

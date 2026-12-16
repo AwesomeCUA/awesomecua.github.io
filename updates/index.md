@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
-- **Records awaiting review**: 1,413
+- **Records awaiting review**: 1,416
 - **Discovered candidates**: 229
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,27 +27,27 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-16T00:32:47Z
-- **Finished**: 2026-12-16T00:37:45Z
+- **Started**: 2026-12-16T08:18:55Z
+- **Finished**: 2026-12-16T08:24:51Z
 - **Discovery documents fetched**: 103 / 103
 - **New paper metadata**: 3
 - **New candidate identifiers**: 3
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 29
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/49684351925)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/49751942911)
 
 ### Recorded gaps
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
 
 ## New to the bibliography
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [GUI-TELL: Explaining Actions from GUI Interaction Logs](https://awesomecua.com/resources/arxiv-2612-19140/) · metadata verified
-- [Accelerating Brinkman flow computations using dual-space kernel splitting](https://awesomecua.com/resources/arxiv-2612-19989/) · metadata verified
-- [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://awesomecua.com/resources/arxiv-2612-21970/) · metadata verified
+- [Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://awesomecua.com/resources/arxiv-2612-22981/) · metadata verified
+- [SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents](https://awesomecua.com/resources/arxiv-2612-23840/) · metadata verified
+- [WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval](https://awesomecua.com/resources/arxiv-2612-24260/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -61,7 +61,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-16T00:33:39Z · 32 / 32 query windows succeeded · 1,524 distinct identifiers · 0 new candidates.
+2026-12-16T08:20:03Z · 32 / 32 query windows succeeded · 1,526 distinct identifiers · 1 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -97,7 +97,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | success |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | success |
-| Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | success |
+| Testing and exploration<br>GUI agent software testing interface exploration | 80 | 1 | 80 | success |
 | Chinese language discovery<br>图形界面 智能体 手机 电脑操作 | 10 | 0 | 80 | success |
 
 Per-query new counts depend on query order and count first discovery in this pass. [Query registry](https://awesomecua.com/downloads/paper-discovery-queries.json) · [Results and source receipts](https://awesomecua.com/downloads/paper-discovery-status.json)
