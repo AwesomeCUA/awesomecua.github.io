@@ -189350,6 +189350,70 @@
     "version": "2"
   },
   {
+    "URL": "https://arxiv.org/abs/2610.12655v1",
+    "archive": "arXiv",
+    "archive_location": "2610.12655",
+    "author": [
+      {
+        "literal": "Jiatan Huang"
+      },
+      {
+        "literal": "Zheyuan Zhang"
+      },
+      {
+        "literal": "Ziming Li"
+      },
+      {
+        "literal": "Tianyi Ma"
+      },
+      {
+        "literal": "Mingchen Li"
+      },
+      {
+        "literal": "Yanfang Ye"
+      },
+      {
+        "literal": "Chuxu Zhang"
+      }
+    ],
+    "citation-key": "arxiv_2610_12655",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "429962ecc4c05c89c8ef965fd8f30e50a22f6ca3de8c2beb1aa5bc923708de26",
+        "submitted_at": "2026-10-08T19:22:21Z",
+        "updated_at": "2026-10-08T19:22:21Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2610.12655v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2610.12655",
+      "catalog_id": "arxiv:2610.12655",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-10-08",
+      "identifiers": {
+        "arxiv": "2610.12655"
+      },
+      "record_updated_at": "2026-10-08"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2610.12655",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          8
+        ]
+      ]
+    },
+    "note": "First published: 2026-10-08; Recorded arXiv version: v1; Recorded version updated: 2026-10-08T19:22:21Z.",
+    "title": "CLEAT: Learning Value-Guided Clarification for Interactive Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2610.12823v1",
     "archive": "arXiv",
     "archive_location": "2610.12823",
@@ -222214,6 +222278,94 @@
     },
     "note": "First published: 2026-12-15; Recorded arXiv version: v1; Recorded version updated: 2026-12-15T11:24:36Z.",
     "title": "WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.24567v1",
+    "archive": "arXiv",
+    "archive_location": "2612.24567",
+    "author": [
+      {
+        "literal": "Alexander Makarovskiy"
+      },
+      {
+        "literal": "Daniel J. Brod"
+      },
+      {
+        "literal": "Ulysse Chabaud"
+      },
+      {
+        "literal": "Ernesto F. Galvão"
+      },
+      {
+        "literal": "Raúl García-Patrón"
+      },
+      {
+        "literal": "Léo Monbroussou"
+      },
+      {
+        "literal": "Samo Novák"
+      },
+      {
+        "literal": "Changhun Oh"
+      },
+      {
+        "literal": "Nicolás Quesada"
+      },
+      {
+        "literal": "Fabio Sciarrino"
+      },
+      {
+        "literal": "Nicolò Spagnolo"
+      },
+      {
+        "literal": "Hugo Thomas"
+      },
+      {
+        "literal": "Ian Walmsley"
+      },
+      {
+        "literal": "Alex E. Jones"
+      },
+      {
+        "literal": "William R. Clements"
+      }
+    ],
+    "citation-key": "arxiv_2612_24567",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "d9cd946137ca36372b7a4f0f5a6c9997f7e32a685c7530550fc8f93691dbcfee",
+        "submitted_at": "2026-12-15T14:34:52Z",
+        "updated_at": "2026-12-15T14:34:52Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.24567v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.24567",
+      "catalog_id": "arxiv:2612.24567",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-15",
+      "identifiers": {
+        "arxiv": "2612.24567"
+      },
+      "record_updated_at": "2026-12-15"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.24567",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-15; Recorded arXiv version: v1; Recorded version updated: 2026-12-15T14:34:52Z.",
+    "title": "Near-term quantum computing using photons: boson sampling and emerging paradigms",
     "type": "article",
     "version": "1"
   },

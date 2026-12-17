@@ -1,7 +1,7 @@
 ---
 title: "Restoring symmetries in quantum computing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-04571/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

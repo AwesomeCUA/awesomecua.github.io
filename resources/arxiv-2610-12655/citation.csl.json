@@ -1,0 +1,64 @@
+{
+  "id": "arxiv:2610.12655",
+  "citation-key": "arxiv_2610_12655",
+  "type": "article",
+  "title": "CLEAT: Learning Value-Guided Clarification for Interactive Agents",
+  "URL": "https://arxiv.org/abs/2610.12655v1",
+  "custom": {
+    "catalog_id": "arxiv:2610.12655",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2610.12655",
+    "identifiers": {
+      "arxiv": "2610.12655"
+    },
+    "first_published_at": "2026-10-08",
+    "record_updated_at": "2026-10-08",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "429962ecc4c05c89c8ef965fd8f30e50a22f6ca3de8c2beb1aa5bc923708de26",
+      "submitted_at": "2026-10-08T19:22:21Z",
+      "updated_at": "2026-10-08T19:22:21Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2610.12655v1"
+    }
+  },
+  "note": "First published: 2026-10-08; Recorded arXiv version: v1; Recorded version updated: 2026-10-08T19:22:21Z.",
+  "author": [
+    {
+      "literal": "Jiatan Huang"
+    },
+    {
+      "literal": "Zheyuan Zhang"
+    },
+    {
+      "literal": "Ziming Li"
+    },
+    {
+      "literal": "Tianyi Ma"
+    },
+    {
+      "literal": "Mingchen Li"
+    },
+    {
+      "literal": "Yanfang Ye"
+    },
+    {
+      "literal": "Chuxu Zhang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        8
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2610.12655",
+  "genre": "preprint",
+  "version": "1"
+}

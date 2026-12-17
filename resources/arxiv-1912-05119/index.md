@@ -1,7 +1,7 @@
 ---
 title: "Reservoir computing using a spin-wave delay… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1912-05119/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

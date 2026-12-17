@@ -1,7 +1,7 @@
 ---
 title: "LiteFrame: Efficient Vision Encoders Unlock… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-17260/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

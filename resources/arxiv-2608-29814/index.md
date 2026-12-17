@@ -1,7 +1,7 @@
 ---
 title: "FRAMEWORKERS: A Dynamic Multi-Agent Framework… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-29814/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

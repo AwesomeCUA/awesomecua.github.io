@@ -1,7 +1,7 @@
 ---
 title: "Robotic Visual Instruction | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-00693/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Slow-Fast Architecture for Video Multi-Modal… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2504-01328/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

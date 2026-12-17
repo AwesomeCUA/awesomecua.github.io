@@ -1,7 +1,7 @@
 ---
 title: "Learning from Demonstrations via… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-08731/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

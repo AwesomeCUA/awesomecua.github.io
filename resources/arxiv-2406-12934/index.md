@@ -1,7 +1,7 @@
 ---
 title: "Current state of LLM Risks and AI Guardrails | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2406-12934/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

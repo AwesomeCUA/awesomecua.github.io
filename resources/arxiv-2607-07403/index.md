@@ -1,7 +1,7 @@
 ---
 title: "Multi-Agent Robotic Control with Onboard… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-07403/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

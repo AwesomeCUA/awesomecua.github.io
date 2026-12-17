@@ -1,7 +1,7 @@
 ---
 title: "Toward Fast Neural Computing using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1804-00267/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Practical design and performance of physical… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-06063/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

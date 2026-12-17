@@ -1,7 +1,7 @@
 ---
 title: "Shaping the Narrative Arc: An… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1901-11528/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

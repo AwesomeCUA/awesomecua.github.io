@@ -1,7 +1,7 @@
 {
  "version": "1.0.0",
- "generated_at": "2026-12-16T16:17:51Z",
- "catalog_sha256": "1945885111400c3b00366f02bae4108596bd9b4d076f81e3a1e08154efd5a45c",
+ "generated_at": "2026-12-17T00:34:23Z",
+ "catalog_sha256": "611dafc60a86ea7899f07462552a4afcdfc2e7f8f9daa83e7b2b75a62cbd9bbd",
  "license": "Catalog annotations and these files: MIT. Linked resources, papers, data and weights keep their own terms.",
  "documentation": "https://awesomecua.com/api/",
  "schema": "https://awesomecua.com/api/v1/schema.json",
@@ -26,12 +26,12 @@
    }
   },
   "awaiting_review": {
-   "metadata_only_records": 1418,
-   "unresolved_candidate_identifiers": 229,
+   "metadata_only_records": 1420,
+   "unresolved_candidate_identifiers": 230,
    "github_candidate_repositories": 10260
   },
-  "active_records": 6766,
-  "snapshot": "2026-12-16T16:13:18Z",
+  "active_records": 6768,
+  "snapshot": "2026-12-17T00:29:50Z",
   "note": "Headline counts use curated, source-reviewed records. Metadata-only bibliography records and discovered candidates await relevance review."
  },
  "endpoints": [
@@ -42,9 +42,9 @@
    "csv": "https://awesomecua.com/api/v1/resources.csv",
    "count": 3630,
    "json_bytes": 2681408,
-   "json_sha256": "7dd186b7ae7a02435b1e3895d84b54aa23e3578c6327305afc0e52af708922dd",
+   "json_sha256": "d89951013d34fbed8603e80d8e0fa8007052a5ccf6023fb0337caf2225433c8d",
    "csv_bytes": 1621740,
-   "csv_sha256": "17c568f40ead8d04fa86c68971fa9ae990bd2fd1c9d031d8f4b34df097acbe07"
+   "csv_sha256": "784bdc69afc382a7f3dfab0ca78003d0aae210ca7880ad59f157d5b710fd3fb0"
   },
   {
    "name": "papers",
@@ -53,9 +53,9 @@
    "csv": "https://awesomecua.com/api/v1/papers.csv",
    "count": 1718,
    "json_bytes": 1687898,
-   "json_sha256": "29115abae676f58623a81fb244b2befde6f47281616360bc29cf876a7fed1744",
+   "json_sha256": "de419384fa4c36ce4d8ed7f401846af6c5e2ea4988a0cbfdb6a66c891692d5b0",
    "csv_bytes": 1156398,
-   "csv_sha256": "25e41a641ba7916c57f7b7f6b953f090a6bd8f0893929bf7a5b8e87385ebe82d"
+   "csv_sha256": "b9b9f5c26e12066ad24e1a640be8db4aaf2b21fa5e04a2cd476aa1bfe277c7fa"
   },
   {
    "name": "categories",
@@ -64,31 +64,31 @@
    "csv": "https://awesomecua.com/api/v1/categories.csv",
    "count": 47,
    "json_bytes": 16159,
-   "json_sha256": "1bf621e94bb4521795a0027f7ecbbae5ac268c13ee229c1caa33d57fa3e2e07b",
+   "json_sha256": "93750265adf6b2cad1a1a1a1b3901798e826ee6a96cff4430e0112e7300e6fab",
    "csv_bytes": 10965,
-   "csv_sha256": "423390045a526fa1fa38db06849e91ca50375a768a26a677099980e0fde4915c"
+   "csv_sha256": "7b5f1b35bf2394b1b44e0d1cc5c4c3356a005bd27fd457895e94bd8e47eaab98"
   },
   {
    "name": "changes",
    "description": "Catalog events in the 30 days before the snapshot: editorial reviews, new bibliography records and scope exclusions.",
    "json": "https://awesomecua.com/api/v1/changes.json",
    "csv": "https://awesomecua.com/api/v1/changes.csv",
-   "count": 144,
-   "json_bytes": 51171,
-   "json_sha256": "b6ac25f49e3c0612f5d04e5f8abef03208945d4548d3703d37cba6a61a03c93a",
-   "csv_bytes": 40080,
-   "csv_sha256": "605ddf7212a9793aecaa0285046a60919498c768335a9ed377bdd312fd58dd81"
+   "count": 145,
+   "json_bytes": 51508,
+   "json_sha256": "48bb3b243aedca18fc048f73658792960d9d01275522977cb4870adb74c2cff7",
+   "csv_bytes": 40346,
+   "csv_sha256": "df890630425236effa3d26c5652fdc8fa6c9089367d3b7e66682782b70f1a7af"
   },
   {
    "name": "candidates",
    "description": "UNREVIEWED rows, clearly flagged: bibliography records awaiting relevance review and discovered identifiers awaiting any review. Not part of the curated catalog.",
    "json": "https://awesomecua.com/api/v1/candidates.json",
    "csv": "https://awesomecua.com/api/v1/candidates.csv",
-   "count": 1668,
-   "json_bytes": 810313,
-   "json_sha256": "4b420390f867f5a0020460fbf029d39f569a49c1d760274e917eeb699154c87f",
-   "csv_bytes": 594784,
-   "csv_sha256": "189bb8f5df66d6022158e6ab0a3386436d43adc5c1cb348c557953318e99dcd5"
+   "count": 1671,
+   "json_bytes": 811451,
+   "json_sha256": "d69c7c3055258656ce8c77cc4016650564c17284de83912dbbd409cb9cb050c3",
+   "csv_bytes": 595530,
+   "csv_sha256": "b2ee6b593b31c3f71f89d7b54036335ecbda6e419c4e24c71dc2123ba198863e"
   }
  ],
  "bulk_downloads": {

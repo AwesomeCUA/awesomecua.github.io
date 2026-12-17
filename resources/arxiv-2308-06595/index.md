@@ -1,7 +1,7 @@
 ---
 title: "VisIT-Bench: A Benchmark for Vision-Language… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2308-06595/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

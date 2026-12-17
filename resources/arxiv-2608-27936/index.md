@@ -1,7 +1,7 @@
 ---
 title: "Accelerated S-NFC for Million-Chaff RCS… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-27936/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

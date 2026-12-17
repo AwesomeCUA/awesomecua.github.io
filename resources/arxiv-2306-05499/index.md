@@ -1,7 +1,7 @@
 ---
 title: "Prompt Injection attack against… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2306-05499/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

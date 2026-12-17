@@ -1,7 +1,7 @@
 ---
 title: "Octopus v4: Graph of language models | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-19296/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

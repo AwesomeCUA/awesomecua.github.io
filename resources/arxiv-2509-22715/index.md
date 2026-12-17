@@ -1,7 +1,7 @@
 ---
 title: "TRUEBench: Can LLM Response Meet Real-world… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-22715/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

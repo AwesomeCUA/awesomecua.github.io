@@ -1,7 +1,7 @@
 ---
 title: "Automatic and Universal Prompt Injection… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-04957/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

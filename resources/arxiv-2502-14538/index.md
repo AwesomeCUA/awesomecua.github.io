@@ -1,7 +1,7 @@
 ---
 title: "LoRA-MGPO: Mitigating Double Descent in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-14538/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---

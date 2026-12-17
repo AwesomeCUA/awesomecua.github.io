@@ -1,7 +1,7 @@
 ---
 title: "AIOS: LLM Agent Operating System | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-16971/
-updated: 2026-12-16
+updated: 2026-12-17
 type: page
 lang: en
 ---
