@@ -1,0 +1,79 @@
+{
+  "id": "arxiv:2612.27067",
+  "citation-key": "arxiv_2612_27067",
+  "type": "article",
+  "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+  "URL": "https://arxiv.org/abs/2612.27067v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.27067",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.27067",
+    "identifiers": {
+      "arxiv": "2612.27067"
+    },
+    "first_published_at": "2026-12-16",
+    "record_updated_at": "2026-12-16",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "b9cff520573435bb97e6c329f890ccad5a891beae9fa2f3c4272c6c998e3400c",
+      "submitted_at": "2026-12-16T17:54:57Z",
+      "updated_at": "2026-12-16T17:54:57Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.27067v1"
+    }
+  },
+  "note": "First published: 2026-12-16; Recorded arXiv version: v1; Recorded version updated: 2026-12-16T17:54:57Z.",
+  "author": [
+    {
+      "literal": "Peter Sushko"
+    },
+    {
+      "literal": "Guang Yang"
+    },
+    {
+      "literal": "Mingqian Zheng"
+    },
+    {
+      "literal": "Shakti Senthil"
+    },
+    {
+      "literal": "Zixian Ma"
+    },
+    {
+      "literal": "Harsh Trivedi"
+    },
+    {
+      "literal": "Taylor Blanton"
+    },
+    {
+      "literal": "Taira Anderson"
+    },
+    {
+      "literal": "Ranjay Krishna"
+    },
+    {
+      "literal": "Noah A. Smith"
+    },
+    {
+      "literal": "Ashish Sabharwal"
+    },
+    {
+      "literal": "Pradeep Dasigi"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        16
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.27067",
+  "genre": "preprint",
+  "version": "1"
+}

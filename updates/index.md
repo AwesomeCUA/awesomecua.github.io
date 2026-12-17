@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
-- **Records awaiting review**: 1,420
+- **Records awaiting review**: 1,426
 - **Discovered candidates**: 230
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,15 +27,15 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-17T00:28:51Z
-- **Finished**: 2026-12-17T00:34:23Z
+- **Started**: 2026-12-17T08:16:11Z
+- **Finished**: 2026-12-17T08:21:54Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 2
-- **New candidate identifiers**: 3
+- **New paper metadata**: 6
+- **New candidate identifiers**: 6
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 29
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/49941631917)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/50008311719)
 
 ### Recorded gaps
 
@@ -45,8 +45,12 @@ These counts include editorial work completed after the scan below. [Browse revi
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [CLEAT: Learning Value-Guided Clarification for Interactive Agents](https://awesomecua.com/resources/arxiv-2610-12655/) · metadata verified
-- [Near-term quantum computing using photons: boson sampling and emerging paradigms](https://awesomecua.com/resources/arxiv-2612-24567/) · metadata verified
+- [Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++](https://awesomecua.com/resources/arxiv-2612-25782/) · metadata verified
+- [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](https://awesomecua.com/resources/arxiv-2612-26032/) · metadata verified
+- [JevAgent: Bringing Decision Models into Agent Systems](https://awesomecua.com/resources/arxiv-2612-26255/) · metadata verified
+- [ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?](https://awesomecua.com/resources/arxiv-2612-26541/) · metadata verified
+- [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](https://awesomecua.com/resources/arxiv-2612-26760/) · metadata verified
+- [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](https://awesomecua.com/resources/arxiv-2612-27067/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -60,7 +64,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-17T00:29:48Z · 32 / 32 query windows succeeded · 1,526 distinct identifiers · 1 new candidates.
+2026-12-17T08:17:16Z · 32 / 32 query windows succeeded · 1,527 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -91,7 +95,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
-| Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 1 | 80 | success |
+| Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | success |

@@ -222370,6 +222370,402 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.25782v1",
+    "archive": "arXiv",
+    "archive_location": "2612.25782",
+    "author": [
+      {
+        "literal": "Yixuan Zhou"
+      },
+      {
+        "literal": "Tianyu Huang"
+      },
+      {
+        "literal": "Hesheng Wang"
+      }
+    ],
+    "citation-key": "arxiv_2612_25782",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "dcf80d0cddf8ded70ec217e299e8057a3765f4bb24c619aac5990ee8bdb43972",
+        "submitted_at": "2026-12-16T02:48:10Z",
+        "updated_at": "2026-12-16T02:48:10Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.25782v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.25782",
+      "catalog_id": "arxiv:2612.25782",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-16",
+      "identifiers": {
+        "arxiv": "2612.25782"
+      },
+      "record_updated_at": "2026-12-16"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.25782",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-16; Recorded arXiv version: v1; Recorded version updated: 2026-12-16T02:48:10Z.",
+    "title": "Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.26032v1",
+    "archive": "arXiv",
+    "archive_location": "2612.26032",
+    "author": [
+      {
+        "literal": "Chihun Choi"
+      },
+      {
+        "literal": "Jungyoon Shin"
+      },
+      {
+        "literal": "Hyosu Kim"
+      },
+      {
+        "literal": "Sunjae Lee"
+      },
+      {
+        "literal": "Sangeun Oh"
+      }
+    ],
+    "citation-key": "arxiv_2612_26032",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "fa69b85dabdcaf2f5ee898ab0b7034db8258bcde0657a61e7fbee226f593c282",
+        "submitted_at": "2026-12-16T07:14:11Z",
+        "updated_at": "2026-12-16T07:14:11Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.26032v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.26032",
+      "catalog_id": "arxiv:2612.26032",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-16",
+      "identifiers": {
+        "arxiv": "2612.26032"
+      },
+      "record_updated_at": "2026-12-16"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.26032",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-16; Recorded arXiv version: v1; Recorded version updated: 2026-12-16T07:14:11Z.",
+    "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.26255v1",
+    "archive": "arXiv",
+    "archive_location": "2612.26255",
+    "author": [
+      {
+        "literal": "Tao Zhang"
+      },
+      {
+        "literal": "Ziqi Zhang"
+      },
+      {
+        "literal": "Zongyang Ma"
+      },
+      {
+        "literal": "Kang Rong"
+      },
+      {
+        "literal": "Yuxin Yang"
+      },
+      {
+        "literal": "Nian Liu"
+      },
+      {
+        "literal": "Bing Li"
+      },
+      {
+        "literal": "Chunfeng Yuan"
+      },
+      {
+        "literal": "Dongnuan Cai"
+      },
+      {
+        "literal": "Yifan Sun"
+      },
+      {
+        "literal": "Fengyun Rao"
+      },
+      {
+        "literal": "Jing Lyu"
+      },
+      {
+        "literal": "Weiming Hu"
+      }
+    ],
+    "citation-key": "arxiv_2612_26255",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "617555d6e5c7ca670a05a3d8283bfbb5c923657d55cfb8514afd8ef4a1448809",
+        "submitted_at": "2026-12-16T09:54:40Z",
+        "updated_at": "2026-12-16T09:54:40Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.26255v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.26255",
+      "catalog_id": "arxiv:2612.26255",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-16",
+      "identifiers": {
+        "arxiv": "2612.26255"
+      },
+      "record_updated_at": "2026-12-16"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.26255",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-16; Recorded arXiv version: v1; Recorded version updated: 2026-12-16T09:54:40Z.",
+    "title": "JevAgent: Bringing Decision Models into Agent Systems",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.26541v1",
+    "archive": "arXiv",
+    "archive_location": "2612.26541",
+    "author": [
+      {
+        "literal": "Jie Yin"
+      },
+      {
+        "literal": "Mu Qiao"
+      },
+      {
+        "literal": "Sitong Gong"
+      },
+      {
+        "literal": "Zhiyi Gong"
+      },
+      {
+        "literal": "Chengyi Wang"
+      },
+      {
+        "literal": "Lu Zhang"
+      },
+      {
+        "literal": "Huchuan Lu"
+      },
+      {
+        "literal": "Yunzhi Zhuge"
+      }
+    ],
+    "citation-key": "arxiv_2612_26541",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "c78cd827a2b63533474e5895a129d538f8f339c6232798b59ad5fcebe48f34c0",
+        "submitted_at": "2026-12-16T13:17:04Z",
+        "updated_at": "2026-12-16T13:17:04Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.26541v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.26541",
+      "catalog_id": "arxiv:2612.26541",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-16",
+      "identifiers": {
+        "arxiv": "2612.26541"
+      },
+      "record_updated_at": "2026-12-16"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.26541",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-16; Recorded arXiv version: v1; Recorded version updated: 2026-12-16T13:17:04Z.",
+    "title": "ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.26760v1",
+    "archive": "arXiv",
+    "archive_location": "2612.26760",
+    "author": [
+      {
+        "literal": "Haowen Hu"
+      },
+      {
+        "literal": "Liuxin Zhang"
+      },
+      {
+        "literal": "Hui Li"
+      },
+      {
+        "literal": "Pengzhou Cheng"
+      },
+      {
+        "literal": "Zhuosheng Zhang"
+      }
+    ],
+    "citation-key": "arxiv_2612_26760",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "40377d461f240428b6932713fcd3e1d31b6c838cb8c0d442a8cb684b642340a4",
+        "submitted_at": "2026-12-16T15:16:06Z",
+        "updated_at": "2026-12-16T15:16:06Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.26760v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.26760",
+      "catalog_id": "arxiv:2612.26760",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-16",
+      "identifiers": {
+        "arxiv": "2612.26760"
+      },
+      "record_updated_at": "2026-12-16"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.26760",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-16; Recorded arXiv version: v1; Recorded version updated: 2026-12-16T15:16:06Z.",
+    "title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.27067v1",
+    "archive": "arXiv",
+    "archive_location": "2612.27067",
+    "author": [
+      {
+        "literal": "Peter Sushko"
+      },
+      {
+        "literal": "Guang Yang"
+      },
+      {
+        "literal": "Mingqian Zheng"
+      },
+      {
+        "literal": "Shakti Senthil"
+      },
+      {
+        "literal": "Zixian Ma"
+      },
+      {
+        "literal": "Harsh Trivedi"
+      },
+      {
+        "literal": "Taylor Blanton"
+      },
+      {
+        "literal": "Taira Anderson"
+      },
+      {
+        "literal": "Ranjay Krishna"
+      },
+      {
+        "literal": "Noah A. Smith"
+      },
+      {
+        "literal": "Ashish Sabharwal"
+      },
+      {
+        "literal": "Pradeep Dasigi"
+      }
+    ],
+    "citation-key": "arxiv_2612_27067",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "b9cff520573435bb97e6c329f890ccad5a891beae9fa2f3c4272c6c998e3400c",
+        "submitted_at": "2026-12-16T17:54:57Z",
+        "updated_at": "2026-12-16T17:54:57Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.27067v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.27067",
+      "catalog_id": "arxiv:2612.27067",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-16",
+      "identifiers": {
+        "arxiv": "2612.27067"
+      },
+      "record_updated_at": "2026-12-16"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.27067",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-16; Recorded arXiv version: v1; Recorded version updated: 2026-12-16T17:54:57Z.",
+    "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "DOI": "10.20944/preprints202611.0431.v1",
     "URL": "https://doi.org/10.20944/preprints202611.0431.v1",
     "author": [
