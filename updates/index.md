@@ -27,30 +27,20 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-17T08:16:11Z
-- **Finished**: 2026-12-17T08:21:54Z
+- **Started**: 2026-12-17T16:13:40Z
+- **Finished**: 2026-12-17T16:17:08Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 6
-- **New candidate identifiers**: 6
+- **New paper metadata**: 0
+- **New candidate identifiers**: 0
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 29
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/50008311719)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/50097932744)
 
 ### Recorded gaps
 
-- github_candidates: Stage exceeded 220 seconds; last verified records retained.
-
-## New to the bibliography
-
-These are newly discovered bibliographic records. Relevance and findings still require editorial review.
-
-- [Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++](https://awesomecua.com/resources/arxiv-2612-25782/) · metadata verified
-- [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](https://awesomecua.com/resources/arxiv-2612-26032/) · metadata verified
-- [JevAgent: Bringing Decision Models into Agent Systems](https://awesomecua.com/resources/arxiv-2612-26255/) · metadata verified
-- [ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?](https://awesomecua.com/resources/arxiv-2612-26541/) · metadata verified
-- [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](https://awesomecua.com/resources/arxiv-2612-26760/) · metadata verified
-- [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](https://awesomecua.com/resources/arxiv-2612-27067/) · metadata verified
+- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
+- 1 GitHub candidate requests have no accepted metadata response.
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -64,7 +54,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-17T08:17:16Z · 32 / 32 query windows succeeded · 1,527 distinct identifiers · 0 new candidates.
+2026-12-17T16:14:30Z · 32 / 32 query windows succeeded · 1,527 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 

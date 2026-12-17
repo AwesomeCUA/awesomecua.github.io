@@ -27,30 +27,20 @@ lang: zh-CN
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-17T08:16:11Z
-- **结束**: 2026-12-17T08:21:54Z
+- **开始**: 2026-12-17T16:13:40Z
+- **结束**: 2026-12-17T16:17:08Z
 - **成功获取的发现文档**: 103 / 103
-- **新增论文元数据**: 6
-- **新增候选标识**: 6
+- **新增论文元数据**: 0
+- **新增候选标识**: 0
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 29
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/50008311719)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/50097932744)
 
 ### 记录的缺口
 
-- github_candidates: Stage exceeded 220 seconds; last verified records retained.
-
-## 新加入书目的记录
-
-以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
-
-- [Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++](https://awesomecua.com/resources/arxiv-2612-25782/) · 元数据已核实
-- [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](https://awesomecua.com/resources/arxiv-2612-26032/) · 元数据已核实
-- [JevAgent: Bringing Decision Models into Agent Systems](https://awesomecua.com/resources/arxiv-2612-26255/) · 元数据已核实
-- [ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?](https://awesomecua.com/resources/arxiv-2612-26541/) · 元数据已核实
-- [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](https://awesomecua.com/resources/arxiv-2612-26760/) · 元数据已核实
-- [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](https://awesomecua.com/resources/arxiv-2612-27067/) · 元数据已核实
+- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
+- 1 GitHub candidate requests have no accepted metadata response.
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -64,7 +54,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-17T08:17:16Z · 32 / 32 个查询窗口成功 · 1,527 个不重复标识 · 0 个新候选。
+2026-12-17T16:14:30Z · 32 / 32 个查询窗口成功 · 1,527 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
