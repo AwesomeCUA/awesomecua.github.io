@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---
@@ -20,27 +20,26 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
 - **Records awaiting review**: 1,426
-- **Discovered candidates**: 230
+- **Discovered candidates**: 233
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
 
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-17T16:13:40Z
-- **Finished**: 2026-12-17T16:17:08Z
+- **Started**: 2026-12-18T00:30:37Z
+- **Finished**: 2026-12-18T00:36:03Z
 - **Discovery documents fetched**: 103 / 103
 - **New paper metadata**: 0
-- **New candidate identifiers**: 0
+- **New candidate identifiers**: 4
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 29
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/50097932744)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/50192815175)
 
 ### Recorded gaps
 
-- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
-- 1 GitHub candidate requests have no accepted metadata response.
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -54,7 +53,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-17T16:14:30Z · 32 / 32 query windows succeeded · 1,527 distinct identifiers · 0 new candidates.
+2026-12-18T00:31:51Z · 32 / 32 query windows succeeded · 1,527 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 

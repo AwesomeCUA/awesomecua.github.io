@@ -173,7 +173,7 @@ Awesome CUA is a source-backed catalog of computer-use, GUI, browser and mobile 
 
 ### How many resources does it list?
 
-5,348 reviewed records: 1,718 papers and surveys and 3,630 other resources, including 309 benchmarks, 278 datasets, 475 models, 479 agents, 673 frameworks and 1,162 tools. 1,426 metadata-only bibliography records and 230 scan finds are listed separately.
+5,348 reviewed records: 1,718 papers and surveys and 3,630 other resources, including 309 benchmarks, 278 datasets, 475 models, 479 agents, 673 frameworks and 1,162 tools. 1,426 metadata-only bibliography records and 233 scan finds are listed separately.
 
 ### How is each record reviewed?
 
@@ -185,7 +185,7 @@ Clone the GitHub repository, download catalog.jsonl, or call the JSON API under 
 
 ### How often is it updated?
 
-Discovery scans run every 8 hours; the latest was 2026-12-17. See catalog updates.
+Discovery scans run every 8 hours; the latest was 2026-12-18. See catalog updates.
 
 ### How do I cite Awesome CUA?
 
