@@ -27,31 +27,19 @@ lang: zh-CN
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-18T08:15:41Z
-- **结束**: 2026-12-18T08:21:14Z
+- **开始**: 2026-12-18T16:13:42Z
+- **结束**: 2026-12-18T16:19:41Z
 - **成功获取的发现文档**: 103 / 103
-- **新增论文元数据**: 7
-- **新增候选标识**: 7
+- **新增论文元数据**: 0
+- **新增候选标识**: 0
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 29
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/50255088841)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/50335360424)
 
 ### 记录的缺口
 
 - github_candidates: Stage exceeded 220 seconds; last verified records retained.
-
-## 新加入书目的记录
-
-以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
-
-- [DashWorld: Benchmarking Visual World Modeling on Dashboards](https://awesomecua.com/resources/arxiv-2612-17885/) · 元数据已核实
-- [NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents](https://awesomecua.com/resources/arxiv-2612-27884/) · 元数据已核实
-- [Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](https://awesomecua.com/resources/arxiv-2612-28044/) · 元数据已核实
-- [Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding](https://awesomecua.com/resources/arxiv-2612-28647/) · 元数据已核实
-- [Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution](https://awesomecua.com/resources/arxiv-2612-28658/) · 元数据已核实
-- [LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools](https://awesomecua.com/resources/arxiv-2612-28703/) · 元数据已核实
-- [GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation](https://awesomecua.com/resources/arxiv-2612-28910/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -65,7 +53,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-18T08:16:31Z · 32 / 32 个查询窗口成功 · 1,527 个不重复标识 · 1 个新候选。
+2026-12-18T16:15:07Z · 32 / 32 个查询窗口成功 · 1,530 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -98,7 +86,7 @@ lang: zh-CN
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | 成功 |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | 成功 |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | 成功 |
-| Open models<br>open source GUI model computer use checkpoint | 80 | 1 | 80 | 成功 |
+| Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | 成功 |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | 成功 |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | 成功 |
 | Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | 成功 |
