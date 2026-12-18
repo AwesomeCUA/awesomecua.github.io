@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
-- **Records awaiting review**: 1,426
+- **Records awaiting review**: 1,433
 - **Discovered candidates**: 233
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,19 +27,31 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-18T00:30:37Z
-- **Finished**: 2026-12-18T00:36:03Z
+- **Started**: 2026-12-18T08:15:41Z
+- **Finished**: 2026-12-18T08:21:14Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 0
-- **New candidate identifiers**: 4
+- **New paper metadata**: 7
+- **New candidate identifiers**: 7
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 29
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/50192815175)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/50255088841)
 
 ### Recorded gaps
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
+
+## New to the bibliography
+
+These are newly discovered bibliographic records. Relevance and findings still require editorial review.
+
+- [DashWorld: Benchmarking Visual World Modeling on Dashboards](https://awesomecua.com/resources/arxiv-2612-17885/) · metadata verified
+- [NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents](https://awesomecua.com/resources/arxiv-2612-27884/) · metadata verified
+- [Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](https://awesomecua.com/resources/arxiv-2612-28044/) · metadata verified
+- [Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding](https://awesomecua.com/resources/arxiv-2612-28647/) · metadata verified
+- [Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution](https://awesomecua.com/resources/arxiv-2612-28658/) · metadata verified
+- [LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools](https://awesomecua.com/resources/arxiv-2612-28703/) · metadata verified
+- [GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation](https://awesomecua.com/resources/arxiv-2612-28910/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -53,7 +65,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-18T00:31:51Z · 32 / 32 query windows succeeded · 1,527 distinct identifiers · 0 new candidates.
+2026-12-18T08:16:31Z · 32 / 32 query windows succeeded · 1,527 distinct identifiers · 1 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -86,7 +98,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
-| Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
+| Open models<br>open source GUI model computer use checkpoint | 80 | 1 | 80 | success |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | success |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | success |
 | Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | success |

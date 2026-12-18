@@ -1,7 +1,7 @@
 ---
 title: "CADSmith: Multi-Agent CAD Generation with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-26512/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

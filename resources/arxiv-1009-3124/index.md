@@ -1,7 +1,7 @@
 ---
 title: "Quantum function computation using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1009-3124/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "MultiSessionCollab: Learning User Preferences… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-02702/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

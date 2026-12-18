@@ -1,7 +1,7 @@
 ---
 title: "Crossing the Human-Robot Embodiment Gap with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2504-12609/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

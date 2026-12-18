@@ -1,7 +1,7 @@
 ---
 title: "A Survey on Vision-Language-Action Models for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2405-14093/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

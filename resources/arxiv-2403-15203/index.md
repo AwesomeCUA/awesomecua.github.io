@@ -1,7 +1,7 @@
 ---
 title: "DITTO: Demonstration Imitation by Trajectory… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-15203/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

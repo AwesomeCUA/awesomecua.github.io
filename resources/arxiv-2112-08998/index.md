@@ -1,7 +1,7 @@
 ---
 title: "Portfolio Optimization on Classical and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2112-08998/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

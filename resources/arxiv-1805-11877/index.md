@@ -1,7 +1,7 @@
 ---
 title: "Predictive Performance Modeling for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1805-11877/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

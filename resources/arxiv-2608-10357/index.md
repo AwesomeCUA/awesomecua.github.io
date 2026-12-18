@@ -1,7 +1,7 @@
 ---
 title: "Efficient Reinforcement Learning for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-10357/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

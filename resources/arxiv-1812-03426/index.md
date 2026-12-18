@@ -1,7 +1,7 @@
 ---
 title: "Real-Time Referring Expression Comprehension… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1812-03426/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Genet: A Quickly Scalable Fat-Tree Overlay… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1904-11402/
-updated: 2026-12-17
+updated: 2026-12-18
 type: page
 lang: en
 ---

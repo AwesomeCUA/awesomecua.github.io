@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2612.28647",
+  "citation-key": "arxiv_2612_28647",
+  "type": "article",
+  "title": "Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding",
+  "URL": "https://arxiv.org/abs/2612.28647v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.28647",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.28647",
+    "identifiers": {
+      "arxiv": "2612.28647"
+    },
+    "first_published_at": "2026-12-17",
+    "record_updated_at": "2026-12-17",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "798fdf22b4007b293dc2b5e886e103e73916d4001e7d1821d013a1dc3100df89",
+      "submitted_at": "2026-12-17T13:24:46Z",
+      "updated_at": "2026-12-17T13:24:46Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.28647v1"
+    }
+  },
+  "note": "First published: 2026-12-17; Recorded arXiv version: v1; Recorded version updated: 2026-12-17T13:24:46Z.",
+  "author": [
+    {
+      "literal": "Junlong Li"
+    },
+    {
+      "literal": "Chao Hao"
+    },
+    {
+      "literal": "Zhengru Fang"
+    },
+    {
+      "literal": "Lap-Pui Chau"
+    },
+    {
+      "literal": "Yi Wang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        17
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.28647",
+  "genre": "preprint",
+  "version": "1"
+}
