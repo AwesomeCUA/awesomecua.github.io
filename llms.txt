@@ -173,7 +173,7 @@ Awesome CUA is a source-backed catalog of computer-use, GUI, browser and mobile 
 
 ### How many resources does it list?
 
-5,348 reviewed records: 1,718 papers and surveys and 3,630 other resources, including 309 benchmarks, 278 datasets, 475 models, 479 agents, 673 frameworks and 1,162 tools. 1,434 metadata-only bibliography records and 235 scan finds are listed separately.
+5,348 reviewed records: 1,718 papers and surveys and 3,630 other resources, including 309 benchmarks, 278 datasets, 475 models, 479 agents, 673 frameworks and 1,162 tools. 1,434 metadata-only bibliography records and 238 scan finds are listed separately.
 
 ### How is each record reviewed?
 
