@@ -401,7 +401,7 @@
       },
       "scope": "provenance",
       "bytes": 502877,
-      "sha256": "2815bc324013ce604e8802f0209312492863138c82fcb50990297c212f05f67b"
+      "sha256": "6d20ddbeea03ee9928d2b8b155687e3a0db51f040d23a65cb4005070e1c98d8a"
     },
     {
       "id": "sources",
@@ -554,8 +554,8 @@
         "unit": "reports"
       },
       "scope": "candidate-observations",
-      "bytes": 469012,
-      "sha256": "93aa85a4b7a5f06a3d2d9be0350567c6f2f4e6fd53210729f4b6528d8e10b793"
+      "bytes": 485613,
+      "sha256": "dc403decc1b566d33d85c0405f1aeb0d09073fcfa2b63f2a54f03a9f5ef2399a"
     },
     {
       "id": "resource-schema-json",

@@ -45,14 +45,14 @@ lang: zh-CN
 
 ### 来源与审核状态：8 个文件
 
-- [覆盖台账](https://awesomecua.com/downloads/coverage.json) · JSON · 1 份报告 · 491.1 KiB · SHA-256：2815bc324013ce604e8802f0209312492863138c82fcb50990297c212f05f67b
+- [覆盖台账](https://awesomecua.com/downloads/coverage.json) · JSON · 1 份报告 · 491.1 KiB · SHA-256：6d20ddbeea03ee9928d2b8b155687e3a0db51f040d23a65cb4005070e1c98d8a
 - [扫描来源登记](https://awesomecua.com/downloads/sources.json) · JSON · 104 份发现文档 · 61.5 KiB · SHA-256：9d35eecbcec89f6b35e956a78c7b72bd287c0ff9862a2882584c54b017762d94
 - [范围审阅决定](https://awesomecua.com/downloads/exclusions.json) · JSON · 1,308 项决定 · 1.8 MiB · SHA-256：d41bcb9cd09d8524c7d6279d3d4ccd39915ce9174cbffd33dfffb2086118dabd
 - [原始 arXiv 采集档案](https://awesomecua.com/downloads/arxiv-archive.jsonl) · JSONL · 4,406 条 arXiv 记录 · 8.7 MiB · SHA-256：197ad95eaa03b642d893cb94f2e335f0912ded84f3bad32196d423523ce31d15
 - [论文的出版版本](https://awesomecua.com/downloads/publications.jsonl) · JSONL · 127 份出版记录 · 271.1 KiB · SHA-256：81da93605d65100e2839d47eaa4d7b0eb41ff6cf0edfe8db105cc22c8e8687bf
 - [仓库旧地址映射](https://awesomecua.com/downloads/repository-aliases.json) · JSON · 61 个仓库旧标识 · 73.1 KiB · SHA-256：bd464331fc4967dc6054cb595d4a1b6d6055266d565a74f595c7d1ed5b2c5452
 - [GitHub 候选仓库](https://awesomecua.com/downloads/github-candidates.jsonl) · JSONL · 10,260 个仓库 · 27.0 MiB · SHA-256：e64922d467783c0e45fdd0cdf6539e265223bf03a19a445995b972c2b9d350f7
-- [候选观察清单](https://awesomecua.com/downloads/github-candidates-manifest.json) · JSON · 1 份报告 · 458.0 KiB · SHA-256：93aa85a4b7a5f06a3d2d9be0350567c6f2f4e6fd53210729f4b6528d8e10b793
+- [候选观察清单](https://awesomecua.com/downloads/github-candidates-manifest.json) · JSON · 1 份报告 · 474.2 KiB · SHA-256：dc403decc1b566d33d85c0405f1aeb0d09073fcfa2b63f2a54f03a9f5ef2399a
 
 ### 文件规范：7 个文件
 
