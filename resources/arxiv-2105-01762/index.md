@@ -1,7 +1,7 @@
 ---
 title: "Verifiable Computing Using Computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2105-01762/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Towards Long-horizon Embodied Agents with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-13119/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

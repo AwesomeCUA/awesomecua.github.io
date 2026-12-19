@@ -1,7 +1,7 @@
 ---
 title: "InterAct: Exploring the Potentials of ChatGPT… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2308-01552/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

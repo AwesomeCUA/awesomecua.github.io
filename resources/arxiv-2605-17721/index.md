@@ -1,7 +1,7 @@
 ---
 title: "EXG: Self-Evolving Agents with Experience… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-17721/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

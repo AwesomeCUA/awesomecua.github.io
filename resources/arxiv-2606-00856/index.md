@@ -1,7 +1,7 @@
 ---
 title: "GCVE: A Decentralized Model for Vulnerability… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-00856/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

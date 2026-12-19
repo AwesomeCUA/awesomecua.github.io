@@ -1,7 +1,7 @@
 ---
 title: "From Protoscience to Epistemic Monoculture… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-06647/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

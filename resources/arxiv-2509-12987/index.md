@@ -1,7 +1,7 @@
 ---
 title: "Toward PDDL Planning Copilot | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-12987/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

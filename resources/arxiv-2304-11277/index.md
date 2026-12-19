@@ -1,7 +1,7 @@
 ---
 title: "PyTorch FSDP: Experiences on Scaling Fully… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2304-11277/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

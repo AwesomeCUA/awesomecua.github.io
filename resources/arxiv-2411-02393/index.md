@@ -1,7 +1,7 @@
 ---
 title: "Adaptive Length Image Tokenization via… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2411-02393/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

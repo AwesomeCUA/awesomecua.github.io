@@ -1,7 +1,7 @@
 ---
 title: "Effective dimensionality reduction for Greeks… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2504-11576/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

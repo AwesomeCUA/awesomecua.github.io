@@ -1,7 +1,7 @@
 ---
 title: "Machine-Learning Electron Dynamics with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-05260/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---

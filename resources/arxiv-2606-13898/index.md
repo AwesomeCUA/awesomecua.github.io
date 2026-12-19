@@ -1,7 +1,7 @@
 ---
 title: "HiLo-Token: Input-Adaptive High-Low Frequency… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-13898/
-updated: 2026-12-18
+updated: 2026-12-19
 type: page
 lang: en
 ---
