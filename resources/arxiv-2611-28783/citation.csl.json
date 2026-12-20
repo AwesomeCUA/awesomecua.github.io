@@ -1,0 +1,55 @@
+{
+  "id": "arxiv:2611.28783",
+  "citation-key": "arxiv_2611_28783",
+  "type": "article",
+  "title": "3DCodeFactory: Scaling Training Data for 3D Code Agents",
+  "URL": "https://arxiv.org/abs/2611.28783v1",
+  "custom": {
+    "catalog_id": "arxiv:2611.28783",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2611.28783",
+    "identifiers": {
+      "arxiv": "2611.28783"
+    },
+    "first_published_at": "2026-11-21",
+    "record_updated_at": "2026-11-21",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "05f9974872d558dbe22c7a69012eff004122457f56803c9f34a5902ab51c5a9c",
+      "submitted_at": "2026-11-21T12:58:42Z",
+      "updated_at": "2026-11-21T12:58:42Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2611.28783v1"
+    }
+  },
+  "note": "First published: 2026-11-21; Recorded arXiv version: v1; Recorded version updated: 2026-11-21T12:58:42Z.",
+  "author": [
+    {
+      "literal": "Zhaoyu Wang"
+    },
+    {
+      "literal": "Xueru Wen"
+    },
+    {
+      "literal": "XingYu Li"
+    },
+    {
+      "literal": "Jie Lou"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        21
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2611.28783",
+  "genre": "preprint",
+  "version": "1"
+}
