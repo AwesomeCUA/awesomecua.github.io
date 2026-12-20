@@ -1,6 +1,6 @@
 {
  "version": "1.0.0",
- "generated_at": "2026-12-20T00:36:28Z",
+ "generated_at": "2026-12-20T08:20:13Z",
  "catalog_sha256": "8071e0ef0cce7f3d92d1c815a39690eea51796aa912642cfbc966b416bcf8d8e",
  "license": "Catalog annotations and these files: MIT. Linked resources, papers, data and weights keep their own terms.",
  "documentation": "https://awesomecua.com/api/",
@@ -42,9 +42,9 @@
    "csv": "https://awesomecua.com/api/v1/resources.csv",
    "count": 3630,
    "json_bytes": 2681408,
-   "json_sha256": "f80a51f44dbd32c3ad697eaf662f11156e741eedabc50b080cb1b4926c84ddbc",
+   "json_sha256": "bdf12c34022770449dc147e7eb32aaca468c02f2db5a5e60d638a79f9d0ea319",
    "csv_bytes": 1621740,
-   "csv_sha256": "8a5f5bab6ea40ab382a6768704a01071055bbbe4b53f77fc78b70223a042d4ca"
+   "csv_sha256": "e32e94b36b70b2203a294a5b237d4dc6f202a40a3cf0f31f09f62aa17ab29eb3"
   },
   {
    "name": "papers",
@@ -53,9 +53,9 @@
    "csv": "https://awesomecua.com/api/v1/papers.csv",
    "count": 1718,
    "json_bytes": 1687898,
-   "json_sha256": "c6c7207abce9a64c9045eabc0dc8d4b18edc4d7ad62c43b4adc061932b8c5b38",
+   "json_sha256": "cc541bd0b6635013ba71e08876031c9a05d91960b0f4199fd5f7d1d2d14870ca",
    "csv_bytes": 1156398,
-   "csv_sha256": "89c8f4c80d792ef65dde243a7e4ffae1363a11ee655b04bfaeeccbeaff927984"
+   "csv_sha256": "9351dfb1ed5337648ea3e538919b12c6429b97bc4442a97bfd51b142e46a8a8e"
   },
   {
    "name": "categories",
@@ -64,20 +64,20 @@
    "csv": "https://awesomecua.com/api/v1/categories.csv",
    "count": 47,
    "json_bytes": 16159,
-   "json_sha256": "1f3f671ab9840c814cd95c475989e902656363261c0b8f474fbcffc8bf3d884e",
+   "json_sha256": "b81eff8c6d1a6411afc2caa1c121acc2af517dd4da11aa7894721c3365855c84",
    "csv_bytes": 10965,
-   "csv_sha256": "5091a9f8e6c76abab10d1b51d258db3d7906623f8ea2bf7957fc2db12d322959"
+   "csv_sha256": "e600696d61a4dd51dada3ca1b5c660a956fedea2ae8a38a73857e71a8a80493c"
   },
   {
    "name": "changes",
    "description": "Catalog events in the 30 days before the snapshot: editorial reviews, new bibliography records and scope exclusions.",
    "json": "https://awesomecua.com/api/v1/changes.json",
    "csv": "https://awesomecua.com/api/v1/changes.csv",
-   "count": 150,
-   "json_bytes": 53201,
-   "json_sha256": "e8e9ef6cedfa70a99ed519273dea9ba83a8526607930362a4309dc3c0734afeb",
-   "csv_bytes": 41686,
-   "csv_sha256": "254536fcbdb52d0849af1c618665be7de042b89f6e1e09fa5255365255f802ff"
+   "count": 140,
+   "json_bytes": 49728,
+   "json_sha256": "c32918fe7215054626cee90b388ee4177fc3dca30a986add707f433d6e9a9991",
+   "csv_bytes": 38923,
+   "csv_sha256": "7535fb2cbb063157709154ae55ec343c356d773980b44267f5387864891d1038"
   },
   {
    "name": "candidates",
@@ -86,9 +86,9 @@
    "csv": "https://awesomecua.com/api/v1/candidates.csv",
    "count": 1696,
    "json_bytes": 820687,
-   "json_sha256": "65fe782ba8f655baad7377facef6dfab277fcc05ec9656dd70d527cf10cc91f4",
+   "json_sha256": "fc6fcbabbcb2936edaa58cf6a1b8d669a48354d8013a66cdfda7a9a7e2e38c7e",
    "csv_bytes": 601488,
-   "csv_sha256": "79da587a6fffc12f63ee4d97453f7c9d5ca4f2e446103c01a08e91bf6f81d3f1"
+   "csv_sha256": "8e2529fba2796f5f351ea173179aa3cb218d55508978ab82284d053ee2931a0c"
   }
  ],
  "bulk_downloads": {
