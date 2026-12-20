@@ -1,7 +1,7 @@
 ---
 title: "Measurement-based quantum computation using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2203-08993/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

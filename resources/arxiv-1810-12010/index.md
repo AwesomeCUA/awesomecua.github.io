@@ -1,7 +1,7 @@
 ---
 title: "Reducing the complexity for class group… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1810-12010/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

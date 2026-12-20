@@ -1,7 +1,7 @@
 ---
 title: "BadChain: Backdoor Chain-of-Thought Prompting… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2401-12242/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

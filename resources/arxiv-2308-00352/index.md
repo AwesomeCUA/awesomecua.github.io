@@ -1,7 +1,7 @@
 ---
 title: "MetaGPT: Meta Programming for A Multi-Agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2308-00352/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

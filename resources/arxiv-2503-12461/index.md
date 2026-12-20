@@ -1,7 +1,7 @@
 ---
 title: "MambaIC: State Space Models for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-12461/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

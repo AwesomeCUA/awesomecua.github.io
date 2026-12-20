@@ -1,7 +1,7 @@
 ---
 title: "SafeScientist: Toward Risk-Aware Scientific… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-23559/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

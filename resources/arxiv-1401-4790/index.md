@@ -1,7 +1,7 @@
 ---
 title: "Cryptanalysis of Multi-Server Authenticated… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1401-4790/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "On the Acceleration of Pulsar Timing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2608-13991/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

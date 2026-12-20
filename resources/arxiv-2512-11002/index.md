@@ -1,7 +1,7 @@
 ---
 title: "Beyond Memristor: Neuromorphic Computing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2512-11002/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

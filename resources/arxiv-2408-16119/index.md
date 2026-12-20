@@ -1,7 +1,7 @@
 ---
 title: "Data Formulator 2: Iterative Creation of Data… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2408-16119/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

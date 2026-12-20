@@ -1,7 +1,7 @@
 ---
 title: "Portable medical devices creation technology… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-03323/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

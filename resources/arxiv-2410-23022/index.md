@@ -1,7 +1,7 @@
 ---
 title: "Online Intrinsic Rewards for Decision Making… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2410-23022/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

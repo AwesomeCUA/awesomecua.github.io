@@ -1,7 +1,7 @@
 ---
 title: "Imitating Human Search Strategies for Assembly | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1809-04860/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

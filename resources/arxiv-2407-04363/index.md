@@ -1,7 +1,7 @@
 ---
 title: "AriGraph: Learning Knowledge Graph World… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-04363/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Multi-Agent Design: Optimizing Agents with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-02533/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Defending against Adaptive Prompt Injection… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-15441/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

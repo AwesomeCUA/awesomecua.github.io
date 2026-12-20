@@ -1,7 +1,7 @@
 ---
 title: "MoECodec: Image Compression for joint human… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-21033/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: en
 ---

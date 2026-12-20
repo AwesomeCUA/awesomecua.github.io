@@ -1,7 +1,7 @@
 ---
 title: "关于 AwesomeCUA 与收录方法"
 url: https://awesomecua.com/zh/about/
-updated: 2026-12-19
+updated: 2026-12-20
 type: page
 lang: zh-CN
 ---
