@@ -217308,6 +217308,73 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.01281v1",
+    "archive": "arXiv",
+    "archive_location": "2612.01281",
+    "author": [
+      {
+        "literal": "Yiei Wang"
+      },
+      {
+        "literal": "Delun Li"
+      },
+      {
+        "literal": "Rui Chen"
+      },
+      {
+        "literal": "Xueyao Wei"
+      },
+      {
+        "literal": "Xiheng Yu"
+      },
+      {
+        "literal": "Qi Wang"
+      },
+      {
+        "literal": "Xingyu Chen"
+      },
+      {
+        "literal": "Junzhi Yu"
+      }
+    ],
+    "citation-key": "arxiv_2612_01281",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "c3af24b4abbd5a838c5692328823c99fe6d53632e051b97da3fd759cde5450da",
+        "submitted_at": "2026-12-01T08:44:41Z",
+        "updated_at": "2026-12-01T08:44:41Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.01281v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.01281",
+      "catalog_id": "arxiv:2612.01281",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-01",
+      "identifiers": {
+        "arxiv": "2612.01281"
+      },
+      "record_updated_at": "2026-12-01"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.01281",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T08:44:41Z.",
+    "title": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2612.01720v1",
     "archive": "arXiv",
     "archive_location": "2612.01720",
@@ -218441,6 +218508,76 @@
     },
     "note": "First published: 2026-12-03; Recorded arXiv version: v1; Recorded version updated: 2026-12-03T12:21:09Z.",
     "title": "See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.05648v1",
+    "archive": "arXiv",
+    "archive_location": "2612.05648",
+    "author": [
+      {
+        "literal": "Sida He"
+      },
+      {
+        "literal": "Lingxi Xie"
+      },
+      {
+        "literal": "Yunning Cao"
+      },
+      {
+        "literal": "Pengfei Chen"
+      },
+      {
+        "literal": "Kaiwen Duan"
+      },
+      {
+        "literal": "Jiannan Ge"
+      },
+      {
+        "literal": "Xinyue Huo"
+      },
+      {
+        "literal": "Jiacheng Shao"
+      },
+      {
+        "literal": "Qi Tian"
+      }
+    ],
+    "citation-key": "arxiv_2612_05648",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "8d2b0838427b37208d177a4c66033f93fc1c3d5aa8c4ad69a5d72826298806d7",
+        "submitted_at": "2026-12-03T13:09:29Z",
+        "updated_at": "2026-12-03T13:09:29Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.05648v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.05648",
+      "catalog_id": "arxiv:2612.05648",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-03",
+      "identifiers": {
+        "arxiv": "2612.05648"
+      },
+      "record_updated_at": "2026-12-03"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.05648",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-03; Recorded arXiv version: v1; Recorded version updated: 2026-12-03T13:09:29Z.",
+    "title": "Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement",
     "type": "article",
     "version": "1"
   },
@@ -220181,6 +220318,73 @@
     },
     "note": "First published: 2026-12-07; Recorded arXiv version: v1; Recorded version updated: 2026-12-07T22:56:10Z.",
     "title": "PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.12633v1",
+    "archive": "arXiv",
+    "archive_location": "2612.12633",
+    "author": [
+      {
+        "literal": "Huacong Xu"
+      },
+      {
+        "literal": "Guang Qi"
+      },
+      {
+        "literal": "Haobo Tan"
+      },
+      {
+        "literal": "Yunyi Ding"
+      },
+      {
+        "literal": "Lihong Wu"
+      },
+      {
+        "literal": "Shumeng Xia"
+      },
+      {
+        "literal": "Yuxuan Xi"
+      },
+      {
+        "literal": "Yitong Li"
+      }
+    ],
+    "citation-key": "arxiv_2612_12633",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "d2507fc5a5fbc5ef3337994cd6cda54736d0728544175b5563f70ad9510b6f36",
+        "submitted_at": "2026-12-08T07:32:41Z",
+        "updated_at": "2026-12-08T07:32:41Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.12633v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.12633",
+      "catalog_id": "arxiv:2612.12633",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-08",
+      "identifiers": {
+        "arxiv": "2612.12633"
+      },
+      "record_updated_at": "2026-12-08"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.12633",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-08; Recorded arXiv version: v1; Recorded version updated: 2026-12-08T07:32:41Z.",
+    "title": "Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation",
     "type": "article",
     "version": "1"
   },
@@ -223597,6 +223801,326 @@
     },
     "note": "First published: 2026-12-17; Recorded arXiv version: v1; Recorded version updated: 2026-12-17T15:24:07Z.",
     "title": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.29491v1",
+    "archive": "arXiv",
+    "archive_location": "2612.29491",
+    "author": [
+      {
+        "literal": "Weize Liu"
+      },
+      {
+        "literal": "Yunhao Wang"
+      },
+      {
+        "literal": "Zongxia Li"
+      },
+      {
+        "literal": "Chen Qian"
+      },
+      {
+        "literal": "Chengcheng Xu"
+      },
+      {
+        "literal": "Jiangtao Guan"
+      },
+      {
+        "literal": "Feng Zhang"
+      }
+    ],
+    "citation-key": "arxiv_2612_29491",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "7595f633a5d29f0922d98471d44a231137dc2ee02822ad5642731e7b66d675d8",
+        "submitted_at": "2026-12-17T14:29:37Z",
+        "updated_at": "2026-12-17T14:29:37Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.29491v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.29491",
+      "catalog_id": "arxiv:2612.29491",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-17",
+      "identifiers": {
+        "arxiv": "2612.29491"
+      },
+      "record_updated_at": "2026-12-17"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.29491",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          17
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-17; Recorded arXiv version: v1; Recorded version updated: 2026-12-17T14:29:37Z.",
+    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.29645v1",
+    "archive": "arXiv",
+    "archive_location": "2612.29645",
+    "author": [
+      {
+        "literal": "Xuelin Li"
+      },
+      {
+        "literal": "Abhishek Pillai"
+      },
+      {
+        "literal": "Samir Kumar Nayak"
+      },
+      {
+        "literal": "Yuan Chen"
+      },
+      {
+        "literal": "Samyak Shrimali"
+      },
+      {
+        "literal": "Sanjana Somayajula"
+      },
+      {
+        "literal": "Michael Fu"
+      },
+      {
+        "literal": "Kris Murphy"
+      },
+      {
+        "literal": "Nicola Sessions"
+      }
+    ],
+    "citation-key": "arxiv_2612_29645",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "ef8c52da6eb302cfe2248f25b570c58e69a1372a8bf08f76b400cb9713d2be8f",
+        "submitted_at": "2026-12-17T20:38:38Z",
+        "updated_at": "2026-12-17T20:38:38Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.29645v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.29645",
+      "catalog_id": "arxiv:2612.29645",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-17",
+      "identifiers": {
+        "arxiv": "2612.29645"
+      },
+      "record_updated_at": "2026-12-17"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.29645",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          17
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-17; Recorded arXiv version: v1; Recorded version updated: 2026-12-17T20:38:38Z.",
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.29976v1",
+    "archive": "arXiv",
+    "archive_location": "2612.29976",
+    "author": [
+      {
+        "literal": "Qiming Zhu"
+      },
+      {
+        "literal": "Shunian Chen"
+      },
+      {
+        "literal": "Wentao Ge"
+      },
+      {
+        "literal": "Zhengyang Tang"
+      },
+      {
+        "literal": "Xiaoguang Li"
+      },
+      {
+        "literal": "Pinjia He"
+      },
+      {
+        "literal": "Benyou Wang"
+      }
+    ],
+    "citation-key": "arxiv_2612_29976",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "9729c534896e998a56d867136e5ad78098d143bbe2223b56d0ef189bfb03220c",
+        "submitted_at": "2026-12-18T03:32:38Z",
+        "updated_at": "2026-12-18T03:32:38Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.29976v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.29976",
+      "catalog_id": "arxiv:2612.29976",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-18",
+      "identifiers": {
+        "arxiv": "2612.29976"
+      },
+      "record_updated_at": "2026-12-18"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.29976",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-18; Recorded arXiv version: v1; Recorded version updated: 2026-12-18T03:32:38Z.",
+    "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.30130v1",
+    "archive": "arXiv",
+    "archive_location": "2612.30130",
+    "author": [
+      {
+        "literal": "Haoyu Zhao"
+      },
+      {
+        "literal": "Xudong Wang"
+      },
+      {
+        "literal": "Feibo Duan"
+      },
+      {
+        "literal": "Weiguang Zhao"
+      },
+      {
+        "literal": "Chen Gao"
+      },
+      {
+        "literal": "Jianshu Zhou"
+      },
+      {
+        "literal": "Shuicheng Yan"
+      }
+    ],
+    "citation-key": "arxiv_2612_30130",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "020489ee4ddf47bb75e76c5f691b73ce2b3b2220442c0eeb20ed5cb4bf0fcf23",
+        "submitted_at": "2026-12-18T06:23:17Z",
+        "updated_at": "2026-12-18T06:23:17Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.30130v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.30130",
+      "catalog_id": "arxiv:2612.30130",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-18",
+      "identifiers": {
+        "arxiv": "2612.30130"
+      },
+      "record_updated_at": "2026-12-18"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.30130",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-18; Recorded arXiv version: v1; Recorded version updated: 2026-12-18T06:23:17Z.",
+    "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.31173v1",
+    "archive": "arXiv",
+    "archive_location": "2612.31173",
+    "author": [
+      {
+        "literal": "Dingyang Lin"
+      },
+      {
+        "literal": "Chenglong Wang"
+      },
+      {
+        "literal": "Yingfeng Luo"
+      },
+      {
+        "literal": "Tong Xiao"
+      },
+      {
+        "literal": "Jingbo Zhu"
+      }
+    ],
+    "citation-key": "arxiv_2612_31173",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "da1c54370004dd21403293bb6106101881701f1330b14abd8db61aeda447366d",
+        "submitted_at": "2026-12-18T17:13:59Z",
+        "updated_at": "2026-12-18T17:13:59Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.31173v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.31173",
+      "catalog_id": "arxiv:2612.31173",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-18",
+      "identifiers": {
+        "arxiv": "2612.31173"
+      },
+      "record_updated_at": "2026-12-18"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.31173",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-18; Recorded arXiv version: v1; Recorded version updated: 2026-12-18T17:13:59Z.",
+    "title": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment",
     "type": "article",
     "version": "1"
   },

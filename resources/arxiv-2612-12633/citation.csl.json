@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2612.12633",
+  "citation-key": "arxiv_2612_12633",
+  "type": "article",
+  "title": "Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation",
+  "URL": "https://arxiv.org/abs/2612.12633v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.12633",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.12633",
+    "identifiers": {
+      "arxiv": "2612.12633"
+    },
+    "first_published_at": "2026-12-08",
+    "record_updated_at": "2026-12-08",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "d2507fc5a5fbc5ef3337994cd6cda54736d0728544175b5563f70ad9510b6f36",
+      "submitted_at": "2026-12-08T07:32:41Z",
+      "updated_at": "2026-12-08T07:32:41Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.12633v1"
+    }
+  },
+  "note": "First published: 2026-12-08; Recorded arXiv version: v1; Recorded version updated: 2026-12-08T07:32:41Z.",
+  "author": [
+    {
+      "literal": "Huacong Xu"
+    },
+    {
+      "literal": "Guang Qi"
+    },
+    {
+      "literal": "Haobo Tan"
+    },
+    {
+      "literal": "Yunyi Ding"
+    },
+    {
+      "literal": "Lihong Wu"
+    },
+    {
+      "literal": "Shumeng Xia"
+    },
+    {
+      "literal": "Yuxuan Xi"
+    },
+    {
+      "literal": "Yitong Li"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        8
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.12633",
+  "genre": "preprint",
+  "version": "1"
+}

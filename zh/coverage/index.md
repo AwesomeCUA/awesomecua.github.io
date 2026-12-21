@@ -8,9 +8,9 @@ lang: zh-CN
 
 # 覆盖与核验台账
 
-5,348 条已审阅资源，另有 1,439 条书目元数据已核实、等待审阅的记录。
+5,348 条已审阅资源，另有 1,447 条书目元数据已核实、等待审阅的记录。
 
-证据快照：2026-12-21T00:37:17Z。不同资源类型可能指向同一项目的不同部分。
+证据快照：2026-12-21T08:20:12Z。不同资源类型可能指向同一项目的不同部分。
 
 ## 发现来源覆盖
 
@@ -56,7 +56,7 @@ lang: zh-CN
 | [OpenMobile-2 — first-party releases](https://github.com/OpenMobile2/OpenMobile2-Code) | 13 | 9 | 9 | 0 | 2 | 2 | 0 |
 | [MobileGym++ — first-party releases](https://github.com/OpenMobile2/MobileGym-plusplus) | 8 | 4 | 4 | 0 | 4 | 0 | 0 |
 | [CarryOn — first-party releases](https://github.com/Ethannju/carryon) | 2 | 1 | 1 | 0 | 1 | 0 | 0 |
-| [GraceBench — first-party releases](https://iaie-physicalai.github.io/GraceBench) | 3 | 1 | 1 | 0 | 2 | 0 | 0 |
+| [GraceBench — first-party releases](https://iaie-physicalai.github.io/GraceBench) | 4 | 1 | 1 | 0 | 2 | 0 | 1 |
 | [AGUVIS — first-party releases](https://github.com/xlang-ai/aguvis) | 6 | 4 | 4 | 0 | 2 | 0 | 0 |
 | [OS-Atlas — first-party releases](https://github.com/OS-Copilot/OS-Atlas) | 10 | 6 | 6 | 0 | 3 | 1 | 0 |
 | [MobileAgent / GUI-Owl / UI-S1 — first-party release index](https://github.com/X-PLUG/MobileAgent) | 33 | 18 | 18 | 0 | 15 | 0 | 0 |
@@ -90,11 +90,11 @@ lang: zh-CN
 | [AndroidWorld leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo) | 69 | 43 | 43 | 0 | 22 | 0 | 4 |
 | [WebArena and VisualWebArena leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ) | 83 | 46 | 43 | 4 | 26 | 6 | 1 |
 | [AndroidLab leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1Zv6mBfd4Ibt8mke24K6zAFrXe4AvEFaBLW3hpJqSgjw) | 6 | 5 | 5 | 0 | 1 | 0 | 0 |
-| [arXiv abstract-phrase query: GUI, computer-use and web agents (all dates)](https://arxiv.org) | 1228 | 1215 | 1045 | 13 | 0 | 0 | 0 |
+| [arXiv abstract-phrase query: GUI, computer-use and web agents (all dates)](https://arxiv.org) | 1230 | 1217 | 1044 | 13 | 0 | 0 | 0 |
 | [Hub model search "gui" (by likes)](https://huggingface.co/models?search=gui) | 30 | 24 | 24 | 0 | 1 | 1 | 4 |
 | [Hub model search "computer-use" (by likes)](https://huggingface.co/models?search=computer-use) | 4 | 2 | 2 | 0 | 0 | 0 | 2 |
 | [Hub dataset search "gui" (by likes)](https://huggingface.co/datasets?search=gui) | 18 | 15 | 15 | 0 | 0 | 3 | 0 |
-| [Hub dataset search "computer-use" (by likes)](https://huggingface.co/datasets?search=computer-use) | 4 | 3 | 3 | 0 | 1 | 0 | 0 |
+| [Hub dataset search "computer-use" (by likes)](https://huggingface.co/datasets?search=computer-use) | 5 | 3 | 3 | 0 | 1 | 0 | 1 |
 | [Hub dataset search "web-agent" (by likes)](https://huggingface.co/datasets?search=web-agent) | 5 | 2 | 2 | 0 | 1 | 2 | 0 |
 | [Hub dataset search "mind2web" (by likes)](https://huggingface.co/datasets?search=mind2web) | 10 | 6 | 6 | 0 | 0 | 0 | 4 |
 | [Hub dataset search "android" (by likes)](https://huggingface.co/datasets?search=android) | 9 | 4 | 4 | 0 | 2 | 2 | 1 |
@@ -123,7 +123,7 @@ lang: zh-CN
 
 ## 范围排除
 
-1,308 条记录经逐条范围审阅后排除。包含 4,412 条记录的原始 arXiv 元数据档案完整保留。[查看排除决定与来源证据](https://awesomecua.com/downloads/exclusions.json) · [下载原始档案](https://awesomecua.com/downloads/arxiv-archive.jsonl)。
+1,308 条记录经逐条范围审阅后排除。包含 4,420 条记录的原始 arXiv 元数据档案完整保留。[查看排除决定与来源证据](https://awesomecua.com/downloads/exclusions.json) · [下载原始档案](https://awesomecua.com/downloads/arxiv-archive.jsonl)。
 
 排除依据发生变化或尚未确认时，记录会回到审阅队列。
 
@@ -131,6 +131,6 @@ lang: zh-CN
 
 多数书目条目仍待相关性审阅。资产规模、模型许可证、可用性与实验协议在持续整理中。
 
-240 个已发现标识尚待核实；2,052 个候选经审阅判定为范围外。
+242 个已发现标识尚待核实；2,052 个候选经审阅判定为范围外。
 
 [下载完整覆盖台账](https://awesomecua.com/downloads/coverage.json) · [收录方法](https://awesomecua.com/zh/about/)

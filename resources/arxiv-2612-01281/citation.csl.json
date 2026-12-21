@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2612.01281",
+  "citation-key": "arxiv_2612_01281",
+  "type": "article",
+  "title": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
+  "URL": "https://arxiv.org/abs/2612.01281v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.01281",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.01281",
+    "identifiers": {
+      "arxiv": "2612.01281"
+    },
+    "first_published_at": "2026-12-01",
+    "record_updated_at": "2026-12-01",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "c3af24b4abbd5a838c5692328823c99fe6d53632e051b97da3fd759cde5450da",
+      "submitted_at": "2026-12-01T08:44:41Z",
+      "updated_at": "2026-12-01T08:44:41Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.01281v1"
+    }
+  },
+  "note": "First published: 2026-12-01; Recorded arXiv version: v1; Recorded version updated: 2026-12-01T08:44:41Z.",
+  "author": [
+    {
+      "literal": "Yiei Wang"
+    },
+    {
+      "literal": "Delun Li"
+    },
+    {
+      "literal": "Rui Chen"
+    },
+    {
+      "literal": "Xueyao Wei"
+    },
+    {
+      "literal": "Xiheng Yu"
+    },
+    {
+      "literal": "Qi Wang"
+    },
+    {
+      "literal": "Xingyu Chen"
+    },
+    {
+      "literal": "Junzhi Yu"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        1
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.01281",
+  "genre": "preprint",
+  "version": "1"
+}

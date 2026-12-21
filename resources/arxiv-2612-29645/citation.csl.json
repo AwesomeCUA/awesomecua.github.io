@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.29645",
+  "citation-key": "arxiv_2612_29645",
+  "type": "article",
+  "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+  "URL": "https://arxiv.org/abs/2612.29645v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.29645",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.29645",
+    "identifiers": {
+      "arxiv": "2612.29645"
+    },
+    "first_published_at": "2026-12-17",
+    "record_updated_at": "2026-12-17",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "ef8c52da6eb302cfe2248f25b570c58e69a1372a8bf08f76b400cb9713d2be8f",
+      "submitted_at": "2026-12-17T20:38:38Z",
+      "updated_at": "2026-12-17T20:38:38Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.29645v1"
+    }
+  },
+  "note": "First published: 2026-12-17; Recorded arXiv version: v1; Recorded version updated: 2026-12-17T20:38:38Z.",
+  "author": [
+    {
+      "literal": "Xuelin Li"
+    },
+    {
+      "literal": "Abhishek Pillai"
+    },
+    {
+      "literal": "Samir Kumar Nayak"
+    },
+    {
+      "literal": "Yuan Chen"
+    },
+    {
+      "literal": "Samyak Shrimali"
+    },
+    {
+      "literal": "Sanjana Somayajula"
+    },
+    {
+      "literal": "Michael Fu"
+    },
+    {
+      "literal": "Kris Murphy"
+    },
+    {
+      "literal": "Nicola Sessions"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        17
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.29645",
+  "genre": "preprint",
+  "version": "1"
+}
