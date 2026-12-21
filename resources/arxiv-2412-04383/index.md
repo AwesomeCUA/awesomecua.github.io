@@ -1,7 +1,7 @@
 ---
 title: "SeeGround: See and Ground for Zero-Shot… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-04383/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

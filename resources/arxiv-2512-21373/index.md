@@ -1,7 +1,7 @@
 ---
 title: "AInsteinBench: Benchmarking Coding Agents on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2512-21373/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

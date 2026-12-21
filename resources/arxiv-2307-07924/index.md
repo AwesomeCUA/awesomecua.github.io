@@ -1,7 +1,7 @@
 ---
 title: "ChatDev: Communicative Agents for Software… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2307-07924/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

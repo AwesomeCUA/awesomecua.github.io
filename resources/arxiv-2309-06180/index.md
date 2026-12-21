@@ -1,7 +1,7 @@
 ---
 title: "Efficient Memory Management for Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2309-06180/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

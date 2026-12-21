@@ -1,7 +1,7 @@
 ---
 title: "Efficient Bayesian Computation Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-16222/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

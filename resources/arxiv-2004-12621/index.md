@@ -1,7 +1,7 @@
 ---
 title: "Succinct Blind Quantum Computation Using a… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2004-12621/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

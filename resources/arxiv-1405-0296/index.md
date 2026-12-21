@@ -1,7 +1,7 @@
 ---
 title: "Reservoir Computing Approach to Robust… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1405-0296/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

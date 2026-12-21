@@ -1,7 +1,7 @@
 ---
 title: "Accurate Chemical Reaction Modeling on Noisy… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-14038/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

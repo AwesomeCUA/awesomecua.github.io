@@ -1,7 +1,7 @@
 ---
 title: "A Survey of Secure Computation Using Trusted… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2302-12150/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

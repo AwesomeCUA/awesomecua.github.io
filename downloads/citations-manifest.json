@@ -1,6 +1,6 @@
 {
   "bibtex_compatibility": "UTF-8 literal names; non-ASCII rendering requires a Unicode-capable bibliography/TeX toolchain. Older styles may ignore url, doi, eprint, and archivePrefix.",
-  "catalog_sha256": "9899f38355c450a0b9604f62db1ee41c0da34dd65d8192f3e934349025745813",
+  "catalog_sha256": "f673a12ffc658b35505d643afb01580a78677d9c978529ac23bc24772e8f4454",
   "citation_policy": "Record edition preserves retained arXiv versions; publisher-only records use their publication. Publication edition uses only its own title, full literal authors, venue, date and identifiers. Unknown facts are omitted.",
   "date_policy": "ArXiv record issued/year use first published_at. Publication issued uses supplied date_parts without adding a month or day; arXiv updates are not publication updates.",
   "encoding": "UTF-8",
@@ -24,22 +24,22 @@
       "sha256": "ebdb2f45a3f9f0626a9349982a77e8eff38d569a04949e3e4677bdee59b7cb42"
     },
     {
-      "bytes": 2370156,
+      "bytes": 2370838,
       "edition": "record",
       "file": "citations-all.bib",
       "format": "bibtex",
       "includes_metadata_only": true,
-      "records": 3156,
-      "sha256": "ce50e2c1f709e812207a637c37f56b7ad69f30ea95548d8d2c27f36f25c767ad"
+      "records": 3157,
+      "sha256": "f10649bde0fb5db83c72330ed6af5db47522ac669a3e651bef116a073d53a07c"
     },
     {
-      "bytes": 6004577,
+      "bytes": 6006366,
       "edition": "record",
       "file": "citations-all.csl.json",
       "format": "csl-json",
       "includes_metadata_only": true,
-      "records": 3156,
-      "sha256": "7f78eb062d9274ed303108c87f31daea732d4d87fa1286ea3ee85484fe1b5bbd"
+      "records": 3157,
+      "sha256": "c258dccefe0a5d510b2013c8e49d587be4e1b414b0069cc87ef341e156669cce"
     },
     {
       "bytes": 273686,

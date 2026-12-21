@@ -1,7 +1,7 @@
 ---
 title: "STICK: Spike Time Interval Computational… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1507-06222/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Thinking in Space: How Multimodal Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-14171/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

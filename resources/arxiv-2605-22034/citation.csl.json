@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2605.22034",
+  "citation-key": "arxiv_2605_22034",
+  "type": "article",
+  "title": "AgroVG: A Large-Scale Multi-Source Benchmark for Agricultural Visual Grounding",
+  "URL": "https://arxiv.org/abs/2605.22034v1",
+  "custom": {
+    "catalog_id": "arxiv:2605.22034",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2605.22034",
+    "identifiers": {
+      "arxiv": "2605.22034"
+    },
+    "first_published_at": "2026-05-21",
+    "record_updated_at": "2026-05-21",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "6e842e7d3e5ce94c72d42fc1a478a0d89ee95c8c6512fa0bb8f38244bf1b1713",
+      "submitted_at": "2026-05-21T06:10:58Z",
+      "updated_at": "2026-05-21T06:10:58Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2605.22034v1"
+    }
+  },
+  "note": "First published: 2026-05-21; Recorded arXiv version: v1; Recorded version updated: 2026-05-21T06:10:58Z.",
+  "author": [
+    {
+      "literal": "Haocheng Li"
+    },
+    {
+      "literal": "Juepeng Zheng"
+    },
+    {
+      "literal": "Zenghao Yang"
+    },
+    {
+      "literal": "Kaiqi Du"
+    },
+    {
+      "literal": "Guilong Xiao"
+    },
+    {
+      "literal": "Gengmeng Pu"
+    },
+    {
+      "literal": "Haohuan Fu"
+    },
+    {
+      "literal": "Jianxi Huang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        21
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2605.22034",
+  "genre": "preprint",
+  "version": "1"
+}

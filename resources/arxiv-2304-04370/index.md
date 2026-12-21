@@ -1,7 +1,7 @@
 ---
 title: "OpenAGI: When LLM Meets Domain Experts | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2304-04370/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

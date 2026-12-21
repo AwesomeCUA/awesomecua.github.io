@@ -1,7 +1,7 @@
 ---
 title: "Neuromorphic computing using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2209-03252/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "AXNet: ApproXimate computing using an… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1807-10458/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

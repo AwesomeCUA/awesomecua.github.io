@@ -1,7 +1,7 @@
 ---
 title: "Privacy-Preserving Secret Shared Computations… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1801-10323/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---

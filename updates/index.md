@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-12-20
+updated: 2026-12-21
 type: page
 lang: en
 ---
@@ -19,7 +19,7 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
-- **Records awaiting review**: 1,438
+- **Records awaiting review**: 1,439
 - **Discovered candidates**: 240
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
@@ -27,28 +27,25 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-20T16:18:51Z
-- **Finished**: 2026-12-20T16:23:11Z
+- **Started**: 2026-12-21T00:36:16Z
+- **Finished**: 2026-12-21T00:42:07Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 3
-- **New candidate identifiers**: 3
+- **New paper metadata**: 1
+- **New candidate identifiers**: 1
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 29
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/50649267395)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/50701884158)
 
 ### Recorded gaps
 
-- GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.
-- 1 GitHub candidate requests have no accepted metadata response.
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
 
 ## New to the bibliography
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [Attend to Not Attended: Structure-then-Detail Token Merging for Post-training DiT Acceleration](https://awesomecua.com/resources/arxiv-2505-11707/) · metadata verified
-- [3DCodeFactory: Scaling Training Data for 3D Code Agents](https://awesomecua.com/resources/arxiv-2611-28783/) · metadata verified
-- [WorldSmith: Unified Agentic 3D and 4D Content Creation](https://awesomecua.com/resources/arxiv-2611-38609/) · metadata verified
+- [AgroVG: A Large-Scale Multi-Source Benchmark for Agricultural Visual Grounding](https://awesomecua.com/resources/arxiv-2605-22034/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -62,7 +59,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-20T16:20:02Z · 32 / 32 query windows succeeded · 1,531 distinct identifiers · 3 new candidates.
+2026-12-21T00:37:15Z · 32 / 32 query windows succeeded · 1,531 distinct identifiers · 1 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -79,7 +76,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | iOS<br>iOS iPhone GUI agent benchmark | 80 | 0 | 80 | success |
 | HarmonyOS<br>HarmonyOS mobile GUI agent | 80 | 0 | 80 | success |
 | Screen understanding<br>GUI screen understanding interface element detection | 80 | 0 | 80 | success |
-| Visual grounding<br>screenshot visual grounding click localization agent | 80 | 0 | 80 | success |
+| Visual grounding<br>screenshot visual grounding click localization agent | 80 | 1 | 80 | success |
 | Browser interaction<br>visual web navigation browser agent | 80 | 0 | 80 | success |
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | success |
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | success |
@@ -88,13 +85,13 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 2 | 80 | success |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | success |
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
-| Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 1 | 80 | success |
+| Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | success |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | success |
