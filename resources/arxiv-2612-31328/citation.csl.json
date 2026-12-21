@@ -1,0 +1,58 @@
+{
+  "id": "arxiv:2612.31328",
+  "citation-key": "arxiv_2612_31328",
+  "type": "article",
+  "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+  "URL": "https://arxiv.org/abs/2612.31328v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.31328",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.31328",
+    "identifiers": {
+      "arxiv": "2612.31328"
+    },
+    "first_published_at": "2026-12-18",
+    "record_updated_at": "2026-12-18",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "00106057972db27d8f3cb8ac65ef7d438e33a6e30fb26d6e226179502a3772d6",
+      "submitted_at": "2026-12-18T18:47:47Z",
+      "updated_at": "2026-12-18T18:47:47Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.31328v1"
+    }
+  },
+  "note": "First published: 2026-12-18; Recorded arXiv version: v1; Recorded version updated: 2026-12-18T18:47:47Z.",
+  "author": [
+    {
+      "literal": "Ethan Mendes"
+    },
+    {
+      "literal": "Syrine Belakaria"
+    },
+    {
+      "literal": "Alan Ritter"
+    },
+    {
+      "literal": "Jennifer Neville"
+    },
+    {
+      "literal": "Jihoon Tack"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        18
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.31328",
+  "genre": "preprint",
+  "version": "1"
+}

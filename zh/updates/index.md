@@ -19,7 +19,7 @@ lang: zh-CN
 
 - **已审阅的论文与综述**: 1,718
 - **其他已审阅资源**: 3,630
-- **待审阅记录**: 1,447
+- **待审阅记录**: 1,448
 - **已发现候选**: 242
 
 这些数量包含下方扫描之后完成的编辑工作。[浏览已审阅的研究](https://awesomecua.com/zh/papers/)或[查看完整覆盖情况](https://awesomecua.com/zh/coverage/)。
@@ -27,32 +27,25 @@ lang: zh-CN
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-21T08:19:06Z
-- **结束**: 2026-12-21T08:24:39Z
+- **开始**: 2026-12-21T16:13:31Z
+- **结束**: 2026-12-21T16:18:59Z
 - **成功获取的发现文档**: 103 / 103
-- **新增论文元数据**: 8
-- **新增候选标识**: 10
+- **新增论文元数据**: 1
+- **新增候选标识**: 1
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 29
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/50758825360)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/50843193227)
 
 ### 记录的缺口
 
-- github_candidates: Stage exceeded 220 seconds; last verified records retained.
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
 
 ## 新加入书目的记录
 
 以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
 
-- [HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation](https://awesomecua.com/resources/arxiv-2612-01281/) · 元数据已核实
-- [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](https://awesomecua.com/resources/arxiv-2612-05648/) · 元数据已核实
-- [Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation](https://awesomecua.com/resources/arxiv-2612-12633/) · 元数据已核实
-- [Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training](https://awesomecua.com/resources/arxiv-2612-29491/) · 元数据已核实
-- [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://awesomecua.com/resources/arxiv-2612-29645/) · 元数据已核实
-- [OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World](https://awesomecua.com/resources/arxiv-2612-29976/) · 元数据已核实
-- [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://awesomecua.com/resources/arxiv-2612-30130/) · 元数据已核实
-- [Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment](https://awesomecua.com/resources/arxiv-2612-31173/) · 元数据已核实
+- [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://awesomecua.com/resources/arxiv-2612-31328/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -66,7 +59,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-21T08:20:11Z · 32 / 32 个查询窗口成功 · 1,533 个不重复标识 · 4 个新候选。
+2026-12-21T16:14:43Z · 32 / 32 个查询窗口成功 · 1,533 个不重复标识 · 1 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -84,11 +77,11 @@ lang: zh-CN
 | HarmonyOS<br>HarmonyOS mobile GUI agent | 80 | 0 | 80 | 成功 |
 | Screen understanding<br>GUI screen understanding interface element detection | 80 | 0 | 80 | 成功 |
 | Visual grounding<br>screenshot visual grounding click localization agent | 80 | 0 | 80 | 成功 |
-| Browser interaction<br>visual web navigation browser agent | 80 | 1 | 80 | 成功 |
+| Browser interaction<br>visual web navigation browser agent | 80 | 0 | 80 | 成功 |
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | 成功 |
-| Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 1 | 80 | 成功 |
+| Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | 成功 |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | 成功 |
-| Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | 成功 |
+| Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 1 | 80 | 成功 |
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | 成功 |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | 成功 |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | 成功 |
@@ -100,7 +93,7 @@ lang: zh-CN
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | 成功 |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | 成功 |
 | Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | 成功 |
-| Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 2 | 80 | 成功 |
+| Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | 成功 |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | 成功 |
 | Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | 成功 |
 | Chinese language discovery<br>图形界面 智能体 手机 电脑操作 | 10 | 0 | 80 | 成功 |

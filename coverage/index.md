@@ -8,9 +8,9 @@ lang: en
 
 # Coverage and verification ledger
 
-5,348 curated resources and 1,447 records with verified bibliographic metadata awaiting review.
+5,348 curated resources and 1,448 records with verified bibliographic metadata awaiting review.
 
-Evidence snapshot: 2026-12-21T08:20:12Z. Resource types can refer to different parts of the same project.
+Evidence snapshot: 2026-12-21T16:14:43Z. Resource types can refer to different parts of the same project.
 
 ## Discovery-source coverage
 
@@ -123,7 +123,7 @@ Evidence snapshot: 2026-12-21T08:20:12Z. Resource types can refer to different p
 
 ## Explicit scope exclusions
 
-1308 records are excluded after individual scope review. The original 4,420-record arXiv metadata archive is retained. [Inspect decisions and source evidence](https://awesomecua.com/downloads/exclusions.json) · [Download the raw archive](https://awesomecua.com/downloads/arxiv-archive.jsonl).
+1308 records are excluded after individual scope review. The original 4,421-record arXiv metadata archive is retained. [Inspect decisions and source evidence](https://awesomecua.com/downloads/exclusions.json) · [Download the raw archive](https://awesomecua.com/downloads/arxiv-archive.jsonl).
 
 A changed or unconfirmed exclusion returns to review.
 
