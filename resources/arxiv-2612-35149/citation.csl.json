@@ -1,0 +1,73 @@
+{
+  "id": "arxiv:2612.35149",
+  "citation-key": "arxiv_2612_35149",
+  "type": "article",
+  "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+  "URL": "https://arxiv.org/abs/2612.35149v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.35149",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.35149",
+    "identifiers": {
+      "arxiv": "2612.35149"
+    },
+    "first_published_at": "2026-12-21",
+    "record_updated_at": "2026-12-21",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "d0e04fb5f83533e1c779dacfbcc6fa7e027a82523fb1eb62af47669d3a531720",
+      "submitted_at": "2026-12-21T16:32:31Z",
+      "updated_at": "2026-12-21T16:32:31Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.35149v1"
+    }
+  },
+  "note": "First published: 2026-12-21; Recorded arXiv version: v1; Recorded version updated: 2026-12-21T16:32:31Z.",
+  "author": [
+    {
+      "literal": "Arnav Gudibande"
+    },
+    {
+      "literal": "Maksim Gaiduk"
+    },
+    {
+      "literal": "Jiayu Tang"
+    },
+    {
+      "literal": "Mark Tenenholtz"
+    },
+    {
+      "literal": "Arnav Dalal"
+    },
+    {
+      "literal": "Gavin Zhang"
+    },
+    {
+      "literal": "Danny Franklin"
+    },
+    {
+      "literal": "Paul Fryzel"
+    },
+    {
+      "literal": "Denis Yarats"
+    },
+    {
+      "literal": "Andrew Gordon Wilson"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        21
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.35149",
+  "genre": "preprint",
+  "version": "1"
+}
