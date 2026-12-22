@@ -56,7 +56,7 @@ Evidence snapshot: 2026-12-22T08:17:13Z. Resource types can refer to different p
 | [OpenMobile-2 — first-party releases](https://github.com/OpenMobile2/OpenMobile2-Code) | 13 | 9 | 9 | 0 | 2 | 2 | 0 |
 | [MobileGym++ — first-party releases](https://github.com/OpenMobile2/MobileGym-plusplus) | 8 | 4 | 4 | 0 | 4 | 0 | 0 |
 | [CarryOn — first-party releases](https://github.com/Ethannju/carryon) | 2 | 1 | 1 | 0 | 1 | 0 | 0 |
-| [GraceBench — first-party releases](https://iaie-physicalai.github.io/GraceBench) | 4 | 1 | 1 | 0 | 2 | 0 | 1 |
+| [GraceBench — first-party releases](https://iaie-physicalai.github.io/GraceBench) | 6 | 1 | 1 | 0 | 2 | 0 | 3 |
 | [AGUVIS — first-party releases](https://github.com/xlang-ai/aguvis) | 6 | 4 | 4 | 0 | 2 | 0 | 0 |
 | [OS-Atlas — first-party releases](https://github.com/OS-Copilot/OS-Atlas) | 10 | 6 | 6 | 0 | 3 | 1 | 0 |
 | [MobileAgent / GUI-Owl / UI-S1 — first-party release index](https://github.com/X-PLUG/MobileAgent) | 33 | 18 | 18 | 0 | 15 | 0 | 0 |
@@ -131,6 +131,6 @@ A changed or unconfirmed exclusion returns to review.
 
 Most bibliography entries still require relevance review. Asset sizes, model licenses, availability, and experiment protocols need continuing curation.
 
-243 discovered identifiers remain unresolved. 2052 candidates have an out-of-scope review.
+245 discovered identifiers remain unresolved. 2052 candidates have an out-of-scope review.
 
 [Download the complete coverage ledger](https://awesomecua.com/downloads/coverage.json) · [Editorial policy](https://awesomecua.com/about/)

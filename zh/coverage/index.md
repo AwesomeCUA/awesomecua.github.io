@@ -56,7 +56,7 @@ lang: zh-CN
 | [OpenMobile-2 — first-party releases](https://github.com/OpenMobile2/OpenMobile2-Code) | 13 | 9 | 9 | 0 | 2 | 2 | 0 |
 | [MobileGym++ — first-party releases](https://github.com/OpenMobile2/MobileGym-plusplus) | 8 | 4 | 4 | 0 | 4 | 0 | 0 |
 | [CarryOn — first-party releases](https://github.com/Ethannju/carryon) | 2 | 1 | 1 | 0 | 1 | 0 | 0 |
-| [GraceBench — first-party releases](https://iaie-physicalai.github.io/GraceBench) | 4 | 1 | 1 | 0 | 2 | 0 | 1 |
+| [GraceBench — first-party releases](https://iaie-physicalai.github.io/GraceBench) | 6 | 1 | 1 | 0 | 2 | 0 | 3 |
 | [AGUVIS — first-party releases](https://github.com/xlang-ai/aguvis) | 6 | 4 | 4 | 0 | 2 | 0 | 0 |
 | [OS-Atlas — first-party releases](https://github.com/OS-Copilot/OS-Atlas) | 10 | 6 | 6 | 0 | 3 | 1 | 0 |
 | [MobileAgent / GUI-Owl / UI-S1 — first-party release index](https://github.com/X-PLUG/MobileAgent) | 33 | 18 | 18 | 0 | 15 | 0 | 0 |
@@ -131,6 +131,6 @@ lang: zh-CN
 
 多数书目条目仍待相关性审阅。资产规模、模型许可证、可用性与实验协议在持续整理中。
 
-243 个已发现标识尚待核实；2,052 个候选经审阅判定为范围外。
+245 个已发现标识尚待核实；2,052 个候选经审阅判定为范围外。
 
 [下载完整覆盖台账](https://awesomecua.com/downloads/coverage.json) · [收录方法](https://awesomecua.com/zh/about/)

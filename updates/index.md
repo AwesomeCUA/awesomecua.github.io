@@ -20,44 +20,27 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
 - **Records awaiting review**: 1,462
-- **Discovered candidates**: 243
+- **Discovered candidates**: 245
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
 
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-22T08:16:10Z
-- **Finished**: 2026-12-22T08:21:14Z
-- **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 13
-- **New candidate identifiers**: 13
+- **Started**: 2026-12-22T16:13:46Z
+- **Finished**: 2026-12-22T16:19:36Z
+- **Discovery documents fetched**: 101 / 103
+- **New paper metadata**: 0
+- **New candidate identifiers**: 2
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 30
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/51008586456)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/51106289439)
 
 ### Recorded gaps
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
-
-## New to the bibliography
-
-These are newly discovered bibliographic records. Relevance and findings still require editorial review.
-
-- [Reframing GUI Grounding as Intent-Level Object Detection](https://awesomecua.com/resources/arxiv-2612-32063/) · metadata verified
-- [NodeSnap: Pointing Priors and Element Tokens for Small Web Agents](https://awesomecua.com/resources/arxiv-2612-32392/) · metadata verified
-- [DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use](https://awesomecua.com/resources/arxiv-2612-32416/) · metadata verified
-- [The Cost of Forgetting: Joint Execution and Context Optimization for Secure Computer-Using Agents](https://awesomecua.com/resources/arxiv-2612-32538/) · metadata verified
-- [W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents](https://awesomecua.com/resources/arxiv-2612-33378/) · metadata verified
-- [Multiplexer: Shaping Web Agents as Standing Information Needs Evolve](https://awesomecua.com/resources/arxiv-2612-33723/) · metadata verified
-- [Clicking the Past: When Screen History Misdirects Computer-Use Agents](https://awesomecua.com/resources/arxiv-2612-33907/) · metadata verified
-- [ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](https://awesomecua.com/resources/arxiv-2612-33947/) · metadata verified
-- [Retention Over Correction? Auditing Round-Trip Filtering in Small-Budget GUI Grounding](https://awesomecua.com/resources/arxiv-2612-34040/) · metadata verified
-- [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://awesomecua.com/resources/arxiv-2612-34082/) · metadata verified
-- [DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation](https://awesomecua.com/resources/arxiv-2612-34342/) · metadata verified
-- [Hydra: Scaling Multi-Agent Reinforcement Learning for Research](https://awesomecua.com/resources/arxiv-2612-35149/) · metadata verified
-- [EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience](https://awesomecua.com/resources/arxiv-2612-35248/) · metadata verified
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
+- Discovery sources failed: arxiv-abstract-phrases, survey-bibliography-backfill
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -71,7 +54,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-22T08:17:13Z · 32 / 32 query windows succeeded · 1,533 distinct identifiers · 2 new candidates.
+2026-12-22T16:14:50Z · 32 / 32 query windows succeeded · 1,534 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -85,7 +68,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Memory and planning<br>GUI agent memory planning | 80 | 0 | 80 | success |
 | Desktop platforms<br>desktop computer use agent Windows macOS Linux | 80 | 0 | 80 | success |
 | Android<br>Android smartphone GUI agent automation | 80 | 0 | 80 | success |
-| iOS<br>iOS iPhone GUI agent benchmark | 80 | 1 | 80 | success |
+| iOS<br>iOS iPhone GUI agent benchmark | 80 | 0 | 80 | success |
 | HarmonyOS<br>HarmonyOS mobile GUI agent | 80 | 0 | 80 | success |
 | Screen understanding<br>GUI screen understanding interface element detection | 80 | 0 | 80 | success |
 | Visual grounding<br>screenshot visual grounding click localization agent | 80 | 0 | 80 | success |
@@ -96,7 +79,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | success |
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | success |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | success |
-| Task verification<br>computer use benchmark task evaluation state verification | 80 | 1 | 80 | success |
+| Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | success |
 | Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | success |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | success |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | success |

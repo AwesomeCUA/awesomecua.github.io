@@ -20,44 +20,27 @@ lang: zh-CN
 - **已审阅的论文与综述**: 1,718
 - **其他已审阅资源**: 3,630
 - **待审阅记录**: 1,462
-- **已发现候选**: 243
+- **已发现候选**: 245
 
 这些数量包含下方扫描之后完成的编辑工作。[浏览已审阅的研究](https://awesomecua.com/zh/papers/)或[查看完整覆盖情况](https://awesomecua.com/zh/coverage/)。
 
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-22T08:16:10Z
-- **结束**: 2026-12-22T08:21:14Z
-- **成功获取的发现文档**: 103 / 103
-- **新增论文元数据**: 13
-- **新增候选标识**: 13
+- **开始**: 2026-12-22T16:13:46Z
+- **结束**: 2026-12-22T16:19:36Z
+- **成功获取的发现文档**: 101 / 103
+- **新增论文元数据**: 0
+- **新增候选标识**: 2
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 30
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/51008586456)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/51106289439)
 
 ### 记录的缺口
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
-
-## 新加入书目的记录
-
-以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
-
-- [Reframing GUI Grounding as Intent-Level Object Detection](https://awesomecua.com/resources/arxiv-2612-32063/) · 元数据已核实
-- [NodeSnap: Pointing Priors and Element Tokens for Small Web Agents](https://awesomecua.com/resources/arxiv-2612-32392/) · 元数据已核实
-- [DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use](https://awesomecua.com/resources/arxiv-2612-32416/) · 元数据已核实
-- [The Cost of Forgetting: Joint Execution and Context Optimization for Secure Computer-Using Agents](https://awesomecua.com/resources/arxiv-2612-32538/) · 元数据已核实
-- [W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents](https://awesomecua.com/resources/arxiv-2612-33378/) · 元数据已核实
-- [Multiplexer: Shaping Web Agents as Standing Information Needs Evolve](https://awesomecua.com/resources/arxiv-2612-33723/) · 元数据已核实
-- [Clicking the Past: When Screen History Misdirects Computer-Use Agents](https://awesomecua.com/resources/arxiv-2612-33907/) · 元数据已核实
-- [ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](https://awesomecua.com/resources/arxiv-2612-33947/) · 元数据已核实
-- [Retention Over Correction? Auditing Round-Trip Filtering in Small-Budget GUI Grounding](https://awesomecua.com/resources/arxiv-2612-34040/) · 元数据已核实
-- [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://awesomecua.com/resources/arxiv-2612-34082/) · 元数据已核实
-- [DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation](https://awesomecua.com/resources/arxiv-2612-34342/) · 元数据已核实
-- [Hydra: Scaling Multi-Agent Reinforcement Learning for Research](https://awesomecua.com/resources/arxiv-2612-35149/) · 元数据已核实
-- [EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience](https://awesomecua.com/resources/arxiv-2612-35248/) · 元数据已核实
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
+- Discovery sources failed: arxiv-abstract-phrases, survey-bibliography-backfill
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -71,7 +54,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-22T08:17:13Z · 32 / 32 个查询窗口成功 · 1,533 个不重复标识 · 2 个新候选。
+2026-12-22T16:14:50Z · 32 / 32 个查询窗口成功 · 1,534 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -85,7 +68,7 @@ lang: zh-CN
 | Memory and planning<br>GUI agent memory planning | 80 | 0 | 80 | 成功 |
 | Desktop platforms<br>desktop computer use agent Windows macOS Linux | 80 | 0 | 80 | 成功 |
 | Android<br>Android smartphone GUI agent automation | 80 | 0 | 80 | 成功 |
-| iOS<br>iOS iPhone GUI agent benchmark | 80 | 1 | 80 | 成功 |
+| iOS<br>iOS iPhone GUI agent benchmark | 80 | 0 | 80 | 成功 |
 | HarmonyOS<br>HarmonyOS mobile GUI agent | 80 | 0 | 80 | 成功 |
 | Screen understanding<br>GUI screen understanding interface element detection | 80 | 0 | 80 | 成功 |
 | Visual grounding<br>screenshot visual grounding click localization agent | 80 | 0 | 80 | 成功 |
@@ -96,7 +79,7 @@ lang: zh-CN
 | Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | 成功 |
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | 成功 |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | 成功 |
-| Task verification<br>computer use benchmark task evaluation state verification | 80 | 1 | 80 | 成功 |
+| Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | 成功 |
 | Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | 成功 |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | 成功 |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | 成功 |
