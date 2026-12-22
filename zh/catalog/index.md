@@ -1,14 +1,14 @@
 ---
 title: "计算机使用智能体资源目录 | AwesomeCUA"
 url: https://awesomecua.com/zh/catalog/
-updated: 2026-12-21
+updated: 2026-12-22
 type: page
 lang: zh-CN
 ---
 
 # AwesomeCUA 资源目录
 
-> 5,348 条已审核的计算机使用智能体资源：论文与综述 1,718 条，其他资源 3,630 条。另有 1,448 条书目记录待审核。
+> 5,348 条已审核的计算机使用智能体资源：论文与综述 1,718 条，其他资源 3,630 条。另有 1,449 条书目记录待审核。
 
 HTML 页面：https://awesomecua.com/zh/catalog/ · [English](https://awesomecua.com/catalog/index.md) · 目录索引：https://awesomecua.com/llms.txt
 

@@ -1,7 +1,7 @@
 ---
 title: "Realistic simulation of quantum computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2005-06337/
-updated: 2026-12-21
+updated: 2026-12-22
 type: page
 lang: en
 ---

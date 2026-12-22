@@ -1,7 +1,7 @@
 ---
 title: "Pattern recognition with neuromorphic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2204-13260/
-updated: 2026-12-21
+updated: 2026-12-22
 type: page
 lang: en
 ---

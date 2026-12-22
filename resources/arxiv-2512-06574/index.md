@@ -1,7 +1,7 @@
 ---
 title: "General Computation using Slidable Tiles with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2512-06574/
-updated: 2026-12-21
+updated: 2026-12-22
 type: page
 lang: en
 ---

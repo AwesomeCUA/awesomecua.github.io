@@ -1,7 +1,7 @@
 ---
 title: "Computation of molecular excited states on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2001-04941/
-updated: 2026-12-21
+updated: 2026-12-22
 type: page
 lang: en
 ---

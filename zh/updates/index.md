@@ -1,7 +1,7 @@
 ---
 title: "扫描动态 | AwesomeCUA"
 url: https://awesomecua.com/zh/updates/
-updated: 2026-12-21
+updated: 2026-12-22
 type: page
 lang: zh-CN
 ---
@@ -19,33 +19,33 @@ lang: zh-CN
 
 - **已审阅的论文与综述**: 1,718
 - **其他已审阅资源**: 3,630
-- **待审阅记录**: 1,448
-- **已发现候选**: 242
+- **待审阅记录**: 1,449
+- **已发现候选**: 243
 
 这些数量包含下方扫描之后完成的编辑工作。[浏览已审阅的研究](https://awesomecua.com/zh/papers/)或[查看完整覆盖情况](https://awesomecua.com/zh/coverage/)。
 
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-21T16:13:31Z
-- **结束**: 2026-12-21T16:18:59Z
+- **开始**: 2026-12-22T00:30:06Z
+- **结束**: 2026-12-22T00:36:01Z
 - **成功获取的发现文档**: 103 / 103
 - **新增论文元数据**: 1
-- **新增候选标识**: 1
+- **新增候选标识**: 3
 - **扫描完成时的已审阅论文**: 1,718
-- **待处理的元数据变更**: 29
+- **待处理的元数据变更**: 30
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/50843193227)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/50935505199)
 
 ### 记录的缺口
 
-- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
 
 ## 新加入书目的记录
 
 以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
 
-- [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://awesomecua.com/resources/arxiv-2612-31328/) · 元数据已核实
+- [UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions](https://awesomecua.com/resources/arxiv-2612-28897/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -59,7 +59,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-21T16:14:43Z · 32 / 32 个查询窗口成功 · 1,533 个不重复标识 · 1 个新候选。
+2026-12-22T00:31:15Z · 32 / 32 个查询窗口成功 · 1,533 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -81,7 +81,7 @@ lang: zh-CN
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | 成功 |
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | 成功 |
 | Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | 成功 |
-| Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 1 | 80 | 成功 |
+| Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | 成功 |
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | 成功 |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | 成功 |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | 成功 |

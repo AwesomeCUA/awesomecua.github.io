@@ -1,7 +1,7 @@
 ---
 title: "CAD Adjacency Computation Using Validated… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1704-06856/
-updated: 2026-12-21
+updated: 2026-12-22
 type: page
 lang: en
 ---

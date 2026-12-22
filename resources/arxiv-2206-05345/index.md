@@ -1,7 +1,7 @@
 ---
 title: "The Capacity of Low Earth Orbit Computed… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2206-05345/
-updated: 2026-12-21
+updated: 2026-12-22
 type: page
 lang: en
 ---
