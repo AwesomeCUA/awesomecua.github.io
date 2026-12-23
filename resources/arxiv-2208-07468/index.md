@@ -1,7 +1,7 @@
 ---
 title: "Encoding Integers and Rationals on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2208-07468/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

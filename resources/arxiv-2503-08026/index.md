@@ -1,7 +1,7 @@
 ---
 title: "In Prospect and Retrospect: Reflective Memory… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-08026/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

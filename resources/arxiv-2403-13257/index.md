@@ -1,7 +1,7 @@
 ---
 title: "Arcee's MergeKit: A Toolkit for Merging Large… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2403-13257/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "A Practical Guide for Designing, Developing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2512-08769/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Distributed Quantum Faithful Simulation and… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2101-02360/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

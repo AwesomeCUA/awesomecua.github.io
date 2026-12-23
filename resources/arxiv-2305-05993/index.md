@@ -1,7 +1,7 @@
 ---
 title: "Private Product Computation using Quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-05993/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

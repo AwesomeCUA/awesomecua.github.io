@@ -1,7 +1,7 @@
 ---
 title: "Large Language Models Play StarCraft II… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2312-11865/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

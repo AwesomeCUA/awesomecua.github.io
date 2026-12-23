@@ -1,7 +1,7 @@
 ---
 title: "Self-Improving CAD Generation Agents with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-17448/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

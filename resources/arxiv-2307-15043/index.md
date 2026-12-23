@@ -1,7 +1,7 @@
 ---
 title: "Universal and Transferable Adversarial… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2307-15043/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

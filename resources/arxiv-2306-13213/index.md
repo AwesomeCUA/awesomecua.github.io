@@ -1,7 +1,7 @@
 ---
 title: "Visual Adversarial Examples Jailbreak Aligned… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2306-13213/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

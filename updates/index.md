@@ -1,7 +1,7 @@
 ---
 title: "Scan activity | AwesomeCUA"
 url: https://awesomecua.com/updates/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---
@@ -19,28 +19,35 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
-- **Records awaiting review**: 1,462
-- **Discovered candidates**: 245
+- **Records awaiting review**: 1,465
+- **Discovered candidates**: 250
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
 
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-22T16:13:46Z
-- **Finished**: 2026-12-22T16:19:36Z
-- **Discovery documents fetched**: 101 / 103
-- **New paper metadata**: 0
-- **New candidate identifiers**: 2
+- **Started**: 2026-12-23T00:29:35Z
+- **Finished**: 2026-12-23T00:36:23Z
+- **Discovery documents fetched**: 103 / 103
+- **New paper metadata**: 3
+- **New candidate identifiers**: 8
 - **Reviewed papers at scan completion**: 1718
-- **Pending metadata changes**: 30
+- **Pending metadata changes**: 31
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/51106289439)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/51208585618)
 
 ### Recorded gaps
 
-- github_candidates: Stage exceeded 220 seconds; last verified records retained.
-- Discovery sources failed: arxiv-abstract-phrases, survey-bibliography-backfill
+- github_candidates: Stage exceeded 192.476 seconds; last verified records retained.
+
+## New to the bibliography
+
+These are newly discovered bibliographic records. Relevance and findings still require editorial review.
+
+- [OPEN-1B: A Fully Auditable Training Run](https://awesomecua.com/resources/arxiv-2609-17380/) · metadata verified
+- [Browser-Based Evaluation Can Overstate Gains in Web App Generation](https://awesomecua.com/resources/arxiv-2612-31761/) · metadata verified
+- [Lipkin model described on photonic quantum computers using dual-rail, d-rail or qumode programming](https://awesomecua.com/resources/arxiv-2612-34726/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -54,7 +61,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-22T16:14:50Z · 32 / 32 query windows succeeded · 1,534 distinct identifiers · 0 new candidates.
+2026-12-23T00:30:29Z · 32 / 32 query windows succeeded · 1,534 distinct identifiers · 1 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -87,7 +94,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
-| Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
+| Open models<br>open source GUI model computer use checkpoint | 80 | 1 | 80 | success |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | success |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | success |
 | Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | success |

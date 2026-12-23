@@ -1,7 +1,7 @@
 ---
 title: "Scientific Computing Using Consumer… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1607-05537/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

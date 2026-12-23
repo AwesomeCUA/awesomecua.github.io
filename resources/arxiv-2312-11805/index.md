@@ -1,7 +1,7 @@
 ---
 title: "Gemini: A Family of Highly Capable Multimodal… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2312-11805/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

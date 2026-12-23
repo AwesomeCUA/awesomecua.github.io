@@ -1,7 +1,7 @@
 ---
 title: "RobustBench: a standardized adversarial… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2010-09670/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

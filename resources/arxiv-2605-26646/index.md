@@ -1,7 +1,7 @@
 ---
 title: "UnityMAS-O: A General RL Optimization… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-26646/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

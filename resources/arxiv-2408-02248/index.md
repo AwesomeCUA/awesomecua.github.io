@@ -1,7 +1,7 @@
 ---
 title: "ReDel: A Toolkit for LLM-Powered Recursive… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2408-02248/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

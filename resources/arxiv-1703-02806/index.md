@@ -1,7 +1,7 @@
 ---
 title: "Deep Reservoir Computing Using Cellular… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1703-02806/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

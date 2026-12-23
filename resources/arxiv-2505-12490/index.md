@@ -1,7 +1,7 @@
 ---
 title: "Improving Google A2A Protocol: Protecting… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-12490/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

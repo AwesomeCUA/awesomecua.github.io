@@ -1,7 +1,7 @@
 ---
 title: "Maximum Error Modeling for Fault-Tolerant… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-0906-3282/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

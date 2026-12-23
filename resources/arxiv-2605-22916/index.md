@@ -1,7 +1,7 @@
 ---
 title: "Mg II h&k spectral line properties computed… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-22916/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Implementation of Reservoir Computing Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-02617/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

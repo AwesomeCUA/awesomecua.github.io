@@ -1,7 +1,7 @@
 ---
 title: "EarlyTom: Early Token Compression Completes… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-30010/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

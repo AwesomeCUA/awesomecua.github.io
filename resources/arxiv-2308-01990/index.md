@@ -1,7 +1,7 @@
 ---
 title: "From Prompt Injections to SQL Injection… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2308-01990/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Agent.xpu: Efficient Scheduling of Agentic… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-24045/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

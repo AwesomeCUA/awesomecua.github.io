@@ -1,7 +1,7 @@
 ---
 title: "Qwen-VL: A Versatile Vision-Language Model… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2308-12966/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

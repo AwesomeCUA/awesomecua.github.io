@@ -1,7 +1,7 @@
 ---
 title: "How Well Does GPT-4V(ision) Adapt to… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2312-07424/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

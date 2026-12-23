@@ -1,7 +1,7 @@
 ---
 title: "ParamMem: Augmenting Language Agents with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2602-23320/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

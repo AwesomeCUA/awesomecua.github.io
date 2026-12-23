@@ -1,7 +1,7 @@
 ---
 title: "Correcting a noisy quantum computer using a… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-08331/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

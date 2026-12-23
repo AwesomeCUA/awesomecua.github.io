@@ -1,7 +1,7 @@
 ---
 title: "Text-to-CadQuery: A New Paradigm for CAD… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2505-06507/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

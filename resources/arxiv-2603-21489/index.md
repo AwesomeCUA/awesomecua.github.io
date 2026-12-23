@@ -1,7 +1,7 @@
 ---
 title: "Effective Strategies for Asynchronous… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2603-21489/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

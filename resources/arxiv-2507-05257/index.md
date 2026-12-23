@@ -1,7 +1,7 @@
 ---
 title: "Evaluating Memory in LLM Agents via… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-05257/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

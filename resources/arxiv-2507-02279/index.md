@@ -1,7 +1,7 @@
 ---
 title: "LaCo: Efficient Layer-wise Compression of… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2507-02279/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

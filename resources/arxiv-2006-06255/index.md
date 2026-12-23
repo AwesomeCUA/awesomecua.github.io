@@ -1,7 +1,7 @@
 ---
 title: "Blind Quantum Computation Using a… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2006-06255/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

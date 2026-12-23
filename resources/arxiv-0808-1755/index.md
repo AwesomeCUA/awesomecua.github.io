@@ -1,7 +1,7 @@
 ---
 title: "Superstring Sigma Model Computations Using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-0808-1755/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

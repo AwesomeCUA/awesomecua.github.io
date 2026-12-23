@@ -1,7 +1,7 @@
 ---
 title: "Flow: Modularized Agentic Workflow Automation | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2501-07834/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

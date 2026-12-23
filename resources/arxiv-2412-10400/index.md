@@ -1,7 +1,7 @@
 ---
 title: "Reinforcement Learning Enhanced LLMs: A Survey | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-10400/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

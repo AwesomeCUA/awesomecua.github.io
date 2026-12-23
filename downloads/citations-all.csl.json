@@ -176685,6 +176685,76 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2609.17380v1",
+    "archive": "arXiv",
+    "archive_location": "2609.17380",
+    "author": [
+      {
+        "literal": "John Donaghy"
+      },
+      {
+        "literal": "Brian Wilcox"
+      },
+      {
+        "literal": "Oğuzhan Ersoy"
+      },
+      {
+        "literal": "Shikhar Rastogi"
+      },
+      {
+        "literal": "Adam St Arnaud"
+      },
+      {
+        "literal": "Alexey Titov"
+      },
+      {
+        "literal": "Jordan Greenberg"
+      },
+      {
+        "literal": "Ben Fielding"
+      },
+      {
+        "literal": "Harry Grieve"
+      }
+    ],
+    "citation-key": "arxiv_2609_17380",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "3cf64a33e8385da0ca9221d8b321dd4034cf13e4b1b9cf2b685ac939820be4c6",
+        "submitted_at": "2026-09-15T16:23:08Z",
+        "updated_at": "2026-09-15T16:23:08Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2609.17380v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2609.17380",
+      "catalog_id": "arxiv:2609.17380",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-09-15",
+      "identifiers": {
+        "arxiv": "2609.17380"
+      },
+      "record_updated_at": "2026-09-15"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2609.17380",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          15
+        ]
+      ]
+    },
+    "note": "First published: 2026-09-15; Recorded arXiv version: v1; Recorded version updated: 2026-09-15T16:23:08Z.",
+    "title": "OPEN-1B: A Fully Auditable Training Run",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2609.17653v1",
     "archive": "arXiv",
     "archive_location": "2609.17653",
@@ -224238,6 +224308,55 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.31761v1",
+    "archive": "arXiv",
+    "archive_location": "2612.31761",
+    "author": [
+      {
+        "literal": "Shrey Shah"
+      },
+      {
+        "literal": "Justin Wagle"
+      }
+    ],
+    "citation-key": "arxiv_2612_31761",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "5ceb6ed0a6f0726cc070d5c1799a8dea5b6c18bd7157fefd9ea533dd72665576",
+        "submitted_at": "2026-12-18T23:51:55Z",
+        "updated_at": "2026-12-18T23:51:55Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.31761v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.31761",
+      "catalog_id": "arxiv:2612.31761",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-18",
+      "identifiers": {
+        "arxiv": "2612.31761"
+      },
+      "record_updated_at": "2026-12-18"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.31761",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-18; Recorded arXiv version: v1; Recorded version updated: 2026-12-18T23:51:55Z.",
+    "title": "Browser-Based Evaluation Can Overstate Gains in Web App Generation",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2612.32063v1",
     "archive": "arXiv",
     "archive_location": "2612.32063",
@@ -224998,6 +225117,55 @@
     },
     "note": "First published: 2026-12-21; Recorded arXiv version: v1; Recorded version updated: 2026-12-21T09:06:12Z.",
     "title": "DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.34726v1",
+    "archive": "arXiv",
+    "archive_location": "2612.34726",
+    "author": [
+      {
+        "literal": "Samira Baid"
+      },
+      {
+        "literal": "Denis Lacroix"
+      }
+    ],
+    "citation-key": "arxiv_2612_34726",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "8b8f5d19959d75ec882081bf8243c0f782534a7daa566d4daabb18c49fa31cf7",
+        "submitted_at": "2026-12-21T13:03:44Z",
+        "updated_at": "2026-12-21T13:03:44Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.34726v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.34726",
+      "catalog_id": "arxiv:2612.34726",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-21",
+      "identifiers": {
+        "arxiv": "2612.34726"
+      },
+      "record_updated_at": "2026-12-21"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.34726",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-21; Recorded arXiv version: v1; Recorded version updated: 2026-12-21T13:03:44Z.",
+    "title": "Lipkin model described on photonic quantum computers using dual-rail, d-rail or qumode programming",
     "type": "article",
     "version": "1"
   },

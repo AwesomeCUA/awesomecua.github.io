@@ -1,7 +1,7 @@
 ---
 title: "CodeGen: An Open Large Language Model for… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2203-13474/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

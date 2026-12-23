@@ -1,7 +1,7 @@
 ---
 title: "LongDS-Bench: On the Failure of Long-Horizon… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-30434/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

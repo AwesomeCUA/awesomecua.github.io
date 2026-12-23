@@ -1,7 +1,7 @@
 ---
 title: "Scalable platform for qudit-based quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2508-10850/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

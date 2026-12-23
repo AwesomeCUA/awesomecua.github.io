@@ -1,7 +1,7 @@
 ---
 title: "LLM With Tools: A Survey | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2409-18807/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

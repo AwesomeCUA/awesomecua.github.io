@@ -1,7 +1,7 @@
 ---
 title: "STEP-LLM: Generating CAD STEP Models from… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2601-12641/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

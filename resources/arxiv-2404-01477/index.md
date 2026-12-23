@@ -1,7 +1,7 @@
 ---
 title: "Building a fusion-based quantum computer… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-01477/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

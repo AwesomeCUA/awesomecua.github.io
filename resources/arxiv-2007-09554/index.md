@@ -1,7 +1,7 @@
 ---
 title: "Referring Expression Comprehension: A Survey… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2007-09554/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

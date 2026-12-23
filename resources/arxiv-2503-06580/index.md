@@ -1,7 +1,7 @@
 ---
 title: "Agent models: Internalizing Chain-of-Action… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-06580/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

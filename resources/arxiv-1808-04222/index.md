@@ -1,7 +1,7 @@
 ---
 title: "Addressing Client Needs for Cloud Computing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1808-04222/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

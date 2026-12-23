@@ -1,7 +1,7 @@
 ---
 title: "Coffee: Boost Your Code LLMs by Fixing Bugs… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-07215/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

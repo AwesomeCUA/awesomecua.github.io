@@ -1,7 +1,7 @@
 ---
 title: "Can Visual Input Be Compressed? A Visual… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2511-02650/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

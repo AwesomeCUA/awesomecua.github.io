@@ -1,7 +1,7 @@
 ---
 title: "Simulating Non-Markovian Quantum Dynamics on… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2411-12049/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

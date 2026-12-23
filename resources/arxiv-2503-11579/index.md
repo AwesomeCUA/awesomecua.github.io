@@ -1,7 +1,7 @@
 ---
 title: "Vamba: Understanding Hour-Long Videos with… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-11579/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

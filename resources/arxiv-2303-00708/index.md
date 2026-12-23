@@ -1,7 +1,7 @@
 ---
 title: "Perspective on unconventional computing using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2303-00708/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

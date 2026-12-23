@@ -1,7 +1,7 @@
 ---
 title: "Prompt Packer: Deceiving LLMs through… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2310-10077/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Towards adiabatic quantum computing using… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2311-05544/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

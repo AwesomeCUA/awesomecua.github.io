@@ -1,7 +1,7 @@
 ---
 title: "ManimAgent: Self-Evolving Multimodal Agents… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2606-30296/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

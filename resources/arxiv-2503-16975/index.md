@@ -1,7 +1,7 @@
 ---
 title: "EasyRobust: A Comprehensive and Easy-to-use… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-16975/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

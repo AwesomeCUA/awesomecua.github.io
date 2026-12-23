@@ -1,7 +1,7 @@
 ---
 title: "Proactive bottleneck performance analysis in… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1311-1907/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

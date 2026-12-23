@@ -1,7 +1,7 @@
 ---
 title: "Architecting Scalable Trapped Ion Quantum… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-23519/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

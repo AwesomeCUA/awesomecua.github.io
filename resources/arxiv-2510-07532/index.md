@@ -1,7 +1,7 @@
 ---
 title: "On Quantum Computation Using Bias-Preserving… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2510-07532/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "MUSES: 3D-Controllable Image Generation via… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2408-10605/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

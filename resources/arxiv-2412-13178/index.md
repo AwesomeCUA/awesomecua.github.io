@@ -1,7 +1,7 @@
 ---
 title: "SafeAgentBench: A Benchmark for Safe Task… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2412-13178/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "High-fidelity adiabatic quantum computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-1706-08061/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Stop Wasting My Time! Saving Days of ImageNet… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2209-14981/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

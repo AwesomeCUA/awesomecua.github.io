@@ -1,7 +1,7 @@
 ---
 title: "AgentAuditor: Human-Level Safety and Security… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2506-00641/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Project Greenhouse: Progress Toward Fully… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2610-11922/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

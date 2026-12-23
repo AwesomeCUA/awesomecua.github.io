@@ -1,7 +1,7 @@
 ---
 title: "ML-Dev-Bench: Comparative Analysis of AI… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2502-00964/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

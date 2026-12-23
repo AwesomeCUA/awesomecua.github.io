@@ -1,7 +1,7 @@
 ---
 title: "Tree of Thoughts: Deliberate Problem Solving… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2305-10601/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "VIALM: A Survey and Benchmark of Visually… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-01735/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

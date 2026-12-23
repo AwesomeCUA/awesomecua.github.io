@@ -1,7 +1,7 @@
 ---
 title: "AgentInstruct: Toward Generative Teaching… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2407-03502/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

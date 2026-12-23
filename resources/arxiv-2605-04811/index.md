@@ -1,7 +1,7 @@
 ---
 title: "Tree-based Credit Assignment for Multi-Agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-04811/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

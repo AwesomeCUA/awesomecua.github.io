@@ -1,7 +1,7 @@
 ---
 title: "AgentsCAD: Automated Design for Manufacturing… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2607-02448/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "EcoGym: Evaluating LLMs for Long-Horizon… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2602-09514/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

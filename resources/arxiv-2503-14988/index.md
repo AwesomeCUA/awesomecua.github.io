@@ -1,7 +1,7 @@
 ---
 title: "Fault-Tolerant Optical Quantum Computation… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2503-14988/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

@@ -1,7 +1,7 @@
 ---
 title: "MiniCPM: Unveiling the Potential of Small… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2404-06395/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---

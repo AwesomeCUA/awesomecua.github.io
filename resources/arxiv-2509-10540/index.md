@@ -1,7 +1,7 @@
 ---
 title: "EchoLeak: The First Real-World Zero-Click… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2509-10540/
-updated: 2026-12-22
+updated: 2026-12-23
 type: page
 lang: en
 ---
