@@ -19,35 +19,37 @@ lang: zh-CN
 
 - **已审阅的论文与综述**: 1,718
 - **其他已审阅资源**: 3,630
-- **待审阅记录**: 1,465
-- **已发现候选**: 250
+- **待审阅记录**: 1,470
+- **已发现候选**: 255
 
 这些数量包含下方扫描之后完成的编辑工作。[浏览已审阅的研究](https://awesomecua.com/zh/papers/)或[查看完整覆盖情况](https://awesomecua.com/zh/coverage/)。
 
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-23T00:29:35Z
-- **结束**: 2026-12-23T00:36:23Z
+- **开始**: 2026-12-23T08:16:36Z
+- **结束**: 2026-12-23T08:22:33Z
 - **成功获取的发现文档**: 103 / 103
-- **新增论文元数据**: 3
-- **新增候选标识**: 8
+- **新增论文元数据**: 5
+- **新增候选标识**: 11
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 31
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/51208585618)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/51284517208)
 
 ### 记录的缺口
 
-- github_candidates: Stage exceeded 192.476 seconds; last verified records retained.
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
 
 ## 新加入书目的记录
 
 以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
 
-- [OPEN-1B: A Fully Auditable Training Run](https://awesomecua.com/resources/arxiv-2609-17380/) · 元数据已核实
-- [Browser-Based Evaluation Can Overstate Gains in Web App Generation](https://awesomecua.com/resources/arxiv-2612-31761/) · 元数据已核实
-- [Lipkin model described on photonic quantum computers using dual-rail, d-rail or qumode programming](https://awesomecua.com/resources/arxiv-2612-34726/) · 元数据已核实
+- [Intellect-4](https://awesomecua.com/resources/arxiv-2612-35428/) · 元数据已核实
+- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://awesomecua.com/resources/arxiv-2612-35593/) · 元数据已核实
+- [ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation](https://awesomecua.com/resources/arxiv-2612-36465/) · 元数据已核实
+- [Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent](https://awesomecua.com/resources/arxiv-2612-36607/) · 元数据已核实
+- [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](https://awesomecua.com/resources/arxiv-2612-37049/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -61,7 +63,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-23T00:30:29Z · 32 / 32 个查询窗口成功 · 1,534 个不重复标识 · 1 个新候选。
+2026-12-23T08:17:55Z · 32 / 32 个查询窗口成功 · 1,535 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -94,7 +96,7 @@ lang: zh-CN
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | 成功 |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | 成功 |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | 成功 |
-| Open models<br>open source GUI model computer use checkpoint | 80 | 1 | 80 | 成功 |
+| Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | 成功 |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | 成功 |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | 成功 |
 | Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | 成功 |

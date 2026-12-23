@@ -1,0 +1,109 @@
+{
+  "id": "arxiv:2612.36607",
+  "citation-key": "arxiv_2612_36607",
+  "type": "article",
+  "title": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
+  "URL": "https://arxiv.org/abs/2612.36607v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.36607",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.36607",
+    "identifiers": {
+      "arxiv": "2612.36607"
+    },
+    "first_published_at": "2026-12-22",
+    "record_updated_at": "2026-12-22",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "55cc949f971771ad42ea5d03855a0a7adad0674370806eeee34b4a7c0660af71",
+      "submitted_at": "2026-12-22T09:16:02Z",
+      "updated_at": "2026-12-22T09:16:02Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.36607v1"
+    }
+  },
+  "note": "First published: 2026-12-22; Recorded arXiv version: v1; Recorded version updated: 2026-12-22T09:16:02Z.",
+  "author": [
+    {
+      "literal": "Qize Yu"
+    },
+    {
+      "literal": "Yue Chen"
+    },
+    {
+      "literal": "Hongming Chen"
+    },
+    {
+      "literal": "Ziteng Cui"
+    },
+    {
+      "literal": "Minghua He"
+    },
+    {
+      "literal": "Haojun Zhang"
+    },
+    {
+      "literal": "Jiarui Lu"
+    },
+    {
+      "literal": "Ji Xie"
+    },
+    {
+      "literal": "Yuran Wang"
+    },
+    {
+      "literal": "Wenxuan Song"
+    },
+    {
+      "literal": "Yan Qin"
+    },
+    {
+      "literal": "Jiarui Wang"
+    },
+    {
+      "literal": "Junbo Niu"
+    },
+    {
+      "literal": "Liangwang Ruan"
+    },
+    {
+      "literal": "Jade Yang"
+    },
+    {
+      "literal": "Xianming Liu"
+    },
+    {
+      "literal": "Haoang Li"
+    },
+    {
+      "literal": "Xiaofan Li"
+    },
+    {
+      "literal": "Ping Luo"
+    },
+    {
+      "literal": "Yi Zou"
+    },
+    {
+      "literal": "Shuchang Zhou"
+    },
+    {
+      "literal": "Zijian Wang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        22
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.36607",
+  "genre": "preprint",
+  "version": "1"
+}

@@ -19,35 +19,37 @@ GitHub scheduling can be delayed. The completion times below record what actuall
 
 - **Reviewed papers and surveys**: 1,718
 - **Other reviewed resources**: 3,630
-- **Records awaiting review**: 1,465
-- **Discovered candidates**: 250
+- **Records awaiting review**: 1,470
+- **Discovered candidates**: 255
 
 These counts include editorial work completed after the scan below. [Browse reviewed research](https://awesomecua.com/papers/) or [inspect full coverage](https://awesomecua.com/coverage/).
 
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-23T00:29:35Z
-- **Finished**: 2026-12-23T00:36:23Z
+- **Started**: 2026-12-23T08:16:36Z
+- **Finished**: 2026-12-23T08:22:33Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 3
-- **New candidate identifiers**: 8
+- **New paper metadata**: 5
+- **New candidate identifiers**: 11
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 31
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/51208585618)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/51284517208)
 
 ### Recorded gaps
 
-- github_candidates: Stage exceeded 192.476 seconds; last verified records retained.
+- github_candidates: Stage exceeded 220 seconds; last verified records retained.
 
 ## New to the bibliography
 
 These are newly discovered bibliographic records. Relevance and findings still require editorial review.
 
-- [OPEN-1B: A Fully Auditable Training Run](https://awesomecua.com/resources/arxiv-2609-17380/) · metadata verified
-- [Browser-Based Evaluation Can Overstate Gains in Web App Generation](https://awesomecua.com/resources/arxiv-2612-31761/) · metadata verified
-- [Lipkin model described on photonic quantum computers using dual-rail, d-rail or qumode programming](https://awesomecua.com/resources/arxiv-2612-34726/) · metadata verified
+- [Intellect-4](https://awesomecua.com/resources/arxiv-2612-35428/) · metadata verified
+- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://awesomecua.com/resources/arxiv-2612-35593/) · metadata verified
+- [ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation](https://awesomecua.com/resources/arxiv-2612-36465/) · metadata verified
+- [Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent](https://awesomecua.com/resources/arxiv-2612-36607/) · metadata verified
+- [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](https://awesomecua.com/resources/arxiv-2612-37049/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -61,7 +63,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-23T00:30:29Z · 32 / 32 query windows succeeded · 1,534 distinct identifiers · 1 new candidates.
+2026-12-23T08:17:55Z · 32 / 32 query windows succeeded · 1,535 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
@@ -94,7 +96,7 @@ Newly found identifiers go through primary metadata verification and relevance r
 | Adversarial security<br>browser GUI agent prompt injection adversarial security | 80 | 0 | 80 | success |
 | Human collaboration<br>GUI agent human collaboration clarification intervention | 80 | 0 | 80 | success |
 | Efficiency<br>GUI agent efficiency latency visual token compression | 80 | 0 | 80 | success |
-| Open models<br>open source GUI model computer use checkpoint | 80 | 1 | 80 | success |
+| Open models<br>open source GUI model computer use checkpoint | 80 | 0 | 80 | success |
 | Workflow automation<br>visual workflow automation robotic process automation agents | 80 | 0 | 80 | success |
 | Multilingual interfaces<br>multilingual GUI agent interface grounding | 80 | 0 | 80 | success |
 | Testing and exploration<br>GUI agent software testing interface exploration | 80 | 0 | 80 | success |

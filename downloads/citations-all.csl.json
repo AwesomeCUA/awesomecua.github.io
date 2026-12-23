@@ -225310,6 +225310,446 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.35428v1",
+    "archive": "arXiv",
+    "archive_location": "2612.35428",
+    "author": [
+      {
+        "literal": "Prime Intellect Team"
+      },
+      {
+        "literal": "Konstantin Ntounas"
+      },
+      {
+        "literal": "Mika Senghaas"
+      },
+      {
+        "literal": "Daniel Auras"
+      },
+      {
+        "literal": "Phi Nguyen"
+      },
+      {
+        "literal": "Fares Obeid"
+      },
+      {
+        "literal": "Garrett Goon"
+      },
+      {
+        "literal": "Florian Brand"
+      },
+      {
+        "literal": "Seth Karten"
+      },
+      {
+        "literal": "Sebastian Müller"
+      },
+      {
+        "literal": "Elie Bakouch"
+      },
+      {
+        "literal": "Mario Sieg"
+      },
+      {
+        "literal": "Alex Zhang"
+      },
+      {
+        "literal": "Radhika Gaonkar"
+      },
+      {
+        "literal": "Eli Gottlieb"
+      },
+      {
+        "literal": "Kyle Wong"
+      },
+      {
+        "literal": "Parker Pettit"
+      },
+      {
+        "literal": "Anirudh Ravichandran"
+      },
+      {
+        "literal": "Brendan Rappazzo"
+      },
+      {
+        "literal": "Ilija Lichkovski"
+      },
+      {
+        "literal": "Hubert Pyskło"
+      },
+      {
+        "literal": "Christian Reetz"
+      },
+      {
+        "literal": "Will Brown"
+      },
+      {
+        "literal": "Damian Barabonkov"
+      },
+      {
+        "literal": "Stu Cao"
+      },
+      {
+        "literal": "Andrew Kirillov"
+      },
+      {
+        "literal": "Simon Kirsten"
+      },
+      {
+        "literal": "Aiman Ismail"
+      },
+      {
+        "literal": "Sai Krishna"
+      },
+      {
+        "literal": "Scott Cabrinha"
+      },
+      {
+        "literal": "Minh Hoang"
+      },
+      {
+        "literal": "Kevin Thomas"
+      },
+      {
+        "literal": "Chi McIsaac"
+      },
+      {
+        "literal": "Jannik Straube"
+      },
+      {
+        "literal": "Johannes Hagemann"
+      },
+      {
+        "literal": "Vincent Weisser"
+      },
+      {
+        "literal": "Sami Jaghouar"
+      }
+    ],
+    "citation-key": "arxiv_2612_35428",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "2f11cf51bbf18f4042e28feb9f6aa76f9f21b52137cef14c02216fe36a6a66b6",
+        "submitted_at": "2026-12-21T18:33:03Z",
+        "updated_at": "2026-12-21T18:33:03Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.35428v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.35428",
+      "catalog_id": "arxiv:2612.35428",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-21",
+      "identifiers": {
+        "arxiv": "2612.35428"
+      },
+      "record_updated_at": "2026-12-21"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.35428",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-21; Recorded arXiv version: v1; Recorded version updated: 2026-12-21T18:33:03Z.",
+    "title": "Intellect-4",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.35593v1",
+    "archive": "arXiv",
+    "archive_location": "2612.35593",
+    "author": [
+      {
+        "literal": "Chang Nie"
+      },
+      {
+        "literal": "Xiaoyu Liu"
+      },
+      {
+        "literal": "Yuhao Ji"
+      },
+      {
+        "literal": "Shaoqi Dong"
+      },
+      {
+        "literal": "Yuxuan Du"
+      },
+      {
+        "literal": "Chaoyou Fu"
+      }
+    ],
+    "citation-key": "arxiv_2612_35593",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "65ee51b1bbede83f02780039bea45655db045119c4d3c75a298cf6beeae36527",
+        "submitted_at": "2026-12-21T18:59:32Z",
+        "updated_at": "2026-12-21T18:59:32Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.35593v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.35593",
+      "catalog_id": "arxiv:2612.35593",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-21",
+      "identifiers": {
+        "arxiv": "2612.35593"
+      },
+      "record_updated_at": "2026-12-21"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.35593",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-21; Recorded arXiv version: v1; Recorded version updated: 2026-12-21T18:59:32Z.",
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.36465v1",
+    "archive": "arXiv",
+    "archive_location": "2612.36465",
+    "author": [
+      {
+        "literal": "Jianning Zhang"
+      },
+      {
+        "literal": "Shengyuan Ye"
+      },
+      {
+        "literal": "LieKang Zeng"
+      },
+      {
+        "literal": "Xu Chen"
+      }
+    ],
+    "citation-key": "arxiv_2612_36465",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "d15b26ec415f61182df31dbe9c6df7f52aad8d0285cbf37f9765b57ac677abae",
+        "submitted_at": "2026-12-22T07:41:32Z",
+        "updated_at": "2026-12-22T07:41:32Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.36465v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.36465",
+      "catalog_id": "arxiv:2612.36465",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-22",
+      "identifiers": {
+        "arxiv": "2612.36465"
+      },
+      "record_updated_at": "2026-12-22"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.36465",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-22; Recorded arXiv version: v1; Recorded version updated: 2026-12-22T07:41:32Z.",
+    "title": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.36607v1",
+    "archive": "arXiv",
+    "archive_location": "2612.36607",
+    "author": [
+      {
+        "literal": "Qize Yu"
+      },
+      {
+        "literal": "Yue Chen"
+      },
+      {
+        "literal": "Hongming Chen"
+      },
+      {
+        "literal": "Ziteng Cui"
+      },
+      {
+        "literal": "Minghua He"
+      },
+      {
+        "literal": "Haojun Zhang"
+      },
+      {
+        "literal": "Jiarui Lu"
+      },
+      {
+        "literal": "Ji Xie"
+      },
+      {
+        "literal": "Yuran Wang"
+      },
+      {
+        "literal": "Wenxuan Song"
+      },
+      {
+        "literal": "Yan Qin"
+      },
+      {
+        "literal": "Jiarui Wang"
+      },
+      {
+        "literal": "Junbo Niu"
+      },
+      {
+        "literal": "Liangwang Ruan"
+      },
+      {
+        "literal": "Jade Yang"
+      },
+      {
+        "literal": "Xianming Liu"
+      },
+      {
+        "literal": "Haoang Li"
+      },
+      {
+        "literal": "Xiaofan Li"
+      },
+      {
+        "literal": "Ping Luo"
+      },
+      {
+        "literal": "Yi Zou"
+      },
+      {
+        "literal": "Shuchang Zhou"
+      },
+      {
+        "literal": "Zijian Wang"
+      }
+    ],
+    "citation-key": "arxiv_2612_36607",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "55cc949f971771ad42ea5d03855a0a7adad0674370806eeee34b4a7c0660af71",
+        "submitted_at": "2026-12-22T09:16:02Z",
+        "updated_at": "2026-12-22T09:16:02Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.36607v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.36607",
+      "catalog_id": "arxiv:2612.36607",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-22",
+      "identifiers": {
+        "arxiv": "2612.36607"
+      },
+      "record_updated_at": "2026-12-22"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.36607",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-22; Recorded arXiv version: v1; Recorded version updated: 2026-12-22T09:16:02Z.",
+    "title": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.37049v1",
+    "archive": "arXiv",
+    "archive_location": "2612.37049",
+    "author": [
+      {
+        "literal": "Jiahao Zeng"
+      },
+      {
+        "literal": "Meng Zhang"
+      },
+      {
+        "literal": "Ming Tang"
+      },
+      {
+        "literal": "Mengchen Zhao"
+      },
+      {
+        "literal": "Yuan Wu"
+      },
+      {
+        "literal": "Ningning Ding"
+      }
+    ],
+    "citation-key": "arxiv_2612_37049",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "629b36381f06d663f6f01816b463ce2d180c75b838ded3b7c14cf920668a715e",
+        "submitted_at": "2026-12-22T13:37:45Z",
+        "updated_at": "2026-12-22T13:37:45Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.37049v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.37049",
+      "catalog_id": "arxiv:2612.37049",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-22",
+      "identifiers": {
+        "arxiv": "2612.37049"
+      },
+      "record_updated_at": "2026-12-22"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.37049",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-22; Recorded arXiv version: v1; Recorded version updated: 2026-12-22T13:37:45Z.",
+    "title": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "DOI": "10.20944/preprints202611.0431.v1",
     "URL": "https://doi.org/10.20944/preprints202611.0431.v1",
     "author": [

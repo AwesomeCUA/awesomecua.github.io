@@ -1,0 +1,154 @@
+{
+  "id": "arxiv:2612.35428",
+  "citation-key": "arxiv_2612_35428",
+  "type": "article",
+  "title": "Intellect-4",
+  "URL": "https://arxiv.org/abs/2612.35428v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.35428",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.35428",
+    "identifiers": {
+      "arxiv": "2612.35428"
+    },
+    "first_published_at": "2026-12-21",
+    "record_updated_at": "2026-12-21",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "2f11cf51bbf18f4042e28feb9f6aa76f9f21b52137cef14c02216fe36a6a66b6",
+      "submitted_at": "2026-12-21T18:33:03Z",
+      "updated_at": "2026-12-21T18:33:03Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.35428v1"
+    }
+  },
+  "note": "First published: 2026-12-21; Recorded arXiv version: v1; Recorded version updated: 2026-12-21T18:33:03Z.",
+  "author": [
+    {
+      "literal": "Prime Intellect Team"
+    },
+    {
+      "literal": "Konstantin Ntounas"
+    },
+    {
+      "literal": "Mika Senghaas"
+    },
+    {
+      "literal": "Daniel Auras"
+    },
+    {
+      "literal": "Phi Nguyen"
+    },
+    {
+      "literal": "Fares Obeid"
+    },
+    {
+      "literal": "Garrett Goon"
+    },
+    {
+      "literal": "Florian Brand"
+    },
+    {
+      "literal": "Seth Karten"
+    },
+    {
+      "literal": "Sebastian Müller"
+    },
+    {
+      "literal": "Elie Bakouch"
+    },
+    {
+      "literal": "Mario Sieg"
+    },
+    {
+      "literal": "Alex Zhang"
+    },
+    {
+      "literal": "Radhika Gaonkar"
+    },
+    {
+      "literal": "Eli Gottlieb"
+    },
+    {
+      "literal": "Kyle Wong"
+    },
+    {
+      "literal": "Parker Pettit"
+    },
+    {
+      "literal": "Anirudh Ravichandran"
+    },
+    {
+      "literal": "Brendan Rappazzo"
+    },
+    {
+      "literal": "Ilija Lichkovski"
+    },
+    {
+      "literal": "Hubert Pyskło"
+    },
+    {
+      "literal": "Christian Reetz"
+    },
+    {
+      "literal": "Will Brown"
+    },
+    {
+      "literal": "Damian Barabonkov"
+    },
+    {
+      "literal": "Stu Cao"
+    },
+    {
+      "literal": "Andrew Kirillov"
+    },
+    {
+      "literal": "Simon Kirsten"
+    },
+    {
+      "literal": "Aiman Ismail"
+    },
+    {
+      "literal": "Sai Krishna"
+    },
+    {
+      "literal": "Scott Cabrinha"
+    },
+    {
+      "literal": "Minh Hoang"
+    },
+    {
+      "literal": "Kevin Thomas"
+    },
+    {
+      "literal": "Chi McIsaac"
+    },
+    {
+      "literal": "Jannik Straube"
+    },
+    {
+      "literal": "Johannes Hagemann"
+    },
+    {
+      "literal": "Vincent Weisser"
+    },
+    {
+      "literal": "Sami Jaghouar"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        21
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.35428",
+  "genre": "preprint",
+  "version": "1"
+}
