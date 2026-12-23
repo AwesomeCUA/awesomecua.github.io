@@ -27,29 +27,19 @@ These counts include editorial work completed after the scan below. [Browse revi
 ## Latest completed scan
 
 - **Status**: partial
-- **Started**: 2026-12-23T08:16:36Z
-- **Finished**: 2026-12-23T08:22:33Z
+- **Started**: 2026-12-23T16:14:33Z
+- **Finished**: 2026-12-23T16:20:11Z
 - **Discovery documents fetched**: 103 / 103
-- **New paper metadata**: 5
-- **New candidate identifiers**: 11
+- **New paper metadata**: 0
+- **New candidate identifiers**: 0
 - **Reviewed papers at scan completion**: 1718
 - **Pending metadata changes**: 31
 
-[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/51284517208)
+[Inspect the workflow run and logs](https://github.com/reacher-z/Awesome-CUA/actions/runs/51378776191)
 
 ### Recorded gaps
 
 - github_candidates: Stage exceeded 220 seconds; last verified records retained.
-
-## New to the bibliography
-
-These are newly discovered bibliographic records. Relevance and findings still require editorial review.
-
-- [Intellect-4](https://awesomecua.com/resources/arxiv-2612-35428/) · metadata verified
-- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://awesomecua.com/resources/arxiv-2612-35593/) · metadata verified
-- [ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation](https://awesomecua.com/resources/arxiv-2612-36465/) · metadata verified
-- [Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent](https://awesomecua.com/resources/arxiv-2612-36607/) · metadata verified
-- [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](https://awesomecua.com/resources/arxiv-2612-37049/) · metadata verified
 
 [Download the full scan receipt](https://awesomecua.com/downloads/scan-status.json)
 
@@ -63,7 +53,7 @@ Scans find new sources and verify bibliographic fields. Editors decide relevance
 
 ## Latest paper-discovery pass
 
-2026-12-23T08:17:55Z · 32 / 32 query windows succeeded · 1,535 distinct identifiers · 0 new candidates.
+2026-12-23T16:15:25Z · 32 / 32 query windows succeeded · 1,535 distinct identifiers · 0 new candidates.
 
 Newly found identifiers go through primary metadata verification and relevance review.
 
