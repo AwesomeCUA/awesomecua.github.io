@@ -1,7 +1,7 @@
 ---
 title: "扫描动态 | AwesomeCUA"
 url: https://awesomecua.com/zh/updates/
-updated: 2026-12-23
+updated: 2026-12-24
 type: page
 lang: zh-CN
 ---
@@ -27,19 +27,22 @@ lang: zh-CN
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-23T16:14:33Z
-- **结束**: 2026-12-23T16:20:11Z
-- **成功获取的发现文档**: 103 / 103
+- **开始**: 2026-12-24T00:30:01Z
+- **结束**: 2026-12-24T00:35:47Z
+- **成功获取的发现文档**: 101 / 103
 - **新增论文元数据**: 0
 - **新增候选标识**: 0
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 31
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/51378776191)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/51473447474)
 
 ### 记录的缺口
 
+- recent_arxiv: failed
+- Network request deferred: provider_cooldown: export.arxiv.org
 - github_candidates: Stage exceeded 220 seconds; last verified records retained.
+- Discovery sources failed: arxiv-abstract-phrases, survey-bibliography-backfill
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -53,7 +56,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-23T16:15:25Z · 32 / 32 个查询窗口成功 · 1,535 个不重复标识 · 0 个新候选。
+2026-12-24T00:31:03Z · 32 / 32 个查询窗口成功 · 1,535 个不重复标识 · 0 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
