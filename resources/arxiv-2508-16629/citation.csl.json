@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2508.16629",
+  "citation-key": "arxiv_2508_16629",
+  "type": "article",
+  "title": "Learn to Memorize: Optimizing LLM-based Agents with Adaptive Memory Framework",
+  "URL": "https://arxiv.org/abs/2508.16629v1",
+  "custom": {
+    "catalog_id": "arxiv:2508.16629",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2508.16629",
+    "identifiers": {
+      "arxiv": "2508.16629"
+    },
+    "first_published_at": "2025-08-15",
+    "record_updated_at": "2025-08-15",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "65d7e939705b359e9340e1842dd0b3535ce5250b28d462bb5b09d1ea425290d0",
+      "submitted_at": "2025-08-15T12:22:52Z",
+      "updated_at": "2025-08-15T12:22:52Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2508.16629v1"
+    }
+  },
+  "note": "First published: 2025-08-15; Recorded arXiv version: v1; Recorded version updated: 2025-08-15T12:22:52Z.",
+  "author": [
+    {
+      "literal": "Zeyu Zhang"
+    },
+    {
+      "literal": "Quanyu Dai"
+    },
+    {
+      "literal": "Rui Li"
+    },
+    {
+      "literal": "Xiaohe Bo"
+    },
+    {
+      "literal": "Xu Chen"
+    },
+    {
+      "literal": "Zhenhua Dong"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        8,
+        15
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2508.16629",
+  "genre": "preprint",
+  "version": "1"
+}

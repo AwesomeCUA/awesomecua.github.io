@@ -19,7 +19,7 @@ lang: zh-CN
 
 - **已审阅的论文与综述**: 1,718
 - **其他已审阅资源**: 3,630
-- **待审阅记录**: 1,479
+- **待审阅记录**: 1,480
 - **已发现候选**: 255
 
 这些数量包含下方扫描之后完成的编辑工作。[浏览已审阅的研究](https://awesomecua.com/zh/papers/)或[查看完整覆盖情况](https://awesomecua.com/zh/coverage/)。
@@ -27,34 +27,25 @@ lang: zh-CN
 ## 最近一次完成的扫描
 
 - **状态**: 部分完成
-- **开始**: 2026-12-24T08:16:28Z
-- **结束**: 2026-12-24T08:23:02Z
-- **成功获取的发现文档**: 102 / 103
-- **新增论文元数据**: 9
-- **新增候选标识**: 9
+- **开始**: 2026-12-24T16:14:27Z
+- **结束**: 2026-12-24T16:19:28Z
+- **成功获取的发现文档**: 103 / 103
+- **新增论文元数据**: 1
+- **新增候选标识**: 1
 - **扫描完成时的已审阅论文**: 1,718
 - **待处理的元数据变更**: 34
 
-[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/51543665635)
+[查看工作流运行与日志](https://github.com/reacher-z/Awesome-CUA/actions/runs/51622422781)
 
 ### 记录的缺口
 
-- github_candidates: Stage exceeded 178.172 seconds; last verified records retained.
-- Discovery sources failed: arxiv-abstract-phrases
+- github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort
 
 ## 新加入书目的记录
 
 以下是新发现的书目记录，其相关性与研究发现仍待编辑审阅。
 
-- [MUSE: Agentic 3D Scene Authoring via Memory-Grounded Incremental Requirement Satisfaction](https://awesomecua.com/resources/arxiv-2606-14168/) · 元数据已核实
-- [FINALE: Reconstructing Local Supervision with Terminal-Anchored Replay for End-to-End Web Agents](https://awesomecua.com/resources/arxiv-2612-36579/) · 元数据已核实
-- [Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://awesomecua.com/resources/arxiv-2612-38033/) · 元数据已核实
-- [JevBot: Embodied Decision Models as Efficient Robot-Use Agents](https://awesomecua.com/resources/arxiv-2612-38446/) · 元数据已核实
-- [Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://awesomecua.com/resources/arxiv-2612-38570/) · 元数据已核实
-- [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://awesomecua.com/resources/arxiv-2612-38897/) · 元数据已核实
-- [Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](https://awesomecua.com/resources/arxiv-2612-39625/) · 元数据已核实
-- [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](https://awesomecua.com/resources/arxiv-2612-39754/) · 元数据已核实
-- [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://awesomecua.com/resources/arxiv-2612-39766/) · 元数据已核实
+- [Learn to Memorize: Optimizing LLM-based Agents with Adaptive Memory Framework](https://awesomecua.com/resources/arxiv-2508-16629/) · 元数据已核实
 
 [下载完整扫描记录](https://awesomecua.com/downloads/scan-status.json)
 
@@ -68,7 +59,7 @@ lang: zh-CN
 
 ## 最近一次论文发现
 
-2026-12-24T08:19:16Z · 32 / 32 个查询窗口成功 · 1,536 个不重复标识 · 4 个新候选。
+2026-12-24T16:15:14Z · 32 / 32 个查询窗口成功 · 1,537 个不重复标识 · 1 个新候选。
 
 新发现的标识会经过一手元数据核实与相关性审阅。
 
@@ -77,9 +68,9 @@ lang: zh-CN
 | General computer use<br>computer use agents | 80 | 0 | 80 | 成功 |
 | Grounding evaluation<br>GUI grounding benchmark | 80 | 0 | 80 | 成功 |
 | Mobile learning<br>mobile GUI agent reinforcement learning | 80 | 0 | 80 | 成功 |
-| Web data and evaluation<br>web agent dataset benchmark | 80 | 1 | 80 | 成功 |
-| Safety and security<br>computer use agent safety | 80 | 1 | 80 | 成功 |
-| Memory and planning<br>GUI agent memory planning | 80 | 0 | 80 | 成功 |
+| Web data and evaluation<br>web agent dataset benchmark | 80 | 0 | 80 | 成功 |
+| Safety and security<br>computer use agent safety | 80 | 0 | 80 | 成功 |
+| Memory and planning<br>GUI agent memory planning | 80 | 1 | 80 | 成功 |
 | Desktop platforms<br>desktop computer use agent Windows macOS Linux | 80 | 0 | 80 | 成功 |
 | Android<br>Android smartphone GUI agent automation | 80 | 0 | 80 | 成功 |
 | iOS<br>iOS iPhone GUI agent benchmark | 80 | 0 | 80 | 成功 |
@@ -89,12 +80,12 @@ lang: zh-CN
 | Browser interaction<br>visual web navigation browser agent | 80 | 0 | 80 | 成功 |
 | Cross application work<br>cross application multi app GUI agents | 80 | 0 | 80 | 成功 |
 | Long horizon tasks<br>long horizon computer use agent workflow planning | 80 | 0 | 80 | 成功 |
-| Agent memory<br>GUI agent episodic memory self reflection | 80 | 1 | 80 | 成功 |
+| Agent memory<br>GUI agent episodic memory self reflection | 80 | 0 | 80 | 成功 |
 | Reinforcement learning<br>computer use agent online reinforcement learning rewards | 80 | 0 | 80 | 成功 |
 | Demonstrations<br>GUI agent imitation learning human demonstration trajectories | 80 | 0 | 80 | 成功 |
 | Synthetic training data<br>synthetic GUI agent training data generation | 80 | 0 | 80 | 成功 |
 | Task verification<br>computer use benchmark task evaluation state verification | 80 | 0 | 80 | 成功 |
-| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 1 | 80 | 成功 |
+| Professional software<br>professional software GUI agent CAD Blender 3D | 80 | 0 | 80 | 成功 |
 | Office workflows<br>spreadsheets presentations documents computer use agents | 80 | 0 | 80 | 成功 |
 | Assistive interfaces<br>accessibility assistive multimodal GUI agents | 80 | 0 | 80 | 成功 |
 | Robustness<br>GUI agent robustness dynamic interfaces distribution shift | 80 | 0 | 80 | 成功 |
