@@ -1,7 +1,7 @@
 ---
 title: "Large Language Model-based Human-Agent… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-12914/
-updated: 2026-12-23
+updated: 2026-12-24
 type: page
 lang: en
 ---

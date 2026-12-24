@@ -1,7 +1,7 @@
 ---
 title: "TeamBench: Evaluating Agent Coordination… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2605-07073/
-updated: 2026-12-23
+updated: 2026-12-24
 type: page
 lang: en
 ---

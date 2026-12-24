@@ -152707,6 +152707,67 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2606.14168v1",
+    "archive": "arXiv",
+    "archive_location": "2606.14168",
+    "author": [
+      {
+        "literal": "Ruijie Xu"
+      },
+      {
+        "literal": "Xinnan Zhu"
+      },
+      {
+        "literal": "Jiayu Ying"
+      },
+      {
+        "literal": "Daoguo Dong"
+      },
+      {
+        "literal": "Yuzhou Ji"
+      },
+      {
+        "literal": "Xin Tan"
+      }
+    ],
+    "citation-key": "arxiv_2606_14168",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "fc5d67153bee3f4e4372495b275ff97c8317a3e94a02d5e4894574bec570e070",
+        "submitted_at": "2026-06-12T06:51:08Z",
+        "updated_at": "2026-06-12T06:51:08Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2606.14168v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2606.14168",
+      "catalog_id": "arxiv:2606.14168",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-06-12",
+      "identifiers": {
+        "arxiv": "2606.14168"
+      },
+      "record_updated_at": "2026-06-12"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2606.14168",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          12
+        ]
+      ]
+    },
+    "note": "First published: 2026-06-12; Recorded arXiv version: v1; Recorded version updated: 2026-06-12T06:51:08Z.",
+    "title": "MUSE: Agentic 3D Scene Authoring via Memory-Grounded Incremental Requirement Satisfaction",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2606.14397v5",
     "archive": "arXiv",
     "archive_location": "2606.14397",
@@ -225580,6 +225641,67 @@
     "version": "1"
   },
   {
+    "URL": "https://arxiv.org/abs/2612.36579v1",
+    "archive": "arXiv",
+    "archive_location": "2612.36579",
+    "author": [
+      {
+        "literal": "Lishui Fan"
+      },
+      {
+        "literal": "Zhiyuan Zhai"
+      },
+      {
+        "literal": "Jingyao Li"
+      },
+      {
+        "literal": "Bingjin Chen"
+      },
+      {
+        "literal": "Zheng-Fan Wu"
+      },
+      {
+        "literal": "Zhongxin Liu"
+      }
+    ],
+    "citation-key": "arxiv_2612_36579",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "096ad650171ada232f5cc26b0d4e191b4adc54eab447bc44ad7f24f31119864a",
+        "submitted_at": "2026-12-22T08:58:27Z",
+        "updated_at": "2026-12-22T08:58:27Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.36579v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.36579",
+      "catalog_id": "arxiv:2612.36579",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-22",
+      "identifiers": {
+        "arxiv": "2612.36579"
+      },
+      "record_updated_at": "2026-12-22"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.36579",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-22; Recorded arXiv version: v1; Recorded version updated: 2026-12-22T08:58:27Z.",
+    "title": "FINALE: Reconstructing Local Supervision with Terminal-Anchored Replay for End-to-End Web Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
     "URL": "https://arxiv.org/abs/2612.36607v1",
     "archive": "arXiv",
     "archive_location": "2612.36607",
@@ -225746,6 +225868,624 @@
     },
     "note": "First published: 2026-12-22; Recorded arXiv version: v1; Recorded version updated: 2026-12-22T13:37:45Z.",
     "title": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.38033v1",
+    "archive": "arXiv",
+    "archive_location": "2612.38033",
+    "author": [
+      {
+        "literal": "Thassilo M. Schiepanski"
+      },
+      {
+        "literal": "Yauhen Shulitski"
+      }
+    ],
+    "citation-key": "arxiv_2612_38033",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "b56b86bd6c6413c1cea5e47714a12c869ec9fa5e5ce1abfa2598a07f2ad6647d",
+        "submitted_at": "2026-12-22T23:10:03Z",
+        "updated_at": "2026-12-22T23:10:03Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.38033v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.38033",
+      "catalog_id": "arxiv:2612.38033",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-22",
+      "identifiers": {
+        "arxiv": "2612.38033"
+      },
+      "record_updated_at": "2026-12-22"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.38033",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-22; Recorded arXiv version: v1; Recorded version updated: 2026-12-22T23:10:03Z.",
+    "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.38446v1",
+    "archive": "arXiv",
+    "archive_location": "2612.38446",
+    "author": [
+      {
+        "literal": "Tianshan Zhang"
+      },
+      {
+        "literal": "Arsh Chawla"
+      },
+      {
+        "literal": "Akira Zhao"
+      },
+      {
+        "literal": "Yue Yang"
+      },
+      {
+        "literal": "Hao Tang"
+      },
+      {
+        "literal": "Zeyu Zhang"
+      }
+    ],
+    "citation-key": "arxiv_2612_38446",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "0fee6d60965b4f8d721e746030ac1882e795f19fc4449910d62a17691b9dda53",
+        "submitted_at": "2026-12-23T06:59:03Z",
+        "updated_at": "2026-12-23T06:59:03Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.38446v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.38446",
+      "catalog_id": "arxiv:2612.38446",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-23",
+      "identifiers": {
+        "arxiv": "2612.38446"
+      },
+      "record_updated_at": "2026-12-23"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.38446",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          23
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-23; Recorded arXiv version: v1; Recorded version updated: 2026-12-23T06:59:03Z.",
+    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.38570v1",
+    "archive": "arXiv",
+    "archive_location": "2612.38570",
+    "author": [
+      {
+        "literal": "Tianyi Tang"
+      },
+      {
+        "literal": "Yuyang Li"
+      },
+      {
+        "literal": "Jie-Jing Shao"
+      },
+      {
+        "literal": "Haiyan Yin"
+      }
+    ],
+    "citation-key": "arxiv_2612_38570",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "bf9d68342362e514172f8011cb10d7be9429c3ef634fdd8ccc67cee8d457a8b1",
+        "submitted_at": "2026-12-23T08:30:55Z",
+        "updated_at": "2026-12-23T08:30:55Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.38570v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.38570",
+      "catalog_id": "arxiv:2612.38570",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-23",
+      "identifiers": {
+        "arxiv": "2612.38570"
+      },
+      "record_updated_at": "2026-12-23"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.38570",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          23
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-23; Recorded arXiv version: v1; Recorded version updated: 2026-12-23T08:30:55Z.",
+    "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.38897v1",
+    "archive": "arXiv",
+    "archive_location": "2612.38897",
+    "author": [
+      {
+        "literal": "Yin Xie"
+      },
+      {
+        "literal": "Yunyao Yan"
+      },
+      {
+        "literal": "Weisong Liu"
+      },
+      {
+        "literal": "Feilong Tang"
+      },
+      {
+        "literal": "Zijun Li"
+      },
+      {
+        "literal": "Kaicheng Yang"
+      },
+      {
+        "literal": "Yize Liu"
+      },
+      {
+        "literal": "Weiyang Jin"
+      },
+      {
+        "literal": "Xinjie Zhang"
+      },
+      {
+        "literal": "Xiaoyi Zhang"
+      },
+      {
+        "literal": "Xiangru Chen"
+      },
+      {
+        "literal": "Yifei Shen"
+      },
+      {
+        "literal": "Han Wang"
+      },
+      {
+        "literal": "Senqiao Yang"
+      },
+      {
+        "literal": "Ming Hu"
+      },
+      {
+        "literal": "Xiang An"
+      },
+      {
+        "literal": "Manyuan Zhang"
+      },
+      {
+        "literal": "Liangchen Liu"
+      },
+      {
+        "literal": "Ruqi Huang"
+      },
+      {
+        "literal": "Zheyu Yang"
+      },
+      {
+        "literal": "Zhangquan Chen"
+      },
+      {
+        "literal": "Yuwei Niu"
+      },
+      {
+        "literal": "Bin Qin"
+      },
+      {
+        "literal": "Zimin Ran"
+      },
+      {
+        "literal": "Sihan Xu"
+      },
+      {
+        "literal": "Zerui Chen"
+      },
+      {
+        "literal": "Xiuwei Zhao"
+      },
+      {
+        "literal": "Changrui Chen"
+      },
+      {
+        "literal": "Dehua Song"
+      },
+      {
+        "literal": "Keming Wu"
+      },
+      {
+        "literal": "De Song"
+      },
+      {
+        "literal": "Mengdi Xu"
+      },
+      {
+        "literal": "Zongyuan Ge"
+      },
+      {
+        "literal": "Ziwei Liu"
+      },
+      {
+        "literal": "Ziyong Feng"
+      },
+      {
+        "literal": "Jiankang Deng"
+      }
+    ],
+    "citation-key": "arxiv_2612_38897",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "d1803d9812953d2496e8010498386fdce03f30af832a899fb019d1a6eda750e0",
+        "submitted_at": "2026-12-23T11:42:28Z",
+        "updated_at": "2026-12-23T11:42:28Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.38897v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.38897",
+      "catalog_id": "arxiv:2612.38897",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-23",
+      "identifiers": {
+        "arxiv": "2612.38897"
+      },
+      "record_updated_at": "2026-12-23"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.38897",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          23
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-23; Recorded arXiv version: v1; Recorded version updated: 2026-12-23T11:42:28Z.",
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.39625v1",
+    "archive": "arXiv",
+    "archive_location": "2612.39625",
+    "author": [
+      {
+        "literal": "Venus Team"
+      },
+      {
+        "literal": "Weizhi Chen"
+      },
+      {
+        "literal": "Sunhao Dai"
+      },
+      {
+        "literal": "Yong Deng"
+      },
+      {
+        "literal": "Jigang Ding"
+      },
+      {
+        "literal": "Changlong Gao"
+      },
+      {
+        "literal": "Xuanang Gao"
+      },
+      {
+        "literal": "Zhangxuan Gu"
+      },
+      {
+        "literal": "Yuan Guo"
+      },
+      {
+        "literal": "Weitong Huang"
+      },
+      {
+        "literal": "Jianrong Jiang"
+      },
+      {
+        "literal": "Runze Li"
+      },
+      {
+        "literal": "Changle Qu"
+      },
+      {
+        "literal": "Shuheng Shen"
+      },
+      {
+        "literal": "Xinyan Shi"
+      },
+      {
+        "literal": "Minghao Tang"
+      },
+      {
+        "literal": "Qiao Tong"
+      },
+      {
+        "literal": "Guoqing Wang"
+      },
+      {
+        "literal": "Wei Wang"
+      },
+      {
+        "literal": "Xiaofeng Wu"
+      },
+      {
+        "literal": "Hexiong Yang"
+      },
+      {
+        "literal": "Changshuo Zhang"
+      },
+      {
+        "literal": "Yunzhu Zhang"
+      },
+      {
+        "literal": "Beitong Zhou"
+      },
+      {
+        "literal": "Jing Zhou"
+      },
+      {
+        "literal": "Shiwen Cui"
+      },
+      {
+        "literal": "Xinhao Deng"
+      },
+      {
+        "literal": "Xiaohu Du"
+      },
+      {
+        "literal": "Yanrui Du"
+      },
+      {
+        "literal": "Yue Fang"
+      },
+      {
+        "literal": "Zichun Guo"
+      },
+      {
+        "literal": "Chunya Liu"
+      },
+      {
+        "literal": "Yuxuan Liu"
+      },
+      {
+        "literal": "Jianan Ma"
+      },
+      {
+        "literal": "Hongliang Mao"
+      },
+      {
+        "literal": "Yuqi Qing"
+      },
+      {
+        "literal": "Shuo Shao"
+      },
+      {
+        "literal": "Wujun Shi"
+      },
+      {
+        "literal": "Yuhao Sun"
+      },
+      {
+        "literal": "Qiwen Wang"
+      },
+      {
+        "literal": "Ming Wen"
+      },
+      {
+        "literal": "Jialin Wu"
+      },
+      {
+        "literal": "Zhuoer Xu"
+      },
+      {
+        "literal": "Zihan Yan"
+      },
+      {
+        "literal": "Kun Yang"
+      },
+      {
+        "literal": "Sibo Yi"
+      },
+      {
+        "literal": "Shenglin Yin"
+      },
+      {
+        "literal": "Yitong Zhang"
+      },
+      {
+        "literal": "Zhe Zhao"
+      },
+      {
+        "literal": "Jinzhen Lin"
+      },
+      {
+        "literal": "Nanjun Yu"
+      },
+      {
+        "literal": "Wenliang Zeng"
+      },
+      {
+        "literal": "Lianrun Zhang"
+      },
+      {
+        "literal": "Changhua Meng"
+      },
+      {
+        "literal": "Weiqiang Wang"
+      }
+    ],
+    "citation-key": "arxiv_2612_39625",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "88bfb7f1fc0d22e3ea3b4c7cc60ebebf760e942d01cb3335018d7bf7158368e7",
+        "submitted_at": "2026-12-23T17:59:36Z",
+        "updated_at": "2026-12-23T17:59:36Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.39625v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.39625",
+      "catalog_id": "arxiv:2612.39625",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-23",
+      "identifiers": {
+        "arxiv": "2612.39625"
+      },
+      "record_updated_at": "2026-12-23"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.39625",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          23
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-23; Recorded arXiv version: v1; Recorded version updated: 2026-12-23T17:59:36Z.",
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.39754v1",
+    "archive": "arXiv",
+    "archive_location": "2612.39754",
+    "author": [
+      {
+        "literal": "Jihyuk Byun"
+      },
+      {
+        "literal": "Jungmyung Wi"
+      },
+      {
+        "literal": "Geewook Kim"
+      }
+    ],
+    "citation-key": "arxiv_2612_39754",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "28607cd3f9ad2d7518585712fc598b3bf3428b5e471055090517bb4316ebb80d",
+        "submitted_at": "2026-12-23T18:58:02Z",
+        "updated_at": "2026-12-23T18:58:02Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.39754v1"
+      },
+      "canonical_source_url": "https://arxiv.org/abs/2612.39754",
+      "catalog_id": "arxiv:2612.39754",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-23",
+      "identifiers": {
+        "arxiv": "2612.39754"
+      },
+      "record_updated_at": "2026-12-23"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.39754",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          23
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-23; Recorded arXiv version: v1; Recorded version updated: 2026-12-23T18:58:02Z.",
+    "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+    "type": "article",
+    "version": "1"
+  },
+  {
+    "URL": "https://arxiv.org/abs/2612.39766v1",
+    "archive": "arXiv",
+    "archive_location": "2612.39766",
+    "citation-key": "arxiv_2612_39766",
+    "custom": {
+      "arxiv_snapshot": {
+        "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+        "abstract_sha256": "f19a2ab62f306e0bcfa5234c4277e344086c0ca786d7e868fe3ce949f620b9cd",
+        "submitted_at": "2026-12-23T18:59:41Z",
+        "updated_at": "2026-12-23T18:59:41Z",
+        "version": 1,
+        "versioned_url": "https://arxiv.org/abs/2612.39766v1"
+      },
+      "authors_omitted": true,
+      "canonical_source_url": "https://arxiv.org/abs/2612.39766",
+      "catalog_id": "arxiv:2612.39766",
+      "catalog_kind": "paper",
+      "catalog_review_status": "metadata_verified",
+      "catalog_scope": "relevance_pending",
+      "first_published_at": "2026-12-23",
+      "identifiers": {
+        "arxiv": "2612.39766"
+      },
+      "record_updated_at": "2026-12-23"
+    },
+    "genre": "preprint",
+    "id": "arxiv:2612.39766",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          23
+        ]
+      ]
+    },
+    "note": "First published: 2026-12-23; Recorded arXiv version: v1; Recorded version updated: 2026-12-23T18:59:41Z; Authors: see the paper (https://arxiv.org/abs/2612.39766v1); this catalog does not list them.",
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
     "type": "article",
     "version": "1"
   },

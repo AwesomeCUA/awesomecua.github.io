@@ -1,7 +1,7 @@
 ---
 title: "Integrated Task and Motion Planning | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2010-01083/
-updated: 2026-12-23
+updated: 2026-12-24
 type: page
 lang: en
 ---

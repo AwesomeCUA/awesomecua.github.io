@@ -1,0 +1,208 @@
+{
+  "id": "arxiv:2612.39625",
+  "citation-key": "arxiv_2612_39625",
+  "type": "article",
+  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "URL": "https://arxiv.org/abs/2612.39625v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.39625",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.39625",
+    "identifiers": {
+      "arxiv": "2612.39625"
+    },
+    "first_published_at": "2026-12-23",
+    "record_updated_at": "2026-12-23",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "88bfb7f1fc0d22e3ea3b4c7cc60ebebf760e942d01cb3335018d7bf7158368e7",
+      "submitted_at": "2026-12-23T17:59:36Z",
+      "updated_at": "2026-12-23T17:59:36Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.39625v1"
+    }
+  },
+  "note": "First published: 2026-12-23; Recorded arXiv version: v1; Recorded version updated: 2026-12-23T17:59:36Z.",
+  "author": [
+    {
+      "literal": "Venus Team"
+    },
+    {
+      "literal": "Weizhi Chen"
+    },
+    {
+      "literal": "Sunhao Dai"
+    },
+    {
+      "literal": "Yong Deng"
+    },
+    {
+      "literal": "Jigang Ding"
+    },
+    {
+      "literal": "Changlong Gao"
+    },
+    {
+      "literal": "Xuanang Gao"
+    },
+    {
+      "literal": "Zhangxuan Gu"
+    },
+    {
+      "literal": "Yuan Guo"
+    },
+    {
+      "literal": "Weitong Huang"
+    },
+    {
+      "literal": "Jianrong Jiang"
+    },
+    {
+      "literal": "Runze Li"
+    },
+    {
+      "literal": "Changle Qu"
+    },
+    {
+      "literal": "Shuheng Shen"
+    },
+    {
+      "literal": "Xinyan Shi"
+    },
+    {
+      "literal": "Minghao Tang"
+    },
+    {
+      "literal": "Qiao Tong"
+    },
+    {
+      "literal": "Guoqing Wang"
+    },
+    {
+      "literal": "Wei Wang"
+    },
+    {
+      "literal": "Xiaofeng Wu"
+    },
+    {
+      "literal": "Hexiong Yang"
+    },
+    {
+      "literal": "Changshuo Zhang"
+    },
+    {
+      "literal": "Yunzhu Zhang"
+    },
+    {
+      "literal": "Beitong Zhou"
+    },
+    {
+      "literal": "Jing Zhou"
+    },
+    {
+      "literal": "Shiwen Cui"
+    },
+    {
+      "literal": "Xinhao Deng"
+    },
+    {
+      "literal": "Xiaohu Du"
+    },
+    {
+      "literal": "Yanrui Du"
+    },
+    {
+      "literal": "Yue Fang"
+    },
+    {
+      "literal": "Zichun Guo"
+    },
+    {
+      "literal": "Chunya Liu"
+    },
+    {
+      "literal": "Yuxuan Liu"
+    },
+    {
+      "literal": "Jianan Ma"
+    },
+    {
+      "literal": "Hongliang Mao"
+    },
+    {
+      "literal": "Yuqi Qing"
+    },
+    {
+      "literal": "Shuo Shao"
+    },
+    {
+      "literal": "Wujun Shi"
+    },
+    {
+      "literal": "Yuhao Sun"
+    },
+    {
+      "literal": "Qiwen Wang"
+    },
+    {
+      "literal": "Ming Wen"
+    },
+    {
+      "literal": "Jialin Wu"
+    },
+    {
+      "literal": "Zhuoer Xu"
+    },
+    {
+      "literal": "Zihan Yan"
+    },
+    {
+      "literal": "Kun Yang"
+    },
+    {
+      "literal": "Sibo Yi"
+    },
+    {
+      "literal": "Shenglin Yin"
+    },
+    {
+      "literal": "Yitong Zhang"
+    },
+    {
+      "literal": "Zhe Zhao"
+    },
+    {
+      "literal": "Jinzhen Lin"
+    },
+    {
+      "literal": "Nanjun Yu"
+    },
+    {
+      "literal": "Wenliang Zeng"
+    },
+    {
+      "literal": "Lianrun Zhang"
+    },
+    {
+      "literal": "Changhua Meng"
+    },
+    {
+      "literal": "Weiqiang Wang"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        23
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.39625",
+  "genre": "preprint",
+  "version": "1"
+}

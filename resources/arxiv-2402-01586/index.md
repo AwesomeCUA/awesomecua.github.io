@@ -1,7 +1,7 @@
 ---
 title: "TrustAgent: Towards Safe and Trustworthy… | AwesomeCUA"
 url: https://awesomecua.com/resources/arxiv-2402-01586/
-updated: 2026-12-23
+updated: 2026-12-24
 type: page
 lang: en
 ---

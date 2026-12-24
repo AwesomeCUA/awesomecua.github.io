@@ -1,0 +1,61 @@
+{
+  "id": "arxiv:2612.36579",
+  "citation-key": "arxiv_2612_36579",
+  "type": "article",
+  "title": "FINALE: Reconstructing Local Supervision with Terminal-Anchored Replay for End-to-End Web Agents",
+  "URL": "https://arxiv.org/abs/2612.36579v1",
+  "custom": {
+    "catalog_id": "arxiv:2612.36579",
+    "catalog_kind": "paper",
+    "catalog_review_status": "metadata_verified",
+    "canonical_source_url": "https://arxiv.org/abs/2612.36579",
+    "identifiers": {
+      "arxiv": "2612.36579"
+    },
+    "first_published_at": "2026-12-22",
+    "record_updated_at": "2026-12-22",
+    "catalog_scope": "relevance_pending",
+    "arxiv_snapshot": {
+      "abstract_hash_method": "sha256-utf8-whitespace-collapsed-v1",
+      "abstract_sha256": "096ad650171ada232f5cc26b0d4e191b4adc54eab447bc44ad7f24f31119864a",
+      "submitted_at": "2026-12-22T08:58:27Z",
+      "updated_at": "2026-12-22T08:58:27Z",
+      "version": 1,
+      "versioned_url": "https://arxiv.org/abs/2612.36579v1"
+    }
+  },
+  "note": "First published: 2026-12-22; Recorded arXiv version: v1; Recorded version updated: 2026-12-22T08:58:27Z.",
+  "author": [
+    {
+      "literal": "Lishui Fan"
+    },
+    {
+      "literal": "Zhiyuan Zhai"
+    },
+    {
+      "literal": "Jingyao Li"
+    },
+    {
+      "literal": "Bingjin Chen"
+    },
+    {
+      "literal": "Zheng-Fan Wu"
+    },
+    {
+      "literal": "Zhongxin Liu"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        22
+      ]
+    ]
+  },
+  "archive": "arXiv",
+  "archive_location": "2612.36579",
+  "genre": "preprint",
+  "version": "1"
+}
